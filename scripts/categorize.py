@@ -87,6 +87,10 @@ def main():
     todo = [s for s in split_votes() if s["key"] not in V and s["key"] not in REVIEWED_OTHER and s["key"] not in auto]
     print(f'{len(todo)} split votes need a category')
     if not todo:
+        if os.environ.get('ANTHROPIC_API_KEY') and not dry:
+            import anthropic  # free call (no tokens) so a bad or expired key fails the run and GitHub emails the owner
+            m = anthropic.Anthropic().models.retrieve('claude-opus-5-5')
+            print('API key OK:', m.id)
         return
     todo = todo[-MAX_PER_RUN:]  # newest first if there is a backlog
     if not dry and not os.environ.get('ANTHROPIC_API_KEY'):
