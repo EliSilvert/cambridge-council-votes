@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+# rebuilt from scratch on every run (published on the site under /data instead)
+cambridge_council_votes.sqlite
+# PrimeGov downloads are re-fetched each run
+data/raw/pg/*.html
+data/raw/pg20*.json
+data/raw/meetings_pg.json
+data/raw/parsed_pg.json
+_site/

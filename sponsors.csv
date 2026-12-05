@@ -1,0 +1,4171 @@
+item_id,councillor,sponsor_order
+POR 2021-276,E. Denise Simmons,1
+POR 2021-276,Timothy J. Toomey,2
+POR 2021-277,E. Denise Simmons,1
+POR 2021-277,Timothy J. Toomey,2
+POR 2022-1,E. Denise Simmons,1
+POR 2022-1,Paul F. Toner,2
+POR 2022-2,Patricia Nolan,1
+POR 2022-2,Marc C. McGovern,2
+POR 2022-2,Sumbul Siddiqui,3
+POR 2022-2,Burhan Azeem,4
+POR 2022-3,E. Denise Simmons,1
+POR 2022-4,Sumbul Siddiqui,1
+POR 2022-5,Sumbul Siddiqui,1
+POR 2022-5,Alanna Mallon,2
+POR 2022-5,Patricia Nolan,3
+POR 2022-5,Quinton Zondervan,4
+POR 2022-6,Marc C. McGovern,1
+POR 2022-6,Alanna Mallon,2
+POR 2022-6,Sumbul Siddiqui,3
+POR 2022-6,Burhan Azeem,4
+POR 2022-7,Sumbul Siddiqui,1
+POR 2022-8,Sumbul Siddiqui,1
+POR 2022-8,Alanna Mallon,2
+POR 2022-8,Marc C. McGovern,3
+POR 2022-9,Patricia Nolan,1
+POR 2022-9,Dennis J. Carlone,2
+POR 2022-9,Quinton Zondervan,3
+POR 2022-9,Burhan Azeem,4
+POR 2022-10,Alanna Mallon,1
+POR 2022-10,Burhan Azeem,2
+POR 2022-10,Quinton Zondervan,3
+POR 2022-10,Marc C. McGovern,4
+POR 2022-11,Marc C. McGovern,1
+POR 2022-12,Marc C. McGovern,1
+POR 2022-13,E. Denise Simmons,1
+POR 2022-13,Sumbul Siddiqui,2
+POR 2022-14,Quinton Zondervan,1
+POR 2022-14,Marc C. McGovern,2
+POR 2022-14,Sumbul Siddiqui,3
+POR 2022-14,Paul F. Toner,4
+POR 2022-15,Sumbul Siddiqui,1
+RES 2022-26,Paul F. Toner,1
+POR 2022-16,E. Denise Simmons,1
+POR 2022-16,Marc C. McGovern,2
+POR 2022-16,Burhan Azeem,3
+POR 2022-16,Paul F. Toner,4
+POR 2022-17,Patricia Nolan,1
+POR 2022-17,Dennis J. Carlone,2
+POR 2022-18,Burhan Azeem,1
+POR 2022-18,Marc C. McGovern,2
+POR 2022-18,Paul F. Toner,3
+POR 2022-18,E. Denise Simmons,4
+POR 2022-18,Alanna Mallon,5
+POR 2022-19,Burhan Azeem,1
+POR 2022-19,Quinton Zondervan,2
+POR 2022-19,Marc C. McGovern,3
+POR 2022-20,Quinton Zondervan,1
+POR 2022-20,Marc C. McGovern,2
+POR 2022-20,Alanna Mallon,3
+POR 2022-20,Dennis J. Carlone,4
+POR 2022-21,Sumbul Siddiqui,1
+POR 2022-22,Quinton Zondervan,1
+POR 2022-22,Dennis J. Carlone,2
+POR 2022-22,E. Denise Simmons,3
+POR 2022-22,Sumbul Siddiqui,4
+POR 2022-23,Quinton Zondervan,1
+POR 2022-23,Dennis J. Carlone,2
+POR 2022-23,Patricia Nolan,3
+POR 2022-24,Burhan Azeem,1
+POR 2022-24,Quinton Zondervan,2
+POR 2022-24,Marc C. McGovern,3
+POR 2022-25,E. Denise Simmons,1
+POR 2022-26,E. Denise Simmons,1
+POR 2022-27,E. Denise Simmons,1
+POR 2022-27,Marc C. McGovern,2
+POR 2022-27,Paul F. Toner,3
+POR 2022-27,Burhan Azeem,4
+POR 2022-27,Quinton Zondervan,5
+POR 2022-28,Marc C. McGovern,1
+POR 2022-28,Sumbul Siddiqui,2
+POR 2022-28,E. Denise Simmons,3
+POR 2022-28,Alanna Mallon,4
+POR 2022-28,Burhan Azeem,5
+POR 2022-28,Dennis J. Carlone,6
+POR 2022-28,Patricia Nolan,7
+POR 2022-28,Paul F. Toner,8
+POR 2022-28,Quinton Zondervan,9
+POR 2022-29,Marc C. McGovern,1
+POR 2022-29,Alanna Mallon,2
+POR 2022-29,E. Denise Simmons,3
+POR 2022-29,Paul F. Toner,4
+POR 2022-29,Dennis J. Carlone,5
+POR 2022-30,Alanna Mallon,1
+POR 2022-30,Sumbul Siddiqui,2
+POR 2022-30,Patricia Nolan,3
+POR 2022-31,Sumbul Siddiqui,1
+POR 2022-32,Sumbul Siddiqui,1
+POR 2022-32,Quinton Zondervan,2
+POR 2022-32,E. Denise Simmons,3
+POR 2022-32,Dennis J. Carlone,4
+POR 2022-33,Burhan Azeem,1
+POR 2022-34,Quinton Zondervan,1
+POR 2022-34,Sumbul Siddiqui,2
+POR 2022-34,Burhan Azeem,3
+POR 2022-34,Patricia Nolan,4
+POR 2022-35,Marc C. McGovern,1
+POR 2022-35,E. Denise Simmons,2
+POR 2022-35,Alanna Mallon,3
+POR 2022-36,Sumbul Siddiqui,1
+POR 2022-37,Sumbul Siddiqui,1
+POR 2022-38,Alanna Mallon,1
+POR 2022-38,Marc C. McGovern,2
+POR 2022-38,Quinton Zondervan,3
+POR 2022-38,Sumbul Siddiqui,4
+POR 2022-39,E. Denise Simmons,1
+POR 2022-39,Marc C. McGovern,2
+POR 2022-40,Sumbul Siddiqui,1
+POR 2022-40,E. Denise Simmons,2
+POR 2022-41,Alanna Mallon,1
+POR 2022-42,Alanna Mallon,1
+POR 2022-42,Quinton Zondervan,2
+POR 2022-43,Paul F. Toner,1
+POR 2022-43,Patricia Nolan,2
+POR 2022-43,E. Denise Simmons,3
+POR 2022-43,Alanna Mallon,4
+POR 2022-44,Quinton Zondervan,1
+POR 2022-44,Alanna Mallon,2
+POR 2022-44,Paul F. Toner,3
+POR 2022-44,Dennis J. Carlone,4
+POR 2022-45,Patricia Nolan,1
+POR 2022-46,Burhan Azeem,1
+POR 2022-46,Alanna Mallon,2
+POR 2022-46,Quinton Zondervan,3
+POR 2022-46,Marc C. McGovern,4
+POR 2022-47,Alanna Mallon,1
+POR 2022-47,Sumbul Siddiqui,2
+POR 2022-47,Burhan Azeem,3
+POR 2022-47,Dennis J. Carlone,4
+POR 2022-47,E. Denise Simmons,5
+POR 2022-47,Marc C. McGovern,6
+POR 2022-47,Patricia Nolan,7
+POR 2022-47,Paul F. Toner,8
+POR 2022-47,Quinton Zondervan,9
+POR 2022-48,Burhan Azeem,1
+POR 2022-48,Quinton Zondervan,2
+POR 2022-48,Alanna Mallon,3
+POR 2022-48,Marc C. McGovern,4
+POR 2022-49,Paul F. Toner,1
+POR 2022-50,Marc C. McGovern,1
+POR 2022-50,E. Denise Simmons,2
+POR 2022-50,Quinton Zondervan,3
+POR 2022-50,Burhan Azeem,4
+POR 2022-50,Alanna Mallon,5
+POR 2022-50,Dennis J. Carlone,6
+POR 2022-50,Patricia Nolan,7
+POR 2022-50,Paul F. Toner,8
+POR 2022-50,Sumbul Siddiqui,9
+POR 2022-51,Sumbul Siddiqui,1
+POR 2022-51,Marc C. McGovern,2
+POR 2022-51,Quinton Zondervan,3
+POR 2022-51,E. Denise Simmons,4
+POR 2022-52,Sumbul Siddiqui,1
+POR 2022-52,Alanna Mallon,2
+POR 2022-52,Patricia Nolan,3
+POR 2022-53,Quinton Zondervan,1
+POR 2022-53,Sumbul Siddiqui,2
+POR 2022-54,Alanna Mallon,1
+POR 2022-54,Sumbul Siddiqui,2
+POR 2022-54,Marc C. McGovern,3
+POR 2022-54,Paul F. Toner,4
+POR 2022-55,Patricia Nolan,1
+POR 2022-55,Alanna Mallon,2
+POR 2022-55,Sumbul Siddiqui,3
+POR 2022-56,Patricia Nolan,1
+POR 2022-56,Paul F. Toner,2
+POR 2022-56,E. Denise Simmons,3
+POR 2022-57,Sumbul Siddiqui,1
+POR 2022-58,Sumbul Siddiqui,1
+POR 2022-58,Alanna Mallon,2
+POR 2022-58,Quinton Zondervan,3
+POR 2022-58,E. Denise Simmons,4
+POR 2022-58,Burhan Azeem,5
+POR 2022-58,Dennis J. Carlone,6
+POR 2022-58,Marc C. McGovern,7
+POR 2022-58,Patricia Nolan,8
+POR 2022-58,Paul F. Toner,9
+POR 2022-59,Sumbul Siddiqui,1
+POR 2022-60,Sumbul Siddiqui,1
+POR 2022-60,Alanna Mallon,2
+POR 2022-60,Marc C. McGovern,3
+POR 2022-60,Burhan Azeem,4
+POR 2022-61,Quinton Zondervan,1
+POR 2022-61,Paul F. Toner,2
+POR 2022-62,Sumbul Siddiqui,1
+POR 2022-63,Quinton Zondervan,1
+POR 2022-63,Patricia Nolan,2
+POR 2022-63,Marc C. McGovern,3
+POR 2022-63,Burhan Azeem,4
+POR 2022-63,Alanna Mallon,5
+POR 2022-63,Dennis J. Carlone,6
+POR 2022-63,E. Denise Simmons,7
+POR 2022-63,Paul F. Toner,8
+POR 2022-63,Sumbul Siddiqui,9
+POR 2022-64,Patricia Nolan,1
+POR 2022-64,Alanna Mallon,2
+POR 2022-64,Burhan Azeem,3
+POR 2022-64,Dennis J. Carlone,4
+POR 2022-64,E. Denise Simmons,5
+POR 2022-64,Marc C. McGovern,6
+POR 2022-64,Paul F. Toner,7
+POR 2022-64,Quinton Zondervan,8
+POR 2022-64,Sumbul Siddiqui,9
+POR 2022-65,Alanna Mallon,1
+POR 2022-65,Marc C. McGovern,2
+POR 2022-65,Sumbul Siddiqui,3
+POR 2022-65,Burhan Azeem,4
+POR 2022-65,Dennis J. Carlone,5
+POR 2022-65,E. Denise Simmons,6
+POR 2022-65,Patricia Nolan,7
+POR 2022-65,Paul F. Toner,8
+POR 2022-65,Quinton Zondervan,9
+POR 2022-66,Alanna Mallon,1
+POR 2022-66,Patricia Nolan,2
+POR 2022-66,E. Denise Simmons,3
+POR 2022-66,Dennis J. Carlone,4
+POR 2022-67,Paul F. Toner,1
+POR 2022-67,Dennis J. Carlone,2
+POR 2022-67,E. Denise Simmons,3
+POR 2022-68,Patricia Nolan,1
+POR 2022-68,Sumbul Siddiqui,2
+POR 2022-69,Sumbul Siddiqui,1
+POR 2022-69,Alanna Mallon,2
+POR 2022-69,Patricia Nolan,3
+POR 2022-69,Dennis J. Carlone,4
+POR 2022-70,Paul F. Toner,1
+POR 2022-70,Dennis J. Carlone,2
+POR 2022-70,E. Denise Simmons,3
+POR 2022-71,Sumbul Siddiqui,1
+RES 2022-87,Paul F. Toner,1
+RES 2022-88,Paul F. Toner,1
+RES 2022-89,Paul F. Toner,1
+RES 2022-90,Paul F. Toner,1
+RES 2022-91,Paul F. Toner,1
+RES 2022-92,Paul F. Toner,1
+RES 2022-93,Paul F. Toner,1
+RES 2022-94,Paul F. Toner,1
+POR 2022-72,Alanna Mallon,1
+POR 2022-72,Sumbul Siddiqui,2
+POR 2022-72,Burhan Azeem,3
+POR 2022-72,Marc C. McGovern,4
+POR 2022-73,Alanna Mallon,1
+POR 2022-73,Patricia Nolan,2
+POR 2022-73,Burhan Azeem,3
+POR 2022-74,Alanna Mallon,1
+POR 2022-74,Dennis J. Carlone,2
+POR 2022-74,Marc C. McGovern,3
+POR 2022-74,E. Denise Simmons,4
+POR 2022-74,Patricia Nolan,5
+POR 2022-74,Paul F. Toner,6
+POR 2022-74,Quinton Zondervan,7
+POR 2022-74,Sumbul Siddiqui,8
+POR 2022-75,Burhan Azeem,1
+POR 2022-76,Alanna Mallon,1
+POR 2022-76,Burhan Azeem,2
+POR 2022-76,Dennis J. Carlone,3
+POR 2022-76,Marc C. McGovern,4
+POR 2022-76,Patricia Nolan,5
+POR 2022-76,Paul F. Toner,6
+POR 2022-76,Quinton Zondervan,7
+POR 2022-76,Sumbul Siddiqui,8
+POR 2022-77,Alanna Mallon,1
+POR 2022-77,Burhan Azeem,2
+POR 2022-77,Dennis J. Carlone,3
+POR 2022-77,Marc C. McGovern,4
+POR 2022-77,Patricia Nolan,5
+POR 2022-77,Paul F. Toner,6
+POR 2022-77,Quinton Zondervan,7
+POR 2022-77,Sumbul Siddiqui,8
+POR 2022-78,Quinton Zondervan,1
+POR 2022-78,Patricia Nolan,2
+POR 2022-78,Sumbul Siddiqui,3
+POR 2022-79,Sumbul Siddiqui,1
+POR 2022-79,Alanna Mallon,2
+POR 2022-79,E. Denise Simmons,3
+POR 2022-79,Patricia Nolan,4
+POR 2022-80,Sumbul Siddiqui,1
+POR 2022-80,Alanna Mallon,2
+POR 2022-80,Burhan Azeem,3
+POR 2022-80,Quinton Zondervan,4
+POR 2022-81,Quinton Zondervan,1
+POR 2022-81,Alanna Mallon,2
+POR 2022-81,Burhan Azeem,3
+POR 2022-81,Dennis J. Carlone,4
+POR 2022-81,Marc C. McGovern,5
+POR 2022-81,Patricia Nolan,6
+POR 2022-81,Paul F. Toner,7
+POR 2022-81,Sumbul Siddiqui,8
+POR 2022-82,Burhan Azeem,1
+POR 2022-82,Alanna Mallon,2
+POR 2022-82,Dennis J. Carlone,3
+POR 2022-82,Marc C. McGovern,4
+POR 2022-82,Patricia Nolan,5
+POR 2022-82,Paul F. Toner,6
+POR 2022-82,Sumbul Siddiqui,7
+POR 2022-82,Quinton Zondervan,8
+POR 2022-83,Paul F. Toner,1
+POR 2022-83,Marc C. McGovern,2
+POR 2022-83,E. Denise Simmons,3
+POR 2022-84,E. Denise Simmons,1
+POR 2022-84,Burhan Azeem,2
+POR 2022-84,Dennis J. Carlone,3
+POR 2022-84,Marc C. McGovern,4
+POR 2022-85,E. Denise Simmons,1
+POR 2022-85,Burhan Azeem,2
+POR 2022-85,Dennis J. Carlone,3
+POR 2022-85,Marc C. McGovern,4
+POR 2022-86,Dennis J. Carlone,1
+POR 2022-86,Burhan Azeem,2
+POR 2022-86,E. Denise Simmons,3
+POR 2022-86,Marc C. McGovern,4
+POR 2022-87,Alanna Mallon,1
+POR 2022-87,Burhan Azeem,2
+POR 2022-87,Marc C. McGovern,3
+POR 2022-87,E. Denise Simmons,4
+POR 2022-87,Dennis J. Carlone,5
+POR 2022-87,Patricia Nolan,6
+POR 2022-87,Paul F. Toner,7
+POR 2022-87,Quinton Zondervan,8
+POR 2022-87,Sumbul Siddiqui,9
+POR 2022-88,Sumbul Siddiqui,1
+POR 2022-88,Alanna Mallon,2
+POR 2022-88,Marc C. McGovern,3
+POR 2022-89,E. Denise Simmons,1
+POR 2022-89,Alanna Mallon,2
+POR 2022-89,Sumbul Siddiqui,3
+POR 2022-90,E. Denise Simmons,1
+POR 2022-90,Alanna Mallon,2
+POR 2022-90,Sumbul Siddiqui,3
+POR 2022-91,Alanna Mallon,1
+POR 2022-91,Sumbul Siddiqui,2
+POR 2022-91,E. Denise Simmons,3
+POR 2022-92,Patricia Nolan,1
+POR 2022-92,Quinton Zondervan,2
+POR 2022-92,Paul F. Toner,3
+POR 2022-92,Dennis J. Carlone,4
+POR 2022-93,Sumbul Siddiqui,1
+POR 2022-93,Alanna Mallon,2
+POR 2022-93,E. Denise Simmons,3
+POR 2022-93,Quinton Zondervan,4
+POR 2022-94,Patricia Nolan,1
+POR 2022-94,Sumbul Siddiqui,2
+POR 2022-94,Alanna Mallon,3
+POR 2022-95,Quinton Zondervan,1
+POR 2022-95,Dennis J. Carlone,2
+POR 2022-96,Paul F. Toner,1
+POR 2022-96,E. Denise Simmons,2
+POR 2022-97,Alanna Mallon,1
+POR 2022-98,Alanna Mallon,1
+POR 2022-99,E. Denise Simmons,1
+POR 2022-100,E. Denise Simmons,1
+POR 2022-101,E. Denise Simmons,1
+POR 2022-102,E. Denise Simmons,1
+POR 2022-103,Dennis J. Carlone,1
+POR 2022-103,Patricia Nolan,2
+POR 2022-104,Marc C. McGovern,1
+POR 2022-104,Paul F. Toner,2
+POR 2022-105,Burhan Azeem,1
+POR 2022-105,Patricia Nolan,2
+POR 2022-105,Dennis J. Carlone,3
+POR 2022-106,Sumbul Siddiqui,1
+POR 2022-107,E. Denise Simmons,1
+POR 2022-108,Sumbul Siddiqui,1
+POR 2022-108,Marc C. McGovern,2
+POR 2022-108,Quinton Zondervan,3
+POR 2022-108,Burhan Azeem,4
+POR 2022-109,Quinton Zondervan,1
+POR 2022-109,Marc C. McGovern,2
+POR 2022-109,Sumbul Siddiqui,3
+POR 2022-109,Dennis J. Carlone,4
+POR 2022-110,E. Denise Simmons,1
+POR 2022-111,E. Denise Simmons,1
+POR 2022-112,Sumbul Siddiqui,1
+POR 2022-112,E. Denise Simmons,2
+POR 2022-113,Paul F. Toner,1
+POR 2022-114,Sumbul Siddiqui,1
+POR 2022-114,Patricia Nolan,2
+POR 2022-115,Alanna Mallon,1
+POR 2022-116,Alanna Mallon,1
+POR 2022-117,Marc C. McGovern,1
+POR 2022-118,Marc C. McGovern,1
+POR 2022-119,E. Denise Simmons,1
+POR 2022-120,E. Denise Simmons,1
+POR 2022-121,E. Denise Simmons,1
+POR 2022-121,Sumbul Siddiqui,2
+POR 2022-122,Quinton Zondervan,1
+POR 2022-123,Patricia Nolan,1
+POR 2022-123,Quinton Zondervan,2
+POR 2022-123,Burhan Azeem,3
+POR 2022-123,Sumbul Siddiqui,4
+POR 2022-124,Marc C. McGovern,1
+POR 2022-125,Alanna Mallon,1
+POR 2022-125,Marc C. McGovern,2
+POR 2022-125,Paul F. Toner,3
+POR 2022-125,Burhan Azeem,4
+POR 2022-125,Sumbul Siddiqui,5
+POR 2022-125,Dennis J. Carlone,6
+POR 2022-125,E. Denise Simmons,7
+POR 2022-125,Patricia Nolan,8
+POR 2022-125,Quinton Zondervan,9
+POR 2022-126,Dennis J. Carlone,1
+POR 2022-126,Burhan Azeem,2
+POR 2022-126,Patricia Nolan,3
+POR 2022-126,Sumbul Siddiqui,4
+POR 2022-126,Quinton Zondervan,5
+POR 2022-127,Marc C. McGovern,1
+POR 2022-127,Quinton Zondervan,2
+POR 2022-127,Burhan Azeem,3
+POR 2022-127,Alanna Mallon,4
+POR 2022-127,Dennis J. Carlone,5
+POR 2022-127,Patricia Nolan,6
+POR 2022-127,Sumbul Siddiqui,7
+POR 2022-128,Marc C. McGovern,1
+POR 2022-128,Burhan Azeem,2
+POR 2022-129,Patricia Nolan,1
+POR 2022-129,Sumbul Siddiqui,2
+POR 2022-129,Dennis J. Carlone,3
+POR 2022-129,Alanna Mallon,4
+POR 2022-130,Sumbul Siddiqui,1
+POR 2022-130,Alanna Mallon,2
+POR 2022-130,E. Denise Simmons,3
+POR 2022-130,Patricia Nolan,4
+POR 2022-130,Burhan Azeem,5
+POR 2022-130,Dennis J. Carlone,6
+POR 2022-130,Marc C. McGovern,7
+POR 2022-130,Paul F. Toner,8
+POR 2022-130,Quinton Zondervan,9
+POR 2022-131,Quinton Zondervan,1
+POR 2022-131,Alanna Mallon,2
+POR 2022-131,Patricia Nolan,3
+POR 2022-131,Sumbul Siddiqui,4
+POR 2022-131,Marc C. McGovern,5
+POR 2022-132,Marc C. McGovern,1
+POR 2022-133,Marc C. McGovern,1
+POR 2022-133,Paul F. Toner,2
+POR 2022-133,Alanna Mallon,3
+POR 2022-134,Alanna Mallon,1
+POR 2022-134,Sumbul Siddiqui,2
+POR 2022-135,Marc C. McGovern,1
+POR 2022-136,Burhan Azeem,1
+POR 2022-136,Dennis J. Carlone,2
+POR 2022-136,Patricia Nolan,3
+POR 2022-136,Quinton Zondervan,4
+POR 2022-137,E. Denise Simmons,1
+POR 2022-137,Burhan Azeem,2
+POR 2022-138,E. Denise Simmons,1
+POR 2022-139,Quinton Zondervan,1
+POR 2022-139,Marc C. McGovern,2
+POR 2022-139,Burhan Azeem,3
+POR 2022-139,Sumbul Siddiqui,4
+POR 2022-139,E. Denise Simmons,5
+POR 2022-140,Quinton Zondervan,1
+POR 2022-140,Sumbul Siddiqui,2
+POR 2022-140,E. Denise Simmons,3
+POR 2022-140,Burhan Azeem,4
+POR 2022-141,Alanna Mallon,1
+POR 2022-141,Marc C. McGovern,2
+POR 2022-141,Burhan Azeem,3
+POR 2022-142,Quinton Zondervan,1
+POR 2022-142,Sumbul Siddiqui,2
+POR 2022-142,Dennis J. Carlone,3
+POR 2022-143,Quinton Zondervan,1
+POR 2022-143,Burhan Azeem,2
+POR 2022-143,Dennis J. Carlone,3
+POR 2022-143,Patricia Nolan,4
+POR 2022-143,Sumbul Siddiqui,5
+POR 2022-144,Burhan Azeem,1
+POR 2022-144,Alanna Mallon,2
+POR 2022-144,E. Denise Simmons,3
+POR 2022-144,Sumbul Siddiqui,4
+POR 2022-145,Patricia Nolan,1
+POR 2022-145,Burhan Azeem,2
+POR 2022-145,Sumbul Siddiqui,3
+POR 2022-145,Alanna Mallon,4
+POR 2022-146,Burhan Azeem,1
+POR 2022-146,Alanna Mallon,2
+POR 2022-146,Marc C. McGovern,3
+POR 2022-147,Paul F. Toner,1
+POR 2022-147,Sumbul Siddiqui,2
+POR 2022-147,Dennis J. Carlone,3
+POR 2022-147,Burhan Azeem,4
+POR 2022-147,Alanna Mallon,5
+POR 2022-147,City Clerk Diane P. LeBlanc,6
+POR 2022-147,E. Denise Simmons,7
+POR 2022-147,Marc C. McGovern,8
+POR 2022-147,Patricia Nolan,9
+POR 2022-147,Quinton Zondervan,10
+POR 2022-148,Burhan Azeem,1
+POR 2022-148,Alanna Mallon,2
+POR 2022-148,Dennis J. Carlone,3
+POR 2022-148,E. Denise Simmons,4
+POR 2022-148,Marc C. McGovern,5
+POR 2022-148,Patricia Nolan,6
+POR 2022-148,Paul F. Toner,7
+POR 2022-148,Quinton Zondervan,8
+POR 2022-148,Sumbul Siddiqui,9
+POR 2022-149,Alanna Mallon,1
+POR 2022-149,Sumbul Siddiqui,2
+POR 2022-150,Quinton Zondervan,1
+POR 2022-151,Alanna Mallon,1
+POR 2022-152,Marc C. McGovern,1
+POR 2022-152,E. Denise Simmons,2
+POR 2022-152,Burhan Azeem,3
+POR 2022-152,Paul F. Toner,4
+POR 2022-153,E. Denise Simmons,1
+POR 2022-153,Burhan Azeem,2
+POR 2022-154,E. Denise Simmons,1
+POR 2022-154,Burhan Azeem,2
+POR 2022-154,Sumbul Siddiqui,3
+POR 2022-154,Paul F. Toner,4
+POR 2022-155,E. Denise Simmons,1
+POR 2022-156,Alanna Mallon,1
+POR 2022-156,Patricia Nolan,2
+POR 2022-156,Sumbul Siddiqui,3
+POR 2022-157,Sumbul Siddiqui,1
+POR 2022-157,Alanna Mallon,2
+POR 2022-157,Burhan Azeem,3
+POR 2022-157,Dennis J. Carlone,4
+POR 2022-158,Marc C. McGovern,1
+POR 2022-158,Sumbul Siddiqui,2
+POR 2022-158,Alanna Mallon,3
+POR 2022-158,E. Denise Simmons,4
+POR 2022-159,Patricia Nolan,1
+POR 2022-159,Quinton Zondervan,2
+POR 2022-159,Alanna Mallon,3
+POR 2022-159,Burhan Azeem,4
+POR 2022-160,Patricia Nolan,1
+POR 2022-160,Sumbul Siddiqui,2
+POR 2022-160,E. Denise Simmons,3
+POR 2022-160,Alanna Mallon,4
+POR 2022-161,Quinton Zondervan,1
+POR 2022-161,Marc C. McGovern,2
+POR 2022-162,Quinton Zondervan,1
+POR 2022-162,Sumbul Siddiqui,2
+POR 2022-163,Sumbul Siddiqui,1
+POR 2022-163,Alanna Mallon,2
+POR 2022-163,Burhan Azeem,3
+POR 2022-163,Dennis J. Carlone,4
+POR 2022-163,E. Denise Simmons,5
+POR 2022-163,Marc C. McGovern,6
+POR 2022-163,Patricia Nolan,7
+POR 2022-163,Paul F. Toner,8
+POR 2022-163,Quinton Zondervan,9
+POR 2022-164,Paul F. Toner,1
+POR 2022-164,Alanna Mallon,2
+POR 2022-164,Burhan Azeem,3
+POR 2022-164,Dennis J. Carlone,4
+POR 2022-164,E. Denise Simmons,5
+POR 2022-164,Marc C. McGovern,6
+POR 2022-164,Patricia Nolan,7
+POR 2022-164,Quinton Zondervan,8
+POR 2022-164,Sumbul Siddiqui,9
+POR 2022-165,Alanna Mallon,1
+POR 2022-166,E. Denise Simmons,1
+POR 2022-167,Marc C. McGovern,1
+POR 2022-167,Quinton Zondervan,2
+POR 2022-168,Paul F. Toner,1
+POR 2022-168,Marc C. McGovern,2
+POR 2022-168,Burhan Azeem,3
+POR 2022-168,E. Denise Simmons,4
+POR 2022-169,Paul F. Toner,1
+POR 2022-169,Dennis J. Carlone,2
+POR 2022-169,Burhan Azeem,3
+POR 2022-169,Patricia Nolan,4
+POR 2022-170,Burhan Azeem,1
+POR 2022-170,E. Denise Simmons,2
+POR 2022-171,Paul F. Toner,1
+POR 2022-171,Dennis J. Carlone,2
+POR 2022-171,E. Denise Simmons,3
+POR 2022-171,Patricia Nolan,4
+POR 2022-172,Paul F. Toner,1
+POR 2022-173,Paul F. Toner,1
+POR 2022-173,Marc C. McGovern,2
+POR 2022-174,Quinton Zondervan,1
+POR 2022-174,Marc C. McGovern,2
+POR 2022-174,Burhan Azeem,3
+POR 2022-176,Quinton Zondervan,1
+POR 2022-177,Quinton Zondervan,1
+POR 2022-178,E. Denise Simmons,1
+POR 2022-178,Sumbul Siddiqui,2
+POR 2022-178,Paul F. Toner,3
+POR 2022-178,Marc C. McGovern,4
+POR 2022-178,Alanna Mallon,5
+POR 2022-178,Burhan Azeem,6
+POR 2022-178,Dennis J. Carlone,7
+POR 2022-178,Patricia Nolan,8
+POR 2022-178,Quinton Zondervan,9
+POR 2022-179,E. Denise Simmons,1
+POR 2022-179,Burhan Azeem,2
+POR 2022-179,Marc C. McGovern,3
+POR 2022-179,Paul F. Toner,4
+POR 2022-180,Paul F. Toner,1
+POR 2022-180,Alanna Mallon,2
+POR 2022-180,E. Denise Simmons,3
+POR 2022-180,Marc C. McGovern,4
+POR 2022-181,Paul F. Toner,1
+POR 2022-181,Dennis J. Carlone,2
+POR 2022-181,Burhan Azeem,3
+POR 2022-181,Patricia Nolan,4
+POR 2022-182,Paul F. Toner,1
+POR 2022-182,Patricia Nolan,2
+POR 2022-182,Marc C. McGovern,3
+POR 2022-182,E. Denise Simmons,4
+POR 2022-183,Sumbul Siddiqui,1
+POR 2022-183,Quinton Zondervan,2
+POR 2022-183,Dennis J. Carlone,3
+POR 2022-183,Burhan Azeem,4
+POR 2022-183,Marc C. McGovern,5
+POR 2022-183,Patricia Nolan,6
+POR 2022-184,Alanna Mallon,1
+POR 2022-184,Quinton Zondervan,2
+POR 2022-184,Sumbul Siddiqui,3
+POR 2022-185,Quinton Zondervan,1
+POR 2022-185,Alanna Mallon,2
+POR 2022-185,Marc C. McGovern,3
+POR 2022-186,Quinton Zondervan,1
+POR 2022-187,Patricia Nolan,1
+POR 2022-187,Paul F. Toner,2
+POR 2022-187,Quinton Zondervan,3
+POR 2022-187,Sumbul Siddiqui,4
+POR 2022-187,Dennis J. Carlone,5
+POR 2022-188,Alanna Mallon,1
+POR 2022-262,Sumbul Siddiqui,1
+POR 2022-263,E. Denise Simmons,1
+POR 2022-264,Alanna Mallon,1
+POR 2022-264,Sumbul Siddiqui,2
+POR 2022-264,Marc C. McGovern,3
+POR 2022-264,Quinton Zondervan,4
+POR 2022-264,Burhan Azeem,5
+POR 2022-313,Dennis J. Carlone,1
+POR 2022-175,Quinton Zondervan,1
+POR 2022-265,Alanna Mallon,1
+POR 2022-266,Alanna Mallon,1
+POR 2022-266,Burhan Azeem,2
+POR 2022-266,E. Denise Simmons,3
+POR 2022-267,E. Denise Simmons,1
+POR 2022-267,Paul F. Toner,2
+POR 2022-267,Marc C. McGovern,3
+POR 2022-267,Burhan Azeem,4
+POR 2022-268,Patricia Nolan,1
+POR 2022-268,Quinton Zondervan,2
+POR 2022-268,Alanna Mallon,3
+POR 2022-268,Burhan Azeem,4
+POR 2022-268,Dennis J. Carlone,5
+POR 2022-268,E. Denise Simmons,6
+POR 2022-268,Marc C. McGovern,7
+POR 2022-268,Paul F. Toner,8
+POR 2022-268,Sumbul Siddiqui,9
+POR 2022-269,E. Denise Simmons,1
+POR 2022-270,Quinton Zondervan,1
+POR 2022-271,Paul F. Toner,1
+POR 2022-272,Alanna Mallon,1
+POR 2022-273,Alanna Mallon,1
+POR 2022-274,Alanna Mallon,1
+POR 2022-275,Patricia Nolan,1
+POR 2022-275,Dennis J. Carlone,2
+POR 2022-275,Quinton Zondervan,3
+POR 2022-276,Quinton Zondervan,1
+POR 2022-277,E. Denise Simmons,1
+POR 2022-278,Alanna Mallon,1
+POR 2022-279,Sumbul Siddiqui,1
+POR 2022-280,Sumbul Siddiqui,1
+POR 2022-281,Patricia Nolan,1
+POR 2022-281,Alanna Mallon,2
+POR 2022-281,Sumbul Siddiqui,3
+POR 2022-282,Paul F. Toner,1
+POR 2022-282,E. Denise Simmons,2
+POR 2022-282,Dennis J. Carlone,3
+POR 2022-283,Alanna Mallon,1
+POR 2022-283,Burhan Azeem,2
+POR 2022-283,Dennis J. Carlone,3
+POR 2022-283,Quinton Zondervan,4
+POR 2022-283,Marc C. McGovern,5
+POR 2022-283,Patricia Nolan,6
+POR 2022-284,Paul F. Toner,1
+POR 2022-284,E. Denise Simmons,2
+POR 2022-284,Patricia Nolan,3
+POR 2022-285,Sumbul Siddiqui,1
+POR 2022-285,Alanna Mallon,2
+POR 2022-286,Sumbul Siddiqui,1
+POR 2022-287,Sumbul Siddiqui,1
+POR 2022-287,Patricia Nolan,2
+POR 2022-287,Dennis J. Carlone,3
+POR 2022-288,Patricia Nolan,1
+POR 2022-288,Burhan Azeem,2
+POR 2022-288,Alanna Mallon,3
+POR 2022-288,Paul F. Toner,4
+POR 2022-289,Patricia Nolan,1
+POR 2022-289,Quinton Zondervan,2
+POR 2022-289,Alanna Mallon,3
+POR 2022-289,Sumbul Siddiqui,4
+POR 2022-290,Quinton Zondervan,1
+POR 2022-291,Paul F. Toner,1
+POR 2022-291,Alanna Mallon,2
+POR 2022-291,Sumbul Siddiqui,3
+POR 2022-292,Alanna Mallon,1
+POR 2022-293,Alanna Mallon,1
+POR 2022-294,Alanna Mallon,1
+POR 2022-295,Alanna Mallon,1
+POR 2022-296,Alanna Mallon,1
+POR 2022-297,Alanna Mallon,1
+POR 2022-298,Alanna Mallon,1
+POR 2022-299,Alanna Mallon,1
+POR 2022-300,Alanna Mallon,1
+POR 2022-301,Alanna Mallon,1
+POR 2022-302,Alanna Mallon,1
+POR 2022-303,Alanna Mallon,1
+POR 2022-304,Alanna Mallon,1
+POR 2022-305,Alanna Mallon,1
+POR 2022-306,Burhan Azeem,1
+POR 2022-306,Marc C. McGovern,2
+POR 2022-306,E. Denise Simmons,3
+POR 2022-306,Quinton Zondervan,4
+POR 2022-307,Sumbul Siddiqui,1
+POR 2022-307,Alanna Mallon,2
+POR 2022-307,E. Denise Simmons,3
+POR 2022-307,Marc C. McGovern,4
+POR 2022-308,Sumbul Siddiqui,1
+POR 2022-309,Dennis J. Carlone,1
+POR 2022-310,Paul F. Toner,1
+POR 2022-310,Marc C. McGovern,2
+POR 2022-310,E. Denise Simmons,3
+POR 2022-311,Alanna Mallon,1
+POR 2022-311,Sumbul Siddiqui,2
+POR 2022-312,Quinton Zondervan,1
+POR 2022-312,Sumbul Siddiqui,2
+POR 2022-312,Patricia Nolan,3
+POR 2022-312,Burhan Azeem,4
+POR 2022-314,Quinton Zondervan,1
+POR 2022-314,Marc C. McGovern,2
+POR 2022-315,Quinton Zondervan,1
+POR 2022-315,Marc C. McGovern,2
+POR 2022-316,Quinton Zondervan,1
+POR 2022-316,Marc C. McGovern,2
+POR 2022-317,Patricia Nolan,1
+POR 2022-317,Quinton Zondervan,2
+POR 2022-317,Sumbul Siddiqui,3
+POR 2022-317,Paul F. Toner,4
+POR 2023-1,Dennis J. Carlone,1
+POR 2023-1,Paul F. Toner,2
+POR 2023-2,Alanna Mallon,1
+POR 2023-2,Quinton Zondervan,2
+POR 2023-2,Marc C. McGovern,3
+POR 2023-3,Sumbul Siddiqui,1
+POR 2023-4,Patricia Nolan,1
+POR 2023-4,Quinton Zondervan,2
+POR 2023-4,Sumbul Siddiqui,3
+POR 2023-5,Quinton Zondervan,1
+POR 2023-5,Sumbul Siddiqui,2
+POR 2023-5,E. Denise Simmons,3
+POR 2023-6,E. Denise Simmons,1
+POR 2023-7,Quinton Zondervan,1
+POR 2023-8,Marc C. McGovern,1
+POR 2023-9,Marc C. McGovern,1
+POR 2023-9,E. Denise Simmons,2
+POR 2023-10,E. Denise Simmons,1
+POR 2023-10,Paul F. Toner,2
+POR 2023-11,E. Denise Simmons,1
+POR 2023-11,Quinton Zondervan,2
+POR 2023-11,Marc C. McGovern,3
+POR 2023-11,Burhan Azeem,4
+POR 2023-12,Paul F. Toner,1
+POR 2023-13,E. Denise Simmons,1
+POR 2023-14,Quinton Zondervan,1
+POR 2023-15,Marc C. McGovern,1
+POR 2023-15,Sumbul Siddiqui,2
+POR 2023-15,Alanna Mallon,3
+POR 2023-15,Burhan Azeem,4
+POR 2023-15,E. Denise Simmons,5
+POR 2023-15,Paul F. Toner,6
+POR 2023-16,Marc C. McGovern,1
+POR 2023-16,Alanna Mallon,2
+POR 2023-16,Burhan Azeem,3
+POR 2023-16,Quinton Zondervan,4
+POR 2023-17,Alanna Mallon,1
+POR 2023-17,Burhan Azeem,2
+POR 2023-17,Sumbul Siddiqui,3
+POR 2023-17,Marc C. McGovern,4
+POR 2023-18,Patricia Nolan,1
+POR 2023-18,Dennis J. Carlone,2
+POR 2023-19,Burhan Azeem,1
+POR 2023-19,Quinton Zondervan,2
+POR 2023-19,Sumbul Siddiqui,3
+POR 2023-19,Dennis J. Carlone,4
+POR 2023-19,Patricia Nolan,5
+POR 2023-20,Burhan Azeem,1
+POR 2023-20,Paul F. Toner,2
+POR 2023-20,E. Denise Simmons,3
+POR 2023-21,Sumbul Siddiqui,1
+POR 2023-22,Sumbul Siddiqui,1
+POR 2023-23,Sumbul Siddiqui,1
+POR 2023-23,Alanna Mallon,2
+POR 2023-23,Marc C. McGovern,3
+POR 2023-23,Burhan Azeem,4
+POR 2023-24,Patricia Nolan,1
+POR 2023-24,Quinton Zondervan,2
+POR 2023-24,Sumbul Siddiqui,3
+POR 2023-24,Alanna Mallon,4
+POR 2023-25,Sumbul Siddiqui,1
+POR 2023-25,Burhan Azeem,2
+POR 2023-25,Marc C. McGovern,3
+POR 2023-25,Patricia Nolan,4
+POR 2023-25,Alanna Mallon,5
+POR 2023-25,Dennis J. Carlone,6
+POR 2023-25,E. Denise Simmons,7
+POR 2023-25,Paul F. Toner,8
+POR 2023-25,Quinton Zondervan,9
+POR 2023-26,Quinton Zondervan,1
+POR 2023-27,Alanna Mallon,1
+POR 2023-28,Quinton Zondervan,1
+POR 2023-29,Alanna Mallon,1
+POR 2023-29,Patricia Nolan,2
+POR 2023-30,Alanna Mallon,1
+POR 2023-30,Burhan Azeem,2
+POR 2023-30,Sumbul Siddiqui,3
+POR 2023-30,Quinton Zondervan,4
+POR 2023-30,Patricia Nolan,5
+POR 2023-30,Dennis J. Carlone,6
+POR 2023-31,Alanna Mallon,1
+POR 2023-31,Sumbul Siddiqui,2
+POR 2023-31,Marc C. McGovern,3
+POR 2023-32,Alanna Mallon,1
+POR 2023-32,Sumbul Siddiqui,2
+POR 2023-32,Marc C. McGovern,3
+POR 2023-33,Burhan Azeem,1
+POR 2023-33,Quinton Zondervan,2
+POR 2023-33,Patricia Nolan,3
+POR 2023-33,Alanna Mallon,4
+POR 2023-34,Paul F. Toner,1
+POR 2023-34,Marc C. McGovern,2
+POR 2023-34,E. Denise Simmons,3
+POR 2023-34,Dennis J. Carlone,4
+POR 2023-35,Quinton Zondervan,1
+POR 2023-35,Marc C. McGovern,2
+POR 2023-35,Sumbul Siddiqui,3
+POR 2023-35,Patricia Nolan,4
+POR 2023-36,Marc C. McGovern,1
+POR 2023-36,E. Denise Simmons,2
+POR 2023-36,Alanna Mallon,3
+POR 2023-36,Burhan Azeem,4
+POR 2023-37,Quinton Zondervan,1
+POR 2023-38,Alanna Mallon,1
+POR 2023-39,Paul F. Toner,1
+POR 2023-39,Dennis J. Carlone,2
+POR 2023-39,Burhan Azeem,3
+POR 2023-39,Marc C. McGovern,4
+POR 2023-40,Marc C. McGovern,1
+POR 2023-40,Paul F. Toner,2
+POR 2023-40,Alanna Mallon,3
+POR 2023-40,Patricia Nolan,4
+POR 2023-41,Sumbul Siddiqui,1
+POR 2023-42,E. Denise Simmons,1
+POR 2023-43,Alanna Mallon,1
+POR 2023-43,Patricia Nolan,2
+POR 2023-43,Marc C. McGovern,3
+POR 2023-43,Paul F. Toner,4
+POR 2023-44,Quinton Zondervan,1
+POR 2023-44,Alanna Mallon,2
+POR 2023-45,Quinton Zondervan,1
+POR 2023-45,Sumbul Siddiqui,2
+POR 2023-45,Dennis J. Carlone,3
+POR 2023-45,Alanna Mallon,4
+POR 2023-46,Sumbul Siddiqui,1
+POR 2023-46,Quinton Zondervan,2
+POR 2023-46,Marc C. McGovern,3
+POR 2023-46,Alanna Mallon,4
+POR 2023-47,Sumbul Siddiqui,1
+POR 2023-47,Alanna Mallon,2
+POR 2023-47,Marc C. McGovern,3
+POR 2023-47,E. Denise Simmons,4
+POR 2023-47,Burhan Azeem,5
+POR 2023-47,Dennis J. Carlone,6
+POR 2023-47,Patricia Nolan,7
+POR 2023-47,Paul F. Toner,8
+POR 2023-47,Quinton Zondervan,9
+POR 2023-48,Quinton Zondervan,1
+POR 2023-48,Burhan Azeem,2
+POR 2023-48,Sumbul Siddiqui,3
+POR 2023-48,Patricia Nolan,4
+POR 2023-49,Patricia Nolan,1
+POR 2023-49,Sumbul Siddiqui,2
+POR 2023-49,Alanna Mallon,3
+POR 2023-49,Marc C. McGovern,4
+POR 2023-49,Dennis J. Carlone,5
+POR 2023-50,Dennis J. Carlone,1
+POR 2023-50,Sumbul Siddiqui,2
+POR 2023-50,Alanna Mallon,3
+POR 2023-50,Patricia Nolan,4
+POR 2023-51,Dennis J. Carlone,1
+POR 2023-51,Paul F. Toner,2
+POR 2023-52,Paul F. Toner,1
+POR 2023-52,Patricia Nolan,2
+POR 2023-52,E. Denise Simmons,3
+POR 2023-52,Dennis J. Carlone,4
+POR 2023-53,Sumbul Siddiqui,1
+POR 2023-53,Alanna Mallon,2
+POR 2023-53,Marc C. McGovern,3
+POR 2023-53,E. Denise Simmons,4
+POR 2023-53,Burhan Azeem,5
+POR 2023-53,Dennis J. Carlone,6
+POR 2023-53,Patricia Nolan,7
+POR 2023-53,Paul F. Toner,8
+POR 2023-53,Quinton Zondervan,9
+POR 2023-54,Sumbul Siddiqui,1
+POR 2023-54,Alanna Mallon,2
+POR 2023-54,E. Denise Simmons,3
+POR 2023-54,Patricia Nolan,4
+POR 2023-54,Dennis J. Carlone,5
+POR 2023-54,Quinton Zondervan,6
+POR 2023-54,Burhan Azeem,7
+POR 2023-54,Marc C. McGovern,8
+POR 2023-54,Paul F. Toner,9
+POR 2023-55,Patricia Nolan,1
+POR 2023-56,Patricia Nolan,1
+POR 2023-57,Alanna Mallon,1
+POR 2023-57,Sumbul Siddiqui,2
+POR 2023-57,Patricia Nolan,3
+POR 2023-57,E. Denise Simmons,4
+POR 2023-57,Marc C. McGovern,5
+POR 2023-57,Quinton Zondervan,6
+POR 2023-58,Sumbul Siddiqui,1
+POR 2023-58,Alanna Mallon,2
+POR 2023-58,Marc C. McGovern,3
+POR 2023-58,Quinton Zondervan,4
+POR 2023-59,Marc C. McGovern,1
+POR 2023-59,Sumbul Siddiqui,2
+POR 2023-59,Burhan Azeem,3
+POR 2023-59,Alanna Mallon,4
+POR 2023-59,Dennis J. Carlone,5
+POR 2023-59,E. Denise Simmons,6
+POR 2023-59,Patricia Nolan,7
+POR 2023-59,Paul F. Toner,8
+POR 2023-59,Quinton Zondervan,9
+POR 2023-60,Sumbul Siddiqui,1
+POR 2023-60,Marc C. McGovern,2
+POR 2023-60,Quinton Zondervan,3
+POR 2023-61,Dennis J. Carlone,1
+POR 2023-61,Alanna Mallon,2
+POR 2023-61,Burhan Azeem,3
+POR 2023-61,E. Denise Simmons,4
+POR 2023-61,Marc C. McGovern,5
+POR 2023-61,Patricia Nolan,6
+POR 2023-61,Paul F. Toner,7
+POR 2023-61,Quinton Zondervan,8
+POR 2023-61,Sumbul Siddiqui,9
+POR 2023-62,Sumbul Siddiqui,1
+POR 2023-62,Alanna Mallon,2
+POR 2023-62,Burhan Azeem,3
+POR 2023-62,Dennis J. Carlone,4
+POR 2023-62,E. Denise Simmons,5
+POR 2023-62,Marc C. McGovern,6
+POR 2023-62,Patricia Nolan,7
+POR 2023-62,Paul F. Toner,8
+POR 2023-62,Quinton Zondervan,9
+POR 2023-63,Alanna Mallon,1
+POR 2023-64,Sumbul Siddiqui,1
+POR 2023-65,Sumbul Siddiqui,1
+POR 2023-66,Sumbul Siddiqui,1
+POR 2023-67,Quinton Zondervan,1
+POR 2023-68,Patricia Nolan,1
+POR 2023-68,Burhan Azeem,2
+POR 2023-68,Quinton Zondervan,3
+POR 2023-69,Sumbul Siddiqui,1
+POR 2023-70,E. Denise Simmons,1
+POR 2023-71,Patricia Nolan,1
+POR 2023-72,Patricia Nolan,1
+POR 2023-72,Alanna Mallon,2
+POR 2023-72,Sumbul Siddiqui,3
+POR 2023-72,Dennis J. Carlone,4
+POR 2023-73,Patricia Nolan,1
+POR 2023-73,Quinton Zondervan,2
+POR 2023-73,Dennis J. Carlone,3
+POR 2023-74,Quinton Zondervan,1
+POR 2023-74,Sumbul Siddiqui,2
+POR 2023-74,Marc C. McGovern,3
+POR 2023-75,E. Denise Simmons,1
+POR 2023-75,Marc C. McGovern,2
+POR 2023-75,Burhan Azeem,3
+POR 2023-75,Quinton Zondervan,4
+POR 2023-76,Sumbul Siddiqui,1
+POR 2023-76,E. Denise Simmons,2
+POR 2023-76,Paul F. Toner,3
+POR 2023-76,Burhan Azeem,4
+POR 2023-77,Sumbul Siddiqui,1
+POR 2023-78,Quinton Zondervan,1
+POR 2023-78,Marc C. McGovern,2
+POR 2023-79,Patricia Nolan,1
+POR 2023-79,Quinton Zondervan,2
+POR 2023-79,Dennis J. Carlone,3
+POR 2023-79,Burhan Azeem,4
+POR 2023-80,Patricia Nolan,1
+POR 2023-80,Sumbul Siddiqui,2
+POR 2023-80,Quinton Zondervan,3
+POR 2023-80,Dennis J. Carlone,4
+POR 2023-81,Marc C. McGovern,1
+POR 2023-81,Patricia Nolan,2
+POR 2023-82,Sumbul Siddiqui,1
+POR 2023-82,Alanna Mallon,2
+POR 2023-82,Patricia Nolan,3
+POR 2023-82,Quinton Zondervan,4
+POR 2023-82,Burhan Azeem,5
+POR 2023-82,Dennis J. Carlone,6
+POR 2023-82,E. Denise Simmons,7
+POR 2023-82,Marc C. McGovern,8
+POR 2023-82,Paul F. Toner,9
+POR 2023-83,Patricia Nolan,1
+POR 2023-83,Sumbul Siddiqui,2
+POR 2023-83,Burhan Azeem,3
+POR 2023-84,Patricia Nolan,1
+POR 2023-84,Marc C. McGovern,2
+POR 2023-84,Alanna Mallon,3
+POR 2023-84,Quinton Zondervan,4
+POR 2023-85,Patricia Nolan,1
+POR 2023-85,Sumbul Siddiqui,2
+POR 2023-85,Quinton Zondervan,3
+POR 2023-85,Burhan Azeem,4
+POR 2023-85,Dennis J. Carlone,5
+POR 2023-85,Alanna Mallon,6
+POR 2023-85,E. Denise Simmons,7
+POR 2023-85,Marc C. McGovern,8
+POR 2023-85,Paul F. Toner,9
+POR 2023-86,Quinton Zondervan,1
+POR 2023-86,Alanna Mallon,2
+POR 2023-86,Sumbul Siddiqui,3
+POR 2023-86,Dennis J. Carlone,4
+POR 2023-87,Quinton Zondervan,1
+POR 2023-87,Sumbul Siddiqui,2
+POR 2023-87,Alanna Mallon,3
+POR 2023-87,Dennis J. Carlone,4
+POR 2023-88,Quinton Zondervan,1
+POR 2023-89,Patricia Nolan,1
+POR 2023-90,Marc C. McGovern,1
+POR 2023-90,E. Denise Simmons,2
+POR 2023-91,Dennis J. Carlone,1
+POR 2023-91,Sumbul Siddiqui,2
+POR 2023-91,Patricia Nolan,3
+POR 2023-91,Quinton Zondervan,4
+POR 2023-92,Dennis J. Carlone,1
+POR 2023-92,Patricia Nolan,2
+POR 2023-92,Quinton Zondervan,3
+POR 2023-92,Sumbul Siddiqui,4
+POR 2023-93,Quinton Zondervan,1
+POR 2023-94,E. Denise Simmons,1
+POR 2023-95,Burhan Azeem,1
+POR 2023-95,Dennis J. Carlone,2
+POR 2023-95,Patricia Nolan,3
+POR 2023-95,Quinton Zondervan,4
+POR 2023-96,Quinton Zondervan,1
+POR 2023-97,Quinton Zondervan,1
+POR 2023-97,Sumbul Siddiqui,2
+POR 2023-98,Quinton Zondervan,1
+POR 2023-98,Burhan Azeem,2
+POR 2023-99,E. Denise Simmons,1
+POR 2023-100,E. Denise Simmons,1
+POR 2023-100,Sumbul Siddiqui,2
+POR 2023-100,Alanna Mallon,3
+POR 2023-100,Burhan Azeem,4
+POR 2023-100,Dennis J. Carlone,5
+POR 2023-100,Marc C. McGovern,6
+POR 2023-100,Patricia Nolan,7
+POR 2023-100,Paul F. Toner,8
+POR 2023-100,Quinton Zondervan,9
+POR 2023-101,Quinton Zondervan,1
+POR 2023-102,E. Denise Simmons,1
+POR 2023-103,Quinton Zondervan,1
+POR 2023-103,Marc C. McGovern,2
+POR 2023-103,Alanna Mallon,3
+POR 2023-104,Paul F. Toner,1
+POR 2023-104,Sumbul Siddiqui,2
+POR 2023-104,Dennis J. Carlone,3
+POR 2023-104,Patricia Nolan,4
+POR 2023-105,E. Denise Simmons,1
+POR 2023-106,Patricia Nolan,1
+POR 2023-106,Quinton Zondervan,2
+POR 2023-106,Dennis J. Carlone,3
+POR 2023-106,Sumbul Siddiqui,4
+POR 2023-106,Paul F. Toner,5
+POR 2023-107,Sumbul Siddiqui,1
+POR 2023-107,Alanna Mallon,2
+POR 2023-107,E. Denise Simmons,3
+POR 2023-107,Quinton Zondervan,4
+POR 2023-108,Alanna Mallon,1
+POR 2023-108,Patricia Nolan,2
+POR 2023-109,Paul F. Toner,1
+POR 2023-109,Dennis J. Carlone,2
+POR 2023-109,Patricia Nolan,3
+POR 2023-110,Quinton Zondervan,1
+POR 2023-110,Burhan Azeem,2
+POR 2023-110,Dennis J. Carlone,3
+POR 2023-111,Patricia Nolan,1
+POR 2023-112,Patricia Nolan,1
+POR 2023-113,Alanna Mallon,1
+POR 2023-115,Quinton Zondervan,1
+POR 2023-115,Patricia Nolan,2
+POR 2023-115,Sumbul Siddiqui,3
+POR 2023-115,Dennis J. Carlone,4
+POR 2023-116,Quinton Zondervan,1
+POR 2023-116,Patricia Nolan,2
+POR 2023-117,Quinton Zondervan,1
+POR 2023-117,Sumbul Siddiqui,2
+POR 2023-117,Dennis J. Carlone,3
+POR 2023-118,Dennis J. Carlone,1
+POR 2023-118,Sumbul Siddiqui,2
+POR 2023-118,Burhan Azeem,3
+POR 2023-118,Paul F. Toner,4
+POR 2023-119,Burhan Azeem,1
+POR 2023-119,Quinton Zondervan,2
+POR 2023-120,Patricia Nolan,1
+POR 2023-120,Alanna Mallon,2
+POR 2023-120,Burhan Azeem,3
+POR 2023-120,Dennis J. Carlone,4
+POR 2023-120,E. Denise Simmons,5
+POR 2023-120,Marc C. McGovern,6
+POR 2023-120,Paul F. Toner,7
+POR 2023-120,Quinton Zondervan,8
+POR 2023-120,Sumbul Siddiqui,9
+POR 2023-121,Marc C. McGovern,1
+POR 2023-121,Alanna Mallon,2
+POR 2023-121,Burhan Azeem,3
+POR 2023-121,Dennis J. Carlone,4
+POR 2023-121,E. Denise Simmons,5
+POR 2023-121,Patricia Nolan,6
+POR 2023-121,Paul F. Toner,7
+POR 2023-121,Quinton Zondervan,8
+POR 2023-121,Sumbul Siddiqui,9
+POR 2023-122,Patricia Nolan,1
+POR 2023-123,Quinton Zondervan,1
+POR 2023-123,Marc C. McGovern,2
+POR 2023-124,Marc C. McGovern,1
+POR 2023-124,Quinton Zondervan,2
+POR 2023-124,Alanna Mallon,3
+POR 2023-125,Quinton Zondervan,1
+POR 2023-126,Patricia Nolan,1
+POR 2023-126,Sumbul Siddiqui,2
+POR 2023-126,Quinton Zondervan,3
+POR 2023-127,Patricia Nolan,1
+POR 2023-127,Quinton Zondervan,2
+POR 2023-127,Marc C. McGovern,3
+POR 2023-127,Alanna Mallon,4
+POR 2023-128,Quinton Zondervan,1
+POR 2023-128,Marc C. McGovern,2
+POR 2023-128,Sumbul Siddiqui,3
+POR 2023-129,Quinton Zondervan,1
+POR 2023-129,Dennis J. Carlone,2
+POR 2023-130,E. Denise Simmons,1
+POR 2023-130,Paul F. Toner,2
+POR 2023-131,E. Denise Simmons,1
+POR 2023-132,E. Denise Simmons,1
+POR 2023-133,Quinton Zondervan,1
+POR 2023-133,Marc C. McGovern,2
+POR 2023-134,Dennis J. Carlone,1
+POR 2023-134,Sumbul Siddiqui,2
+POR 2023-134,Patricia Nolan,3
+POR 2023-134,Quinton Zondervan,4
+POR 2023-135,Quinton Zondervan,1
+POR 2023-135,Marc C. McGovern,2
+POR 2023-135,Sumbul Siddiqui,3
+POR 2023-135,Patricia Nolan,4
+POR 2023-136,Patricia Nolan,1
+POR 2023-136,Quinton Zondervan,2
+POR 2023-136,Dennis J. Carlone,3
+POR 2023-136,Burhan Azeem,4
+POR 2023-137,Patricia Nolan,1
+POR 2023-137,Burhan Azeem,2
+POR 2023-138,Sumbul Siddiqui,1
+POR 2023-138,Dennis J. Carlone,2
+POR 2023-138,Marc C. McGovern,3
+POR 2023-138,Paul F. Toner,4
+POR 2023-139,Sumbul Siddiqui,1
+POR 2023-139,Marc C. McGovern,2
+POR 2023-139,Burhan Azeem,3
+POR 2023-139,Patricia Nolan,4
+POR 2023-140,Sumbul Siddiqui,1
+POR 2023-140,Patricia Nolan,2
+POR 2023-140,Quinton Zondervan,3
+POR 2023-141,Sumbul Siddiqui,1
+POR 2023-141,Marc C. McGovern,2
+POR 2023-141,E. Denise Simmons,3
+POR 2023-141,Patricia Nolan,4
+POR 2023-141,Alanna Mallon,5
+POR 2023-141,Burhan Azeem,6
+POR 2023-141,Dennis J. Carlone,7
+POR 2023-141,Paul F. Toner,8
+POR 2023-141,Quinton Zondervan,9
+POR 2023-142,Quinton Zondervan,1
+POR 2023-143,Patricia Nolan,1
+POR 2023-143,Dennis J. Carlone,2
+POR 2023-143,Marc C. McGovern,3
+POR 2023-144,Patricia Nolan,1
+POR 2023-144,Marc C. McGovern,2
+POR 2023-145,Quinton Zondervan,1
+POR 2023-145,Alanna Mallon,2
+POR 2023-145,Burhan Azeem,3
+POR 2023-145,Dennis J. Carlone,4
+POR 2023-145,E. Denise Simmons,5
+POR 2023-145,Marc C. McGovern,6
+POR 2023-145,Patricia Nolan,7
+POR 2023-145,Paul F. Toner,8
+POR 2023-145,Sumbul Siddiqui,9
+POR 2023-146,Quinton Zondervan,1
+POR 2023-147,Patricia Nolan,1
+POR 2023-147,Alanna Mallon,2
+POR 2023-147,Paul F. Toner,3
+POR 2023-148,Quinton Zondervan,1
+POR 2023-148,Burhan Azeem,2
+POR 2023-148,Marc C. McGovern,3
+POR 2023-149,Marc C. McGovern,1
+POR 2023-150,E. Denise Simmons,1
+POR 2023-150,Sumbul Siddiqui,2
+POR 2023-151,E. Denise Simmons,1
+POR 2023-152,Paul F. Toner,1
+POR 2023-152,Sumbul Siddiqui,2
+POR 2023-152,Marc C. McGovern,3
+POR 2023-153,E. Denise Simmons,1
+POR 2023-153,Paul F. Toner,2
+POR 2023-154,Sumbul Siddiqui,1
+POR 2023-154,Alanna Mallon,2
+POR 2023-154,E. Denise Simmons,3
+POR 2023-154,Patricia Nolan,4
+POR 2023-155,Patricia Nolan,1
+POR 2023-155,Burhan Azeem,2
+POR 2023-155,Sumbul Siddiqui,3
+POR 2023-156,Patricia Nolan,1
+POR 2023-156,Paul F. Toner,2
+POR 2023-157,Quinton Zondervan,1
+POR 2023-158,Quinton Zondervan,1
+POR 2023-158,Patricia Nolan,2
+POR 2023-159,Quinton Zondervan,1
+POR 2023-160,Burhan Azeem,1
+POR 2023-160,Marc C. McGovern,2
+POR 2023-160,E. Denise Simmons,3
+POR 2023-161,Marc C. McGovern,1
+POR 2023-161,Quinton Zondervan,2
+POR 2023-162,Dennis J. Carlone,1
+POR 2023-162,Patricia Nolan,2
+POR 2023-163,Patricia Nolan,1
+POR 2023-164,Patricia Nolan,1
+POR 2023-165,Patricia Nolan,1
+POR 2023-166,Quinton Zondervan,1
+POR 2023-166,Marc C. McGovern,2
+POR 2023-167,Quinton Zondervan,1
+POR 2023-167,Marc C. McGovern,2
+POR 2023-168,Marc C. McGovern,1
+POR 2023-169,Marc C. McGovern,1
+POR 2023-169,Quinton Zondervan,2
+POR 2023-169,E. Denise Simmons,3
+POR 2023-170,E. Denise Simmons,1
+POR 2023-170,Marc C. McGovern,2
+POR 2023-171,Marc C. McGovern,1
+POR 2023-171,E. Denise Simmons,2
+POR 2023-171,Patricia Nolan,3
+POR 2023-171,Paul F. Toner,4
+POR 2023-172,Dennis J. Carlone,1
+POR 2023-173,Dennis J. Carlone,1
+POR 2023-173,Sumbul Siddiqui,2
+POR 2023-173,Marc C. McGovern,3
+POR 2023-173,Patricia Nolan,4
+POR 2023-174,Sumbul Siddiqui,1
+POR 2023-175,Sumbul Siddiqui,1
+POR 2023-176,Patricia Nolan,1
+POR 2023-176,Quinton Zondervan,2
+POR 2023-176,Sumbul Siddiqui,3
+POR 2023-177,Patricia Nolan,1
+POR 2023-177,Marc C. McGovern,2
+POR 2023-177,Dennis J. Carlone,3
+POR 2023-178,Quinton Zondervan,1
+POR 2023-178,Patricia Nolan,2
+POR 2023-179,E. Denise Simmons,1
+POR 2023-179,Sumbul Siddiqui,2
+POR 2023-180,E. Denise Simmons,1
+POR 2023-181,E. Denise Simmons,1
+POR 2023-182,E. Denise Simmons,1
+POR 2023-182,Paul F. Toner,2
+POR 2023-183,Quinton Zondervan,1
+POR 2023-183,Marc C. McGovern,2
+POR 2023-184,E. Denise Simmons,1
+POR 2023-184,Paul F. Toner,2
+POR 2023-185,E. Denise Simmons,1
+POR 2023-185,Quinton Zondervan,2
+POR 2023-185,Sumbul Siddiqui,3
+POR 2023-186,Sumbul Siddiqui,1
+POR 2023-187,Patricia Nolan,1
+POR 2023-187,Sumbul Siddiqui,2
+POR 2023-187,Paul F. Toner,3
+POR 2023-187,Quinton Zondervan,4
+POR 2023-188,Burhan Azeem,1
+POR 2023-188,Marc C. McGovern,2
+POR 2023-188,Paul F. Toner,3
+POR 2023-189,E. Denise Simmons,1
+POR 2023-189,Paul F. Toner,2
+POR 2023-190,E. Denise Simmons,1
+POR 2023-190,Burhan Azeem,2
+POR 2023-190,Marc C. McGovern,3
+POR 2023-190,Alanna Mallon,4
+POR 2023-190,Dennis J. Carlone,5
+POR 2023-190,Patricia Nolan,6
+POR 2023-190,Paul F. Toner,7
+POR 2023-190,Quinton Zondervan,8
+POR 2023-190,Sumbul Siddiqui,9
+POR 2023-191,E. Denise Simmons,1
+POR 2023-192,Dennis J. Carlone,1
+POR 2023-192,Sumbul Siddiqui,2
+POR 2023-192,Patricia Nolan,3
+POR 2023-193,Patricia Nolan,1
+POR 2023-193,Sumbul Siddiqui,2
+POR 2023-193,Quinton Zondervan,3
+POR 2023-194,Patricia Nolan,1
+POR 2023-195,Patricia Nolan,1
+POR 2023-195,Quinton Zondervan,2
+POR 2023-196,Patricia Nolan,1
+POR 2023-197,Patricia Nolan,1
+POR 2023-197,Sumbul Siddiqui,2
+POR 2023-197,Dennis J. Carlone,3
+POR 2023-197,Quinton Zondervan,4
+POR 2023-198,Sumbul Siddiqui,1
+POR 2023-199,Sumbul Siddiqui,1
+POR 2023-199,Alanna Mallon,2
+POR 2023-199,E. Denise Simmons,3
+POR 2023-200,Quinton Zondervan,1
+POR 2023-200,Dennis J. Carlone,2
+POR 2023-200,Sumbul Siddiqui,3
+POR 2023-200,Patricia Nolan,4
+POR 2023-201,Patricia Nolan,1
+POR 2023-201,Alanna Mallon,2
+POR 2023-202,Dennis J. Carlone,1
+POR 2023-203,Marc C. McGovern,1
+POR 2023-203,Quinton Zondervan,2
+POR 2023-204,Sumbul Siddiqui,1
+POR 2023-205,Sumbul Siddiqui,1
+POR 2023-205,Quinton Zondervan,2
+POR 2023-206,Sumbul Siddiqui,1
+POR 2023-206,E. Denise Simmons,2
+POR 2023-206,Quinton Zondervan,3
+POR 2023-207,E. Denise Simmons,1
+POR 2023-207,Alanna Mallon,2
+POR 2023-207,Burhan Azeem,3
+POR 2023-207,Dennis J. Carlone,4
+POR 2023-207,Marc C. McGovern,5
+POR 2023-207,Patricia Nolan,6
+POR 2023-207,Paul F. Toner,7
+POR 2023-207,Quinton Zondervan,8
+POR 2023-207,Sumbul Siddiqui,9
+POR 2023-208,Sumbul Siddiqui,1
+POR 2023-209,Patricia Nolan,1
+POR 2023-209,Burhan Azeem,2
+POR 2023-209,Alanna Mallon,3
+POR 2023-209,Dennis J. Carlone,4
+POR 2023-210,Quinton Zondervan,1
+POR 2023-210,Sumbul Siddiqui,2
+POR 2023-211,Quinton Zondervan,1
+POR 2023-212,Quinton Zondervan,1
+POR 2023-212,Patricia Nolan,2
+POR 2023-213,Quinton Zondervan,1
+POR 2023-214,Sumbul Siddiqui,1
+POR 2023-214,Patricia Nolan,2
+POR 2023-214,E. Denise Simmons,3
+POR 2023-214,Alanna Mallon,4
+POR 2023-214,Burhan Azeem,5
+POR 2023-214,Dennis J. Carlone,6
+POR 2023-214,Marc C. McGovern,7
+POR 2023-214,Paul F. Toner,8
+POR 2023-214,Quinton Zondervan,9
+POR 2023-215,Quinton Zondervan,1
+POR 2023-216,Sumbul Siddiqui,1
+POR 2023-217,Sumbul Siddiqui,1
+POR 2023-218,E. Denise Simmons,1
+POR 2024-1,Ayesha M. Wilson,1
+POR 2024-1,Sumbul Siddiqui,2
+POR 2024-1,Jivan Sobrinho-Wheeler,3
+POR 2024-1,Marc C. McGovern,4
+POR 2024-2,Sumbul Siddiqui,1
+POR 2024-2,Ayesha M. Wilson,2
+POR 2024-2,Jivan Sobrinho-Wheeler,3
+POR 2024-2,E. Denise Simmons,4
+POR 2024-3,E. Denise Simmons,1
+POR 2024-4,E. Denise Simmons,1
+POR 2024-4,Marc C. McGovern,2
+POR 2024-5,Jivan Sobrinho-Wheeler,1
+POR 2024-5,Patricia Nolan,2
+POR 2024-5,Sumbul Siddiqui,3
+POR 2024-5,Ayesha M. Wilson,4
+POR 2024-6,Patricia Nolan,1
+POR 2024-6,Burhan Azeem,2
+POR 2024-7,Patricia Nolan,1
+POR 2024-7,Marc C. McGovern,2
+POR 2024-8,E. Denise Simmons,1
+POR 2024-9,Burhan Azeem,1
+POR 2024-9,Marc C. McGovern,2
+POR 2024-9,E. Denise Simmons,3
+POR 2024-9,Sumbul Siddiqui,4
+POR 2024-10,Sumbul Siddiqui,1
+POR 2024-10,Ayesha M. Wilson,2
+POR 2024-10,Marc C. McGovern,3
+POR 2024-10,Jivan Sobrinho-Wheeler,4
+POR 2024-11,Patricia Nolan,1
+POR 2024-11,Jivan Sobrinho-Wheeler,2
+POR 2024-11,Joan F. Pickett,3
+POR 2024-12,Burhan Azeem,1
+POR 2024-12,Jivan Sobrinho-Wheeler,2
+POR 2024-13,Burhan Azeem,1
+POR 2024-13,E. Denise Simmons,2
+POR 2024-14,Paul F. Toner,1
+POR 2024-15,Burhan Azeem,1
+POR 2024-15,Marc C. McGovern,2
+POR 2024-15,E. Denise Simmons,3
+POR 2024-15,Paul F. Toner,4
+POR 2024-16,Ayesha M. Wilson,1
+POR 2024-16,E. Denise Simmons,2
+POR 2024-16,Marc C. McGovern,3
+POR 2024-16,Sumbul Siddiqui,4
+POR 2024-17,Joan F. Pickett,1
+POR 2024-17,Paul F. Toner,2
+POR 2024-17,Ayesha M. Wilson,3
+POR 2024-17,Patricia Nolan,4
+POR 2024-18,Paul F. Toner,1
+POR 2024-19,Paul F. Toner,1
+POR 2024-20,Burhan Azeem,1
+POR 2024-20,Jivan Sobrinho-Wheeler,2
+POR 2024-20,Marc C. McGovern,3
+POR 2024-20,Patricia Nolan,4
+POR 2024-21,Patricia Nolan,1
+POR 2024-21,Jivan Sobrinho-Wheeler,2
+POR 2024-21,E. Denise Simmons,3
+POR 2024-22,Jivan Sobrinho-Wheeler,1
+POR 2024-22,Sumbul Siddiqui,2
+POR 2024-22,E. Denise Simmons,3
+POR 2024-22,Marc C. McGovern,4
+POR 2024-23,Sumbul Siddiqui,1
+POR 2024-23,Ayesha M. Wilson,2
+POR 2024-23,Jivan Sobrinho-Wheeler,3
+POR 2024-23,E. Denise Simmons,4
+POR 2024-24,Sumbul Siddiqui,1
+POR 2024-24,Jivan Sobrinho-Wheeler,2
+POR 2024-24,Burhan Azeem,3
+POR 2024-24,Ayesha M. Wilson,4
+POR 2024-25,Paul F. Toner,1
+POR 2024-25,Marc C. McGovern,2
+POR 2024-25,Patricia Nolan,3
+POR 2024-26,Paul F. Toner,1
+POR 2024-27,E. Denise Simmons,1
+POR 2024-28,E. Denise Simmons,1
+POR 2024-29,Marc C. McGovern,1
+POR 2024-29,Ayesha M. Wilson,2
+POR 2024-30,Sumbul Siddiqui,1
+POR 2024-30,Jivan Sobrinho-Wheeler,2
+POR 2024-30,Marc C. McGovern,3
+POR 2024-30,Burhan Azeem,4
+POR 2024-30,Ayesha M. Wilson,5
+POR 2024-31,Marc C. McGovern,1
+POR 2024-32,Jivan Sobrinho-Wheeler,1
+POR 2024-32,Marc C. McGovern,2
+POR 2024-32,Joan F. Pickett,3
+POR 2024-32,Sumbul Siddiqui,4
+POR 2024-33,Marc C. McGovern,1
+POR 2024-33,Patricia Nolan,2
+POR 2024-33,Joan F. Pickett,3
+POR 2024-34,Jivan Sobrinho-Wheeler,1
+POR 2024-34,Sumbul Siddiqui,2
+POR 2024-34,Burhan Azeem,3
+POR 2024-34,Marc C. McGovern,4
+POR 2024-35,Jivan Sobrinho-Wheeler,1
+POR 2024-35,Burhan Azeem,2
+POR 2024-35,Ayesha M. Wilson,3
+POR 2024-35,Patricia Nolan,4
+POR 2024-36,E. Denise Simmons,1
+POR 2024-37,Burhan Azeem,1
+POR 2024-37,Marc C. McGovern,2
+POR 2024-37,Sumbul Siddiqui,3
+POR 2024-37,Ayesha M. Wilson,4
+POR 2024-38,Ayesha M. Wilson,1
+POR 2024-38,E. Denise Simmons,2
+POR 2024-39,Patricia Nolan,1
+POR 2024-39,Burhan Azeem,2
+POR 2024-40,Patricia Nolan,1
+POR 2024-40,Jivan Sobrinho-Wheeler,2
+POR 2024-40,Joan F. Pickett,3
+POR 2024-40,Sumbul Siddiqui,4
+POR 2024-41,Paul F. Toner,1
+POR 2024-42,Paul F. Toner,1
+POR 2024-43,Sumbul Siddiqui,1
+POR 2024-43,Burhan Azeem,2
+POR 2024-44,Sumbul Siddiqui,1
+POR 2024-44,Burhan Azeem,2
+POR 2024-45,Jivan Sobrinho-Wheeler,1
+POR 2024-45,Sumbul Siddiqui,2
+POR 2024-45,Marc C. McGovern,3
+POR 2024-45,Patricia Nolan,4
+POR 2024-46,Patricia Nolan,1
+POR 2024-46,Jivan Sobrinho-Wheeler,2
+POR 2024-47,Burhan Azeem,1
+POR 2024-47,Marc C. McGovern,2
+POR 2024-47,E. Denise Simmons,3
+POR 2024-47,Jivan Sobrinho-Wheeler,4
+POR 2024-47,Ayesha M. Wilson,5
+POR 2024-47,Joan F. Pickett,6
+POR 2024-47,Patricia Nolan,7
+POR 2024-47,Paul F. Toner,8
+POR 2024-47,Sumbul Siddiqui,9
+POR 2024-48,Marc C. McGovern,1
+POR 2024-48,Ayesha M. Wilson,2
+POR 2024-49,Paul F. Toner,1
+POR 2024-49,Joan F. Pickett,2
+POR 2024-49,Patricia Nolan,3
+POR 2024-49,Sumbul Siddiqui,4
+POR 2024-50,Paul F. Toner,1
+POR 2024-50,Joan F. Pickett,2
+POR 2024-50,Ayesha M. Wilson,3
+POR 2024-51,Paul F. Toner,1
+POR 2024-51,Joan F. Pickett,2
+POR 2024-51,Patricia Nolan,3
+POR 2024-51,Sumbul Siddiqui,4
+POR 2024-51,E. Denise Simmons,5
+POR 2024-52,Jivan Sobrinho-Wheeler,1
+POR 2024-52,Sumbul Siddiqui,2
+POR 2024-52,Marc C. McGovern,3
+POR 2024-52,Ayesha M. Wilson,4
+POR 2024-53,E. Denise Simmons,1
+POR 2024-53,Paul F. Toner,2
+POR 2024-54,Jivan Sobrinho-Wheeler,1
+POR 2024-55,Paul F. Toner,1
+POR 2024-55,Marc C. McGovern,2
+POR 2024-55,E. Denise Simmons,3
+POR 2024-55,Ayesha M. Wilson,4
+POR 2024-56,Paul F. Toner,1
+POR 2024-56,Joan F. Pickett,2
+POR 2024-57,Jivan Sobrinho-Wheeler,1
+POR 2024-57,Sumbul Siddiqui,2
+POR 2024-57,Burhan Azeem,3
+POR 2024-57,Ayesha M. Wilson,4
+POR 2024-58,Ayesha M. Wilson,1
+POR 2024-58,Sumbul Siddiqui,2
+POR 2024-58,Jivan Sobrinho-Wheeler,3
+POR 2024-59,E. Denise Simmons,1
+POR 2024-59,Paul F. Toner,2
+POR 2024-59,Ayesha M. Wilson,3
+POR 2024-59,Marc C. McGovern,4
+POR 2024-60,Jivan Sobrinho-Wheeler,1
+POR 2024-60,Patricia Nolan,2
+POR 2024-60,Sumbul Siddiqui,3
+POR 2024-61,Patricia Nolan,1
+POR 2024-61,Jivan Sobrinho-Wheeler,2
+POR 2024-61,Sumbul Siddiqui,3
+POR 2024-61,Ayesha M. Wilson,4
+POR 2024-62,Burhan Azeem,1
+POR 2024-62,Sumbul Siddiqui,2
+POR 2024-63,Marc C. McGovern,1
+POR 2024-63,Ayesha M. Wilson,2
+POR 2024-63,Burhan Azeem,3
+POR 2024-63,Jivan Sobrinho-Wheeler,4
+POR 2024-64,Marc C. McGovern,1
+POR 2024-64,E. Denise Simmons,2
+POR 2024-65,Paul F. Toner,1
+POR 2024-65,Jivan Sobrinho-Wheeler,2
+POR 2024-65,Sumbul Siddiqui,3
+POR 2024-65,Ayesha M. Wilson,4
+POR 2024-66,Patricia Nolan,1
+POR 2024-66,E. Denise Simmons,2
+POR 2024-66,Jivan Sobrinho-Wheeler,3
+POR 2024-66,Burhan Azeem,4
+POR 2024-67,Marc C. McGovern,1
+POR 2024-67,E. Denise Simmons,2
+POR 2024-68,E. Denise Simmons,1
+POR 2024-68,Paul F. Toner,2
+POR 2024-69,E. Denise Simmons,1
+POR 2024-69,Jivan Sobrinho-Wheeler,2
+POR 2024-69,Marc C. McGovern,3
+POR 2024-69,Paul F. Toner,4
+POR 2024-70,E. Denise Simmons,1
+POR 2024-70,Paul F. Toner,2
+POR 2024-70,Joan F. Pickett,3
+POR 2024-70,Ayesha M. Wilson,4
+POR 2024-71,Joan F. Pickett,1
+POR 2024-71,Paul F. Toner,2
+POR 2024-71,Marc C. McGovern,3
+POR 2024-72,Joan F. Pickett,1
+POR 2024-72,Jivan Sobrinho-Wheeler,2
+POR 2024-72,E. Denise Simmons,3
+POR 2024-73,Joan F. Pickett,1
+POR 2024-73,Jivan Sobrinho-Wheeler,2
+POR 2024-73,E. Denise Simmons,3
+POR 2024-74,Jivan Sobrinho-Wheeler,1
+POR 2024-74,E. Denise Simmons,2
+POR 2024-74,Marc C. McGovern,3
+POR 2024-74,Ayesha M. Wilson,4
+POR 2024-75,E. Denise Simmons,1
+POR 2024-75,Paul F. Toner,2
+POR 2024-75,Jivan Sobrinho-Wheeler,3
+POR 2024-75,Ayesha M. Wilson,4
+POR 2024-75,Patricia Nolan,5
+POR 2024-76,Joan F. Pickett,1
+POR 2024-76,Patricia Nolan,2
+POR 2024-76,Paul F. Toner,3
+POR 2024-77,Marc C. McGovern,1
+POR 2024-77,Sumbul Siddiqui,2
+POR 2024-77,Jivan Sobrinho-Wheeler,3
+POR 2024-77,Ayesha M. Wilson,4
+POR 2024-78,Burhan Azeem,1
+POR 2024-78,Patricia Nolan,2
+POR 2024-78,Joan F. Pickett,3
+POR 2024-79,E. Denise Simmons,1
+POR 2024-79,Marc C. McGovern,2
+POR 2024-79,Ayesha M. Wilson,3
+POR 2024-80,Patricia Nolan,1
+POR 2024-80,Sumbul Siddiqui,2
+POR 2024-81,Joan F. Pickett,1
+POR 2024-81,E. Denise Simmons,2
+POR 2024-81,Marc C. McGovern,3
+POR 2024-81,Patricia Nolan,4
+POR 2024-81,Sumbul Siddiqui,5
+POR 2024-81,Paul F. Toner,6
+POR 2024-81,Ayesha M. Wilson,7
+POR 2024-82,Jivan Sobrinho-Wheeler,1
+POR 2024-82,Marc C. McGovern,2
+POR 2024-82,Sumbul Siddiqui,3
+POR 2024-82,Burhan Azeem,4
+POR 2024-82,Ayesha M. Wilson,5
+POR 2024-82,E. Denise Simmons,6
+POR 2024-82,Joan F. Pickett,7
+POR 2024-82,Patricia Nolan,8
+POR 2024-82,Paul F. Toner,9
+POR 2024-83,E. Denise Simmons,1
+POR 2024-83,Marc C. McGovern,2
+POR 2024-84,Patricia Nolan,1
+POR 2024-84,Jivan Sobrinho-Wheeler,2
+POR 2024-84,Paul F. Toner,3
+POR 2024-85,Jivan Sobrinho-Wheeler,1
+POR 2024-85,Sumbul Siddiqui,2
+POR 2024-85,Patricia Nolan,3
+POR 2024-85,Ayesha M. Wilson,4
+POR 2024-86,E. Denise Simmons,1
+POR 2024-86,Paul F. Toner,2
+POR 2024-86,Joan F. Pickett,3
+POR 2024-86,Marc C. McGovern,4
+POR 2024-86,Ayesha M. Wilson,5
+POR 2024-87,Marc C. McGovern,1
+POR 2024-87,E. Denise Simmons,2
+POR 2024-88,Joan F. Pickett,1
+POR 2024-88,Marc C. McGovern,2
+POR 2024-88,Sumbul Siddiqui,3
+POR 2024-88,Jivan Sobrinho-Wheeler,4
+POR 2024-89,Jivan Sobrinho-Wheeler,1
+POR 2024-89,Sumbul Siddiqui,2
+POR 2024-89,Patricia Nolan,3
+POR 2024-89,Ayesha M. Wilson,4
+POR 2024-90,Jivan Sobrinho-Wheeler,1
+POR 2024-90,Ayesha M. Wilson,2
+POR 2024-90,Sumbul Siddiqui,3
+POR 2024-90,Patricia Nolan,4
+POR 2024-91,Jivan Sobrinho-Wheeler,1
+POR 2024-91,Ayesha M. Wilson,2
+POR 2024-91,E. Denise Simmons,3
+POR 2024-92,Sumbul Siddiqui,1
+POR 2024-92,Marc C. McGovern,2
+POR 2024-92,Ayesha M. Wilson,3
+POR 2024-92,Patricia Nolan,4
+POR 2024-93,Patricia Nolan,1
+POR 2024-93,Sumbul Siddiqui,2
+POR 2024-93,Jivan Sobrinho-Wheeler,3
+POR 2024-94,Marc C. McGovern,1
+POR 2024-94,Jivan Sobrinho-Wheeler,2
+POR 2024-94,Burhan Azeem,3
+POR 2024-94,Patricia Nolan,4
+POR 2024-95,Marc C. McGovern,1
+POR 2024-95,Sumbul Siddiqui,2
+POR 2024-95,Burhan Azeem,3
+POR 2024-95,Jivan Sobrinho-Wheeler,4
+POR 2024-95,Ayesha M. Wilson,5
+POR 2024-95,E. Denise Simmons,6
+POR 2024-95,Joan F. Pickett,7
+POR 2024-95,Patricia Nolan,8
+POR 2024-95,Paul F. Toner,9
+POR 2024-96,E. Denise Simmons,1
+POR 2024-96,Marc C. McGovern,2
+POR 2024-96,Paul F. Toner,3
+POR 2024-96,Burhan Azeem,4
+POR 2024-97,E. Denise Simmons,1
+POR 2024-97,Marc C. McGovern,2
+POR 2024-97,Paul F. Toner,3
+POR 2024-97,Ayesha M. Wilson,4
+POR 2024-98,E. Denise Simmons,1
+POR 2024-98,Sumbul Siddiqui,2
+POR 2024-99,E. Denise Simmons,1
+POR 2024-99,Paul F. Toner,2
+POR 2024-100,Marc C. McGovern,1
+POR 2024-100,Sumbul Siddiqui,2
+POR 2024-100,Paul F. Toner,3
+POR 2024-101,Paul F. Toner,1
+POR 2024-101,Joan F. Pickett,2
+POR 2024-102,Paul F. Toner,1
+POR 2024-102,Joan F. Pickett,2
+POR 2024-103,Paul F. Toner,1
+POR 2024-103,Marc C. McGovern,2
+POR 2024-104,Paul F. Toner,1
+POR 2024-104,Marc C. McGovern,2
+POR 2024-104,Burhan Azeem,3
+POR 2024-104,Patricia Nolan,4
+POR 2024-105,E. Denise Simmons,1
+POR 2024-105,Ayesha M. Wilson,2
+POR 2024-106,Jivan Sobrinho-Wheeler,1
+POR 2024-106,E. Denise Simmons,2
+POR 2024-106,Sumbul Siddiqui,3
+POR 2024-106,Patricia Nolan,4
+POR 2024-107,Jivan Sobrinho-Wheeler,1
+POR 2024-107,Ayesha M. Wilson,2
+POR 2024-108,Patricia Nolan,1
+POR 2024-108,Jivan Sobrinho-Wheeler,2
+POR 2024-108,Sumbul Siddiqui,3
+POR 2024-109,Patricia Nolan,1
+POR 2024-109,Sumbul Siddiqui,2
+POR 2024-109,Jivan Sobrinho-Wheeler,3
+POR 2024-109,Burhan Azeem,4
+POR 2024-110,Sumbul Siddiqui,1
+POR 2024-110,Paul F. Toner,2
+POR 2024-110,Patricia Nolan,3
+POR 2024-110,Ayesha M. Wilson,4
+POR 2024-111,Sumbul Siddiqui,1
+POR 2024-111,Ayesha M. Wilson,2
+POR 2024-111,Patricia Nolan,3
+POR 2024-111,Jivan Sobrinho-Wheeler,4
+POR 2024-112,E. Denise Simmons,1
+POR 2024-112,Paul F. Toner,2
+POR 2024-113,E. Denise Simmons,1
+POR 2024-113,Marc C. McGovern,2
+POR 2024-114,E. Denise Simmons,1
+POR 2024-114,Marc C. McGovern,2
+POR 2024-115,E. Denise Simmons,1
+POR 2024-115,Paul F. Toner,2
+POR 2024-116,E. Denise Simmons,1
+POR 2024-116,Paul F. Toner,2
+POR 2024-116,Sumbul Siddiqui,3
+POR 2024-116,Ayesha M. Wilson,4
+POR 2024-117,Burhan Azeem,1
+POR 2024-117,Sumbul Siddiqui,2
+POR 2024-118,Burhan Azeem,1
+POR 2024-118,Sumbul Siddiqui,2
+POR 2024-119,Patricia Nolan,1
+POR 2024-119,Jivan Sobrinho-Wheeler,2
+POR 2024-119,Sumbul Siddiqui,3
+POR 2024-119,Paul F. Toner,4
+POR 2024-120,Patricia Nolan,1
+POR 2024-120,Burhan Azeem,2
+POR 2024-120,Ayesha M. Wilson,3
+POR 2024-120,Sumbul Siddiqui,4
+POR 2024-121,Jivan Sobrinho-Wheeler,1
+POR 2024-121,Marc C. McGovern,2
+POR 2024-121,Ayesha M. Wilson,3
+POR 2024-122,Jivan Sobrinho-Wheeler,1
+POR 2024-122,Patricia Nolan,2
+POR 2024-123,Patricia Nolan,1
+POR 2024-123,Jivan Sobrinho-Wheeler,2
+POR 2024-123,Burhan Azeem,3
+POR 2024-123,Marc C. McGovern,4
+POR 2024-124,Jivan Sobrinho-Wheeler,1
+POR 2024-124,Sumbul Siddiqui,2
+POR 2024-124,Marc C. McGovern,3
+POR 2024-124,Burhan Azeem,4
+POR 2024-125,Jivan Sobrinho-Wheeler,1
+POR 2024-125,Sumbul Siddiqui,2
+POR 2024-125,Burhan Azeem,3
+POR 2024-125,Ayesha M. Wilson,4
+POR 2024-126,Jivan Sobrinho-Wheeler,1
+POR 2024-126,Marc C. McGovern,2
+POR 2024-126,Ayesha M. Wilson,3
+POR 2024-126,Sumbul Siddiqui,4
+POR 2024-127,E. Denise Simmons,1
+POR 2024-127,Patricia Nolan,2
+POR 2024-128,E. Denise Simmons,1
+POR 2024-128,Paul F. Toner,2
+POR 2024-129,Jivan Sobrinho-Wheeler,1
+POR 2024-129,Burhan Azeem,2
+POR 2024-129,Marc C. McGovern,3
+POR 2024-129,Sumbul Siddiqui,4
+POR 2024-129,Patricia Nolan,5
+POR 2024-129,Catherine Zusy,6
+POR 2024-130,Patricia Nolan,1
+POR 2024-130,E. Denise Simmons,2
+POR 2024-130,Marc C. McGovern,3
+POR 2024-131,Sumbul Siddiqui,1
+POR 2024-131,Marc C. McGovern,2
+POR 2024-131,Ayesha M. Wilson,3
+POR 2024-131,Jivan Sobrinho-Wheeler,4
+POR 2024-131,E. Denise Simmons,5
+POR 2024-132,Patricia Nolan,1
+POR 2024-133,Patricia Nolan,1
+POR 2024-134,Jivan Sobrinho-Wheeler,1
+POR 2024-134,Marc C. McGovern,2
+POR 2024-134,Paul F. Toner,3
+POR 2024-134,Sumbul Siddiqui,4
+POR 2024-134,Ayesha M. Wilson,5
+POR 2024-134,Burhan Azeem,6
+POR 2024-134,Catherine Zusy,7
+POR 2024-134,E. Denise Simmons,8
+POR 2024-134,Patricia Nolan,9
+POR 2024-135,E. Denise Simmons,1
+POR 2024-135,Marc C. McGovern,2
+POR 2024-136,Jivan Sobrinho-Wheeler,1
+POR 2024-136,Burhan Azeem,2
+POR 2024-136,Marc C. McGovern,3
+POR 2024-136,Sumbul Siddiqui,4
+POR 2024-137,Patricia Nolan,1
+POR 2024-137,Sumbul Siddiqui,2
+POR 2024-137,Jivan Sobrinho-Wheeler,3
+POR 2024-137,Marc C. McGovern,4
+POR 2024-138,Sumbul Siddiqui,1
+POR 2024-138,Marc C. McGovern,2
+POR 2024-138,Ayesha M. Wilson,3
+POR 2024-138,Jivan Sobrinho-Wheeler,4
+POR 2024-139,Jivan Sobrinho-Wheeler,1
+POR 2024-139,Sumbul Siddiqui,2
+POR 2024-139,Ayesha M. Wilson,3
+POR 2024-140,E. Denise Simmons,1
+POR 2024-140,Marc C. McGovern,2
+POR 2024-141,Marc C. McGovern,1
+POR 2024-141,Patricia Nolan,2
+POR 2024-142,Sumbul Siddiqui,1
+POR 2024-142,E. Denise Simmons,2
+POR 2024-142,Jivan Sobrinho-Wheeler,3
+POR 2024-142,Ayesha M. Wilson,4
+POR 2024-143,Patricia Nolan,1
+POR 2024-143,Burhan Azeem,2
+POR 2024-144,Patricia Nolan,1
+POR 2024-144,Burhan Azeem,2
+POR 2024-145,E. Denise Simmons,1
+POR 2024-145,Marc C. McGovern,2
+POR 2024-145,Paul F. Toner,3
+POR 2024-145,Ayesha M. Wilson,4
+POR 2024-146,Jivan Sobrinho-Wheeler,1
+POR 2024-146,Marc C. McGovern,2
+POR 2024-146,Sumbul Siddiqui,3
+POR 2024-146,Ayesha M. Wilson,4
+POR 2024-147,Sumbul Siddiqui,1
+POR 2024-147,Jivan Sobrinho-Wheeler,2
+POR 2024-147,Ayesha M. Wilson,3
+POR 2024-147,Patricia Nolan,4
+POR 2024-148,Patricia Nolan,1
+POR 2024-148,Ayesha M. Wilson,2
+POR 2024-148,Burhan Azeem,3
+POR 2024-148,Jivan Sobrinho-Wheeler,4
+POR 2024-148,Sumbul Siddiqui,5
+POR 2024-149,Ayesha M. Wilson,1
+POR 2024-149,Patricia Nolan,2
+POR 2024-150,Jivan Sobrinho-Wheeler,1
+POR 2024-150,Sumbul Siddiqui,2
+POR 2024-150,Burhan Azeem,3
+POR 2024-150,Marc C. McGovern,4
+POR 2024-151,Patricia Nolan,1
+POR 2024-151,Catherine Zusy,2
+POR 2024-152,Patricia Nolan,1
+POR 2024-152,Marc C. McGovern,2
+POR 2024-152,Jivan Sobrinho-Wheeler,3
+POR 2024-153,Paul F. Toner,1
+POR 2024-153,Patricia Nolan,2
+POR 2024-153,Catherine Zusy,3
+POR 2024-153,Ayesha M. Wilson,4
+POR 2024-154,Marc C. McGovern,1
+POR 2024-154,E. Denise Simmons,2
+POR 2024-154,Burhan Azeem,3
+POR 2024-154,Sumbul Siddiqui,4
+POR 2024-154,Ayesha M. Wilson,5
+POR 2024-154,Catherine Zusy,6
+POR 2024-154,Jivan Sobrinho-Wheeler,7
+POR 2024-154,Patricia Nolan,8
+POR 2024-154,Paul F. Toner,9
+POR 2024-155,Jivan Sobrinho-Wheeler,1
+POR 2024-155,Sumbul Siddiqui,2
+POR 2024-155,Ayesha M. Wilson,3
+POR 2024-155,Marc C. McGovern,4
+POR 2024-155,Burhan Azeem,5
+POR 2024-155,Catherine Zusy,6
+POR 2024-155,E. Denise Simmons,7
+POR 2024-155,Patricia Nolan,8
+POR 2024-155,Paul F. Toner,9
+POR 2024-157,E. Denise Simmons,1
+POR 2024-157,Marc C. McGovern,2
+POR 2024-158,Paul F. Toner,1
+POR 2024-158,Patricia Nolan,2
+POR 2024-159,Paul F. Toner,1
+POR 2024-159,Patricia Nolan,2
+POR 2024-159,Catherine Zusy,3
+POR 2024-160,Paul F. Toner,1
+POR 2024-160,E. Denise Simmons,2
+POR 2024-160,Catherine Zusy,3
+POR 2024-161,Paul F. Toner,1
+POR 2024-161,E. Denise Simmons,2
+POR 2024-161,Sumbul Siddiqui,3
+POR 2024-161,Marc C. McGovern,4
+POR 2024-161,Ayesha M. Wilson,5
+POR 2024-162,Paul F. Toner,1
+POR 2024-162,Sumbul Siddiqui,2
+POR 2024-162,Ayesha M. Wilson,3
+POR 2024-162,E. Denise Simmons,4
+POR 2024-163,Marc C. McGovern,1
+POR 2024-163,Burhan Azeem,2
+POR 2024-163,Sumbul Siddiqui,3
+POR 2024-163,Paul F. Toner,4
+POR 2025-1,Jivan Sobrinho-Wheeler,1
+POR 2025-1,Burhan Azeem,2
+POR 2025-1,Sumbul Siddiqui,3
+POR 2025-2,Jivan Sobrinho-Wheeler,1
+POR 2025-3,E. Denise Simmons,1
+POR 2025-3,Paul F. Toner,2
+POR 2025-3,Marc C. McGovern,3
+POR 2025-4,Paul F. Toner,1
+POR 2025-4,Patricia Nolan,2
+POR 2025-4,Burhan Azeem,3
+POR 2025-4,Jivan Sobrinho-Wheeler,4
+POR 2025-4,Ayesha M. Wilson,5
+POR 2025-4,Catherine Zusy,6
+POR 2025-4,E. Denise Simmons,7
+POR 2025-4,Marc C. McGovern,8
+POR 2025-4,Sumbul Siddiqui,9
+POR 2025-5,Patricia Nolan,1
+POR 2025-5,E. Denise Simmons,2
+POR 2025-5,Ayesha M. Wilson,3
+POR 2025-5,Sumbul Siddiqui,4
+POR 2025-6,Paul F. Toner,1
+POR 2025-6,Patricia Nolan,2
+POR 2025-6,Catherine Zusy,3
+POR 2025-6,Ayesha M. Wilson,4
+POR 2025-7,Patricia Nolan,1
+POR 2025-7,Sumbul Siddiqui,2
+POR 2025-7,Paul F. Toner,3
+POR 2025-7,Ayesha M. Wilson,4
+POR 2025-7,Catherine Zusy,5
+POR 2025-8,Marc C. McGovern,1
+POR 2025-8,Paul F. Toner,2
+POR 2025-8,Sumbul Siddiqui,3
+POR 2025-8,Ayesha M. Wilson,4
+POR 2025-9,E. Denise Simmons,1
+POR 2025-9,Marc C. McGovern,2
+POR 2025-10,Patricia Nolan,1
+POR 2025-10,Paul F. Toner,2
+POR 2025-10,Catherine Zusy,3
+POR 2025-11,Burhan Azeem,1
+POR 2025-11,Jivan Sobrinho-Wheeler,2
+POR 2025-11,Sumbul Siddiqui,3
+POR 2025-11,Patricia Nolan,4
+POR 2025-12,Catherine Zusy,1
+POR 2025-12,Sumbul Siddiqui,2
+POR 2025-12,Paul F. Toner,3
+POR 2025-12,Patricia Nolan,4
+POR 2025-13,Jivan Sobrinho-Wheeler,1
+POR 2025-13,Sumbul Siddiqui,2
+POR 2025-13,Patricia Nolan,3
+POR 2025-13,Ayesha M. Wilson,4
+POR 2025-14,Jivan Sobrinho-Wheeler,1
+POR 2025-14,Sumbul Siddiqui,2
+POR 2025-14,Burhan Azeem,3
+POR 2025-14,Marc C. McGovern,4
+POR 2025-14,Ayesha M. Wilson,5
+POR 2025-14,Paul F. Toner,6
+POR 2025-15,Sumbul Siddiqui,1
+POR 2025-15,Ayesha M. Wilson,2
+POR 2025-15,Jivan Sobrinho-Wheeler,3
+POR 2025-16,Paul F. Toner,1
+POR 2025-17,E. Denise Simmons,1
+POR 2025-17,Marc C. McGovern,2
+POR 2025-17,Paul F. Toner,3
+POR 2025-17,Ayesha M. Wilson,4
+POR 2025-18,E. Denise Simmons,1
+POR 2025-18,Marc C. McGovern,2
+POR 2025-18,Jivan Sobrinho-Wheeler,3
+POR 2025-18,Ayesha M. Wilson,4
+POR 2025-18,Catherine Zusy,5
+POR 2025-18,Patricia Nolan,6
+POR 2025-19,E. Denise Simmons,1
+POR 2025-19,Burhan Azeem,2
+POR 2025-20,E. Denise Simmons,1
+POR 2025-20,Sumbul Siddiqui,2
+POR 2025-21,Marc C. McGovern,1
+POR 2025-21,Sumbul Siddiqui,2
+POR 2025-21,Burhan Azeem,3
+POR 2025-21,E. Denise Simmons,4
+POR 2025-21,Ayesha M. Wilson,5
+POR 2025-21,Catherine Zusy,6
+POR 2025-21,Jivan Sobrinho-Wheeler,7
+POR 2025-21,Patricia Nolan,8
+POR 2025-21,Paul F. Toner,9
+POR 2025-22,Paul F. Toner,1
+POR 2025-22,Marc C. McGovern,2
+POR 2025-22,Patricia Nolan,3
+POR 2025-23,Paul F. Toner,1
+POR 2025-23,Ayesha M. Wilson,2
+POR 2025-23,E. Denise Simmons,3
+POR 2025-24,Jivan Sobrinho-Wheeler,1
+POR 2025-24,Sumbul Siddiqui,2
+POR 2025-24,Burhan Azeem,3
+POR 2025-24,Marc C. McGovern,4
+POR 2025-24,Patricia Nolan,5
+POR 2025-25,Jivan Sobrinho-Wheeler,1
+POR 2025-25,Sumbul Siddiqui,2
+POR 2025-25,Burhan Azeem,3
+POR 2025-25,Marc C. McGovern,4
+POR 2025-26,Jivan Sobrinho-Wheeler,1
+POR 2025-26,Patricia Nolan,2
+POR 2025-26,Sumbul Siddiqui,3
+POR 2025-26,Ayesha M. Wilson,4
+POR 2025-27,Marc C. McGovern,1
+POR 2025-27,E. Denise Simmons,2
+POR 2025-27,Sumbul Siddiqui,3
+POR 2025-27,Ayesha M. Wilson,4
+POR 2025-28,Ayesha M. Wilson,1
+POR 2025-28,Paul F. Toner,2
+POR 2025-29,Patricia Nolan,1
+POR 2025-29,Sumbul Siddiqui,2
+POR 2025-29,Ayesha M. Wilson,3
+POR 2025-29,E. Denise Simmons,4
+POR 2025-30,E. Denise Simmons,1
+POR 2025-30,Marc C. McGovern,2
+POR 2025-31,E. Denise Simmons,1
+POR 2025-31,Ayesha M. Wilson,2
+POR 2025-32,Paul F. Toner,1
+POR 2025-32,Marc C. McGovern,2
+POR 2025-32,Sumbul Siddiqui,3
+POR 2025-32,Ayesha M. Wilson,4
+POR 2025-33,E. Denise Simmons,1
+POR 2025-33,Ayesha M. Wilson,2
+POR 2025-34,Paul F. Toner,1
+POR 2025-35,Sumbul Siddiqui,1
+POR 2025-36,Sumbul Siddiqui,1
+POR 2025-36,Jivan Sobrinho-Wheeler,2
+POR 2025-36,Ayesha M. Wilson,3
+POR 2025-36,Paul F. Toner,4
+POR 2025-36,Catherine Zusy,5
+POR 2025-37,Sumbul Siddiqui,1
+POR 2025-37,Jivan Sobrinho-Wheeler,2
+POR 2025-37,E. Denise Simmons,3
+POR 2025-37,Ayesha M. Wilson,4
+POR 2025-38,Patricia Nolan,1
+POR 2025-38,Ayesha M. Wilson,2
+POR 2025-38,Sumbul Siddiqui,3
+POR 2025-38,Paul F. Toner,4
+POR 2025-39,Patricia Nolan,1
+POR 2025-39,Paul F. Toner,2
+POR 2025-39,Jivan Sobrinho-Wheeler,3
+POR 2025-39,Catherine Zusy,4
+POR 2025-40,E. Denise Simmons,1
+POR 2025-40,Marc C. McGovern,2
+POR 2025-41,Patricia Nolan,1
+POR 2025-41,Sumbul Siddiqui,2
+POR 2025-41,Burhan Azeem,3
+POR 2025-41,Ayesha M. Wilson,4
+POR 2025-42,E. Denise Simmons,1
+POR 2025-42,Paul F. Toner,2
+POR 2025-42,Marc C. McGovern,3
+POR 2025-43,Burhan Azeem,1
+POR 2025-43,Jivan Sobrinho-Wheeler,2
+POR 2025-43,Paul F. Toner,3
+POR 2025-44,Burhan Azeem,1
+POR 2025-44,Marc C. McGovern,2
+POR 2025-44,Sumbul Siddiqui,3
+POR 2025-44,Ayesha M. Wilson,4
+POR 2025-44,Patricia Nolan,5
+POR 2025-45,Patricia Nolan,1
+POR 2025-45,Marc C. McGovern,2
+POR 2025-45,Catherine Zusy,3
+POR 2025-45,Sumbul Siddiqui,4
+POR 2025-46,Patricia Nolan,1
+POR 2025-46,Marc C. McGovern,2
+POR 2025-46,Jivan Sobrinho-Wheeler,3
+POR 2025-46,Sumbul Siddiqui,4
+POR 2025-47,Paul F. Toner,1
+POR 2025-48,Burhan Azeem,1
+POR 2025-49,Marc C. McGovern,1
+POR 2025-49,E. Denise Simmons,2
+POR 2025-49,Sumbul Siddiqui,3
+POR 2025-49,Ayesha M. Wilson,4
+POR 2025-50,Marc C. McGovern,1
+POR 2025-50,Jivan Sobrinho-Wheeler,2
+POR 2025-50,Ayesha M. Wilson,3
+POR 2025-51,Jivan Sobrinho-Wheeler,1
+POR 2025-51,Marc C. McGovern,2
+POR 2025-51,Sumbul Siddiqui,3
+POR 2025-51,Ayesha M. Wilson,4
+POR 2025-51,Paul F. Toner,5
+POR 2025-52,Patricia Nolan,1
+POR 2025-52,Burhan Azeem,2
+POR 2025-52,Sumbul Siddiqui,3
+POR 2025-52,Marc C. McGovern,4
+POR 2025-52,Ayesha M. Wilson,5
+POR 2025-52,Catherine Zusy,6
+POR 2025-52,E. Denise Simmons,7
+POR 2025-52,Jivan Sobrinho-Wheeler,8
+POR 2025-52,Paul F. Toner,9
+POR 2025-53,E. Denise Simmons,1
+POR 2025-53,Marc C. McGovern,2
+POR 2025-54,Patricia Nolan,1
+POR 2025-54,E. Denise Simmons,2
+POR 2025-54,Jivan Sobrinho-Wheeler,3
+POR 2025-54,Burhan Azeem,4
+POR 2025-55,Sumbul Siddiqui,1
+POR 2025-56,Sumbul Siddiqui,1
+POR 2025-57,Sumbul Siddiqui,1
+POR 2025-58,Sumbul Siddiqui,1
+POR 2025-59,E. Denise Simmons,1
+POR 2025-59,Marc C. McGovern,2
+POR 2025-59,Ayesha M. Wilson,3
+POR 2025-60,E. Denise Simmons,1
+POR 2025-60,Marc C. McGovern,2
+POR 2025-61,Catherine Zusy,1
+POR 2025-61,Jivan Sobrinho-Wheeler,2
+POR 2025-61,Patricia Nolan,3
+POR 2025-61,Burhan Azeem,4
+POR 2025-62,E. Denise Simmons,1
+POR 2025-62,Paul F. Toner,2
+POR 2025-63,Catherine Zusy,1
+POR 2025-63,Paul F. Toner,2
+POR 2025-63,E. Denise Simmons,3
+POR 2025-63,Patricia Nolan,4
+POR 2025-64,Marc C. McGovern,1
+POR 2025-64,Burhan Azeem,2
+POR 2025-64,Jivan Sobrinho-Wheeler,3
+POR 2025-64,Patricia Nolan,4
+POR 2025-65,Marc C. McGovern,1
+POR 2025-65,E. Denise Simmons,2
+POR 2025-66,Jivan Sobrinho-Wheeler,1
+POR 2025-66,Sumbul Siddiqui,2
+POR 2025-66,Marc C. McGovern,3
+POR 2025-66,Patricia Nolan,4
+POR 2025-67,Jivan Sobrinho-Wheeler,1
+POR 2025-67,Burhan Azeem,2
+POR 2025-67,Patricia Nolan,3
+POR 2025-67,Sumbul Siddiqui,4
+POR 2025-68,Paul F. Toner,1
+POR 2025-68,Patricia Nolan,2
+POR 2025-69,Ayesha M. Wilson,1
+POR 2025-69,Marc C. McGovern,2
+POR 2025-69,Sumbul Siddiqui,3
+POR 2025-69,Jivan Sobrinho-Wheeler,4
+POR 2025-70,Burhan Azeem,1
+POR 2025-70,Marc C. McGovern,2
+POR 2025-70,Paul F. Toner,3
+POR 2025-70,Ayesha M. Wilson,4
+POR 2025-71,E. Denise Simmons,1
+POR 2025-71,Paul F. Toner,2
+POR 2025-71,Marc C. McGovern,3
+POR 2025-71,Sumbul Siddiqui,4
+POR 2025-72,Patricia Nolan,1
+POR 2025-72,Paul F. Toner,2
+POR 2025-72,Sumbul Siddiqui,3
+POR 2025-72,Catherine Zusy,4
+POR 2025-72,Ayesha M. Wilson,5
+POR 2025-73,Ayesha M. Wilson,1
+POR 2025-73,Marc C. McGovern,2
+POR 2025-73,Sumbul Siddiqui,3
+POR 2025-73,Jivan Sobrinho-Wheeler,4
+POR 2025-74,Marc C. McGovern,1
+REC 2025-1,Patricia Nolan,1
+POR 2025-75,Jivan Sobrinho-Wheeler,1
+POR 2025-75,Sumbul Siddiqui,2
+POR 2025-75,Ayesha M. Wilson,3
+POR 2025-75,Marc C. McGovern,4
+POR 2025-76,Jivan Sobrinho-Wheeler,1
+POR 2025-76,Sumbul Siddiqui,2
+POR 2025-76,Patricia Nolan,3
+POR 2025-76,Ayesha M. Wilson,4
+POR 2025-77,Sumbul Siddiqui,1
+POR 2025-77,Jivan Sobrinho-Wheeler,2
+POR 2025-77,Ayesha M. Wilson,3
+POR 2025-77,E. Denise Simmons,4
+POR 2025-77,Patricia Nolan,5
+POR 2025-78,E. Denise Simmons,1
+POR 2025-78,Marc C. McGovern,2
+POR 2025-79,Patricia Nolan,1
+POR 2025-79,Jivan Sobrinho-Wheeler,2
+POR 2025-79,Sumbul Siddiqui,3
+POR 2025-79,Ayesha M. Wilson,4
+POR 2025-80,Jivan Sobrinho-Wheeler,1
+POR 2025-80,Sumbul Siddiqui,2
+POR 2025-80,Patricia Nolan,3
+POR 2025-80,Marc C. McGovern,4
+POR 2025-80,Ayesha M. Wilson,5
+POR 2025-81,Patricia Nolan,1
+POR 2025-81,Burhan Azeem,2
+POR 2025-81,Marc C. McGovern,3
+POR 2025-82,Patricia Nolan,1
+POR 2025-82,Jivan Sobrinho-Wheeler,2
+POR 2025-82,Burhan Azeem,3
+POR 2025-82,Marc C. McGovern,4
+POR 2025-83,E. Denise Simmons,1
+POR 2025-83,Paul F. Toner,2
+POR 2025-84,Patricia Nolan,1
+POR 2025-84,Catherine Zusy,2
+POR 2025-85,E. Denise Simmons,1
+POR 2025-85,Marc C. McGovern,2
+POR 2025-85,Paul F. Toner,3
+POR 2025-85,Catherine Zusy,4
+POR 2025-86,Catherine Zusy,1
+POR 2025-86,Sumbul Siddiqui,2
+POR 2025-86,Marc C. McGovern,3
+POR 2025-86,Ayesha M. Wilson,4
+POR 2025-87,Marc C. McGovern,1
+POR 2025-87,Ayesha M. Wilson,2
+POR 2025-87,Sumbul Siddiqui,3
+POR 2025-88,Catherine Zusy,1
+POR 2025-88,Paul F. Toner,2
+POR 2025-89,Paul F. Toner,1
+POR 2025-89,Ayesha M. Wilson,2
+POR 2025-89,E. Denise Simmons,3
+POR 2025-90,Marc C. McGovern,1
+POR 2025-90,Patricia Nolan,2
+POR 2025-91,Sumbul Siddiqui,1
+POR 2025-91,Ayesha M. Wilson,2
+POR 2025-91,Marc C. McGovern,3
+POR 2025-91,E. Denise Simmons,4
+POR 2025-92,Sumbul Siddiqui,1
+POR 2025-92,Marc C. McGovern,2
+POR 2025-92,Patricia Nolan,3
+POR 2025-92,Jivan Sobrinho-Wheeler,4
+POR 2025-93,Sumbul Siddiqui,1
+POR 2025-93,Patricia Nolan,2
+POR 2025-93,Marc C. McGovern,3
+POR 2025-93,Burhan Azeem,4
+POR 2025-94,E. Denise Simmons,1
+POR 2025-94,Paul F. Toner,2
+POR 2025-94,Marc C. McGovern,3
+POR 2025-94,Ayesha M. Wilson,4
+POR 2025-95,E. Denise Simmons,1
+POR 2025-95,Marc C. McGovern,2
+POR 2025-96,Sumbul Siddiqui,1
+POR 2025-96,Ayesha M. Wilson,2
+POR 2025-96,Jivan Sobrinho-Wheeler,3
+POR 2025-96,Marc C. McGovern,4
+POR 2025-96,Catherine Zusy,5
+POR 2025-96,E. Denise Simmons,6
+POR 2025-97,Marc C. McGovern,1
+POR 2025-97,Sumbul Siddiqui,2
+POR 2025-97,Jivan Sobrinho-Wheeler,3
+POR 2025-98,Jivan Sobrinho-Wheeler,1
+POR 2025-98,Marc C. McGovern,2
+POR 2025-98,Sumbul Siddiqui,3
+POR 2025-98,Patricia Nolan,4
+POR 2025-99,Patricia Nolan,1
+POR 2025-99,Sumbul Siddiqui,2
+POR 2025-99,Jivan Sobrinho-Wheeler,3
+POR 2025-99,Ayesha M. Wilson,4
+POR 2025-100,Patricia Nolan,1
+POR 2025-100,Catherine Zusy,2
+POR 2025-100,Sumbul Siddiqui,3
+POR 2025-100,Marc C. McGovern,4
+POR 2025-101,Marc C. McGovern,1
+POR 2025-101,Patricia Nolan,2
+POR 2025-102,E. Denise Simmons,1
+POR 2025-102,Burhan Azeem,2
+POR 2025-102,Paul F. Toner,3
+POR 2025-103,Patricia Nolan,1
+POR 2025-103,Jivan Sobrinho-Wheeler,2
+POR 2025-104,Patricia Nolan,1
+POR 2025-104,Sumbul Siddiqui,2
+POR 2025-104,Burhan Azeem,3
+POR 2025-105,Sumbul Siddiqui,1
+POR 2025-105,Ayesha M. Wilson,2
+POR 2025-105,Marc C. McGovern,3
+POR 2025-106,Paul F. Toner,1
+POR 2025-106,E. Denise Simmons,2
+POR 2025-106,Ayesha M. Wilson,3
+POR 2025-106,Burhan Azeem,4
+POR 2025-106,Patricia Nolan,5
+POR 2025-107,Paul F. Toner,1
+POR 2025-107,E. Denise Simmons,2
+POR 2025-107,Ayesha M. Wilson,3
+POR 2025-107,Patricia Nolan,4
+POR 2025-107,Marc C. McGovern,5
+POR 2025-108,E. Denise Simmons,1
+POR 2025-108,Paul F. Toner,2
+POR 2025-109,Marc C. McGovern,1
+POR 2025-109,E. Denise Simmons,2
+POR 2025-110,Marc C. McGovern,1
+POR 2025-110,Sumbul Siddiqui,2
+POR 2025-110,Ayesha M. Wilson,3
+POR 2025-111,Patricia Nolan,1
+POR 2025-111,Jivan Sobrinho-Wheeler,2
+POR 2025-111,Marc C. McGovern,3
+POR 2025-111,Sumbul Siddiqui,4
+POR 2025-112,Sumbul Siddiqui,1
+POR 2025-112,Jivan Sobrinho-Wheeler,2
+POR 2025-112,Ayesha M. Wilson,3
+POR 2025-112,Marc C. McGovern,4
+POR 2025-113,Ayesha M. Wilson,1
+POR 2025-113,E. Denise Simmons,2
+POR 2025-114,E. Denise Simmons,1
+POR 2025-114,Marc C. McGovern,2
+POR 2025-115,E. Denise Simmons,1
+POR 2025-115,Marc C. McGovern,2
+POR 2025-116,E. Denise Simmons,1
+POR 2025-116,Marc C. McGovern,2
+POR 2025-116,Paul F. Toner,3
+POR 2025-116,Ayesha M. Wilson,4
+POR 2025-117,E. Denise Simmons,1
+POR 2025-117,Marc C. McGovern,2
+POR 2025-118,Paul F. Toner,1
+POR 2025-118,E. Denise Simmons,2
+POR 2025-118,Burhan Azeem,3
+POR 2025-118,Patricia Nolan,4
+POR 2025-118,Catherine Zusy,5
+POR 2025-119,E. Denise Simmons,1
+POR 2025-119,Sumbul Siddiqui,2
+POR 2025-120,E. Denise Simmons,1
+POR 2025-120,Paul F. Toner,2
+POR 2025-121,Patricia Nolan,1
+POR 2025-121,Jivan Sobrinho-Wheeler,2
+POR 2025-121,Marc C. McGovern,3
+POR 2025-121,Sumbul Siddiqui,4
+POR 2025-122,Patricia Nolan,1
+POR 2025-122,Burhan Azeem,2
+POR 2025-122,Paul F. Toner,3
+POR 2025-122,Marc C. McGovern,4
+POR 2025-122,Catherine Zusy,5
+POR 2025-123,Patricia Nolan,1
+POR 2025-123,Sumbul Siddiqui,2
+POR 2025-123,Jivan Sobrinho-Wheeler,3
+POR 2025-124,Patricia Nolan,1
+POR 2025-124,Jivan Sobrinho-Wheeler,2
+POR 2025-125,E. Denise Simmons,1
+POR 2025-125,Marc C. McGovern,2
+POR 2025-125,Paul F. Toner,3
+POR 2025-126,Ayesha M. Wilson,1
+POR 2025-126,Marc C. McGovern,2
+POR 2025-126,Sumbul Siddiqui,3
+POR 2025-127,E. Denise Simmons,1
+POR 2025-127,Marc C. McGovern,2
+POR 2025-128,Patricia Nolan,1
+POR 2025-128,Burhan Azeem,2
+POR 2025-128,Sumbul Siddiqui,3
+POR 2025-128,Ayesha M. Wilson,4
+POR 2025-129,Burhan Azeem,1
+POR 2025-129,Jivan Sobrinho-Wheeler,2
+POR 2025-129,Patricia Nolan,3
+POR 2025-129,Sumbul Siddiqui,4
+POR 2025-130,Marc C. McGovern,1
+POR 2025-130,E. Denise Simmons,2
+POR 2025-131,Jivan Sobrinho-Wheeler,1
+POR 2025-131,Marc C. McGovern,2
+POR 2025-131,Sumbul Siddiqui,3
+POR 2025-131,Ayesha M. Wilson,4
+POR 2025-131,Patricia Nolan,5
+POR 2025-131,Burhan Azeem,6
+POR 2025-132,Patricia Nolan,1
+POR 2025-132,Paul F. Toner,2
+POR 2025-132,Marc C. McGovern,3
+POR 2025-132,Sumbul Siddiqui,4
+POR 2025-133,E. Denise Simmons,1
+POR 2025-133,Marc C. McGovern,2
+POR 2025-134,Ayesha M. Wilson,1
+POR 2025-134,Sumbul Siddiqui,2
+POR 2025-135,Ayesha M. Wilson,1
+POR 2025-135,Marc C. McGovern,2
+POR 2025-136,Patricia Nolan,1
+POR 2025-136,Burhan Azeem,2
+POR 2025-137,Patricia Nolan,1
+POR 2025-137,Ayesha M. Wilson,2
+POR 2025-138,E. Denise Simmons,1
+POR 2025-138,Marc C. McGovern,2
+POR 2025-138,Paul F. Toner,3
+POR 2025-139,E. Denise Simmons,1
+POR 2025-139,Patricia Nolan,2
+POR 2025-139,Ayesha M. Wilson,3
+POR 2025-139,Sumbul Siddiqui,4
+POR 2025-140,Ayesha M. Wilson,1
+POR 2025-140,E. Denise Simmons,2
+POR 2025-141,Catherine Zusy,1
+POR 2025-141,Patricia Nolan,2
+POR 2025-141,Paul F. Toner,3
+POR 2025-141,Ayesha M. Wilson,4
+POR 2025-142,Patricia Nolan,1
+POR 2025-142,Ayesha M. Wilson,2
+POR 2025-142,Paul F. Toner,3
+POR 2025-142,Catherine Zusy,4
+POR 2025-143,Patricia Nolan,1
+POR 2025-143,Paul F. Toner,2
+POR 2025-143,Catherine Zusy,3
+POR 2025-143,Ayesha M. Wilson,4
+POR 2025-144,Jivan Sobrinho-Wheeler,1
+POR 2025-144,Marc C. McGovern,2
+POR 2025-144,Patricia Nolan,3
+POR 2025-144,Sumbul Siddiqui,4
+POR 2025-145,E. Denise Simmons,1
+POR 2025-145,Marc C. McGovern,2
+POR 2025-146,Jivan Sobrinho-Wheeler,1
+POR 2025-146,Burhan Azeem,2
+POR 2025-146,Sumbul Siddiqui,3
+POR 2025-146,Ayesha M. Wilson,4
+POR 2025-147,Jivan Sobrinho-Wheeler,1
+POR 2025-147,Sumbul Siddiqui,2
+POR 2025-147,Ayesha M. Wilson,3
+POR 2025-147,Marc C. McGovern,4
+POR 2025-148,Patricia Nolan,1
+POR 2025-148,Paul F. Toner,2
+POR 2025-148,Marc C. McGovern,3
+POR 2025-148,Catherine Zusy,4
+POR 2025-149,Patricia Nolan,1
+POR 2025-149,Sumbul Siddiqui,2
+POR 2025-149,Jivan Sobrinho-Wheeler,3
+POR 2025-149,Marc C. McGovern,4
+POR 2025-150,Patricia Nolan,1
+POR 2025-150,Jivan Sobrinho-Wheeler,2
+POR 2025-150,Sumbul Siddiqui,3
+POR 2025-150,Catherine Zusy,4
+POR 2025-151,Jivan Sobrinho-Wheeler,1
+POR 2025-151,Burhan Azeem,2
+POR 2025-151,Sumbul Siddiqui,3
+POR 2025-151,Patricia Nolan,4
+POR 2025-152,Marc C. McGovern,1
+POR 2025-152,Ayesha M. Wilson,2
+POR 2025-152,Sumbul Siddiqui,3
+POR 2025-152,Jivan Sobrinho-Wheeler,4
+POR 2025-152,Patricia Nolan,5
+POR 2025-152,Paul F. Toner,6
+POR 2025-153,E. Denise Simmons,1
+POR 2025-153,Marc C. McGovern,2
+POR 2025-154,Jivan Sobrinho-Wheeler,1
+POR 2025-154,Sumbul Siddiqui,2
+POR 2025-154,Patricia Nolan,3
+POR 2025-154,Marc C. McGovern,4
+POR 2025-154,Paul F. Toner,5
+POR 2025-155,Sumbul Siddiqui,1
+POR 2025-155,Jivan Sobrinho-Wheeler,2
+POR 2025-155,Ayesha M. Wilson,3
+POR 2025-155,Marc C. McGovern,4
+POR 2025-156,Marc C. McGovern,1
+POR 2025-156,E. Denise Simmons,2
+POR 2025-156,Sumbul Siddiqui,3
+POR 2025-156,Ayesha M. Wilson,4
+POR 2025-157,E. Denise Simmons,1
+POR 2025-157,Paul F. Toner,2
+POR 2025-157,Catherine Zusy,3
+POR 2025-158,Jivan Sobrinho-Wheeler,1
+POR 2025-158,Sumbul Siddiqui,2
+POR 2025-158,Marc C. McGovern,3
+POR 2025-158,Patricia Nolan,4
+POR 2025-159,Patricia Nolan,1
+POR 2025-159,Jivan Sobrinho-Wheeler,2
+POR 2025-159,Sumbul Siddiqui,3
+POR 2025-159,Ayesha M. Wilson,4
+POR 2025-159,Catherine Zusy,5
+POR 2025-159,E. Denise Simmons,6
+POR 2025-159,Marc C. McGovern,7
+POR 2025-159,Burhan Azeem,8
+POR 2025-160,E. Denise Simmons,1
+POR 2025-160,Marc C. McGovern,2
+POR 2025-161,Patricia Nolan,1
+POR 2025-161,Sumbul Siddiqui,2
+POR 2025-161,Jivan Sobrinho-Wheeler,3
+POR 2025-161,Ayesha M. Wilson,4
+POR 2025-161,Marc C. McGovern,5
+POR 2025-162,E. Denise Simmons,1
+POR 2025-162,Jivan Sobrinho-Wheeler,2
+POR 2025-162,Paul F. Toner,3
+POR 2025-162,Marc C. McGovern,4
+POR 2025-162,Patricia Nolan,5
+POR 2025-162,Catherine Zusy,6
+POR 2025-163,Burhan Azeem,1
+POR 2025-163,Catherine Zusy,2
+POR 2025-163,Paul F. Toner,3
+POR 2025-163,Marc C. McGovern,4
+POR 2025-163,Patricia Nolan,5
+POR 2025-164,Sumbul Siddiqui,1
+POR 2025-164,Marc C. McGovern,2
+POR 2025-164,Burhan Azeem,3
+POR 2025-164,Jivan Sobrinho-Wheeler,4
+POR 2025-165,Paul F. Toner,1
+POR 2025-165,Patricia Nolan,2
+POR 2025-165,Ayesha M. Wilson,3
+POR 2025-166,E. Denise Simmons,1
+POR 2025-166,Marc C. McGovern,2
+POR 2025-167,Patricia Nolan,1
+POR 2025-167,Sumbul Siddiqui,2
+POR 2025-167,Jivan Sobrinho-Wheeler,3
+POR 2025-167,Marc C. McGovern,4
+POR 2025-168,Jivan Sobrinho-Wheeler,1
+POR 2025-168,Sumbul Siddiqui,2
+POR 2025-168,Ayesha M. Wilson,3
+POR 2025-169,Ayesha M. Wilson,1
+POR 2025-169,E. Denise Simmons,2
+POR 2025-169,Sumbul Siddiqui,3
+POR 2025-170,E. Denise Simmons,1
+POR 2025-170,Marc C. McGovern,2
+POR 2025-171,Patricia Nolan,1
+POR 2025-171,Catherine Zusy,2
+POR 2025-171,Ayesha M. Wilson,3
+POR 2025-172,Paul F. Toner,1
+POR 2025-172,E. Denise Simmons,2
+POR 2025-172,Marc C. McGovern,3
+POR 2025-172,Catherine Zusy,4
+POR 2025-173,Catherine Zusy,1
+POR 2025-173,Burhan Azeem,2
+POR 2025-173,Patricia Nolan,3
+POR 2026-1,E. Denise Simmons,1
+POR 2026-1,Timothy J. Flaherty,2
+POR 2026-1,Marc C. McGovern,3
+POR 2026-2,E. Denise Simmons,1
+POR 2026-2,Timothy J. Flaherty,2
+POR 2026-3,E. Denise Simmons,1
+POR 2026-3,Timothy J. Flaherty,2
+POR 2026-4,E. Denise Simmons,1
+POR 2026-4,Timothy J. Flaherty,2
+POR 2026-4,Marc C. McGovern,3
+POR 2026-5,Patricia Nolan,1
+POR 2026-5,Sumbul Siddiqui,2
+POR 2026-5,Catherine Zusy,3
+POR 2026-5,Ayah Al-Zubi,4
+POR 2026-6,Sumbul Siddiqui,1
+POR 2026-6,Burhan Azeem,2
+RES 2026-1,E. Denise Simmons,1
+RES 2026-1,Marc C. McGovern,2
+RES 2026-2,Timothy J. Flaherty,1
+RES 2026-3,Sumbul Siddiqui,1
+RES 2026-4,Sumbul Siddiqui,1
+RES 2026-5,Ayah Al-Zubi,1
+RES 2026-6,Timothy J. Flaherty,1
+POR 2026-8,Catherine Zusy,1
+POR 2026-8,Patricia Nolan,2
+POR 2026-8,Jivan Sobrinho-Wheeler,3
+POR 2026-8,Burhan Azeem,4
+POR 2026-16,Patricia Nolan,1
+POR 2026-16,Jivan Sobrinho-Wheeler,2
+POR 2026-16,Marc C. McGovern,3
+POR 2026-16,Sumbul Siddiqui,4
+POR 2026-16,Catherine Zusy,5
+POR 2026-17,Patricia Nolan,1
+POR 2026-17,E. Denise Simmons,2
+POR 2026-17,Sumbul Siddiqui,3
+POR 2026-17,Catherine Zusy,4
+POR 2026-19,Sumbul Siddiqui,1
+POR 2026-19,Burhan Azeem,2
+POR 2026-20,Sumbul Siddiqui,1
+POR 2026-20,Burhan Azeem,2
+POR 2026-21,Sumbul Siddiqui,1
+POR 2026-21,Burhan Azeem,2
+POR 2026-22,Sumbul Siddiqui,1
+POR 2026-22,Burhan Azeem,2
+POR 2026-23,Ayah Al-Zubi,1
+POR 2026-23,Marc C. McGovern,2
+POR 2026-24,Sumbul Siddiqui,1
+POR 2026-27,Jivan Sobrinho-Wheeler,1
+POR 2026-27,Marc C. McGovern,2
+POR 2026-27,Ayah Al-Zubi,3
+POR 2026-27,Sumbul Siddiqui,4
+POR 2026-27,Patricia Nolan,5
+RES 2026-7,E. Denise Simmons,1
+RES 2026-7,Patricia Nolan,2
+RES 2026-7,Ayah Al-Zubi,3
+RES 2026-7,Burhan Azeem,4
+RES 2026-7,Catherine Zusy,5
+RES 2026-7,Jivan Sobrinho-Wheeler,6
+RES 2026-7,Marc C. McGovern,7
+RES 2026-7,Sumbul Siddiqui,8
+RES 2026-7,Timothy J. Flaherty,9
+RES 2026-8,Timothy J. Flaherty,1
+RES 2026-8,E. Denise Simmons,2
+RES 2026-8,Patricia Nolan,3
+RES 2026-8,Ayah Al-Zubi,4
+RES 2026-8,Burhan Azeem,5
+RES 2026-8,Catherine Zusy,6
+RES 2026-8,Jivan Sobrinho-Wheeler,7
+RES 2026-8,Marc C. McGovern,8
+RES 2026-8,Sumbul Siddiqui,9
+RES 2026-9,E. Denise Simmons,1
+RES 2026-9,Sumbul Siddiqui,2
+RES 2026-9,Timothy J. Flaherty,3
+RES 2026-9,Patricia Nolan,4
+RES 2026-9,Ayah Al-Zubi,5
+RES 2026-9,Burhan Azeem,6
+RES 2026-9,Catherine Zusy,7
+RES 2026-9,Jivan Sobrinho-Wheeler,8
+RES 2026-9,Marc C. McGovern,9
+RES 2026-10,Timothy J. Flaherty,1
+RES 2026-10,E. Denise Simmons,2
+RES 2026-10,Sumbul Siddiqui,3
+RES 2026-10,Patricia Nolan,4
+RES 2026-10,Ayah Al-Zubi,5
+RES 2026-10,Burhan Azeem,6
+RES 2026-10,Catherine Zusy,7
+RES 2026-10,Jivan Sobrinho-Wheeler,8
+RES 2026-10,Marc C. McGovern,9
+RES 2026-11,Timothy J. Flaherty,1
+RES 2026-11,Patricia Nolan,2
+RES 2026-11,E. Denise Simmons,3
+RES 2026-11,Sumbul Siddiqui,4
+RES 2026-11,Ayah Al-Zubi,5
+RES 2026-11,Burhan Azeem,6
+RES 2026-11,Catherine Zusy,7
+RES 2026-11,Jivan Sobrinho-Wheeler,8
+RES 2026-11,Marc C. McGovern,9
+RES 2026-12,Timothy J. Flaherty,1
+RES 2026-12,Ayah Al-Zubi,2
+RES 2026-12,Burhan Azeem,3
+RES 2026-12,Marc C. McGovern,4
+RES 2026-12,Patricia Nolan,5
+RES 2026-12,E. Denise Simmons,6
+RES 2026-12,Jivan Sobrinho-Wheeler,7
+RES 2026-12,Catherine Zusy,8
+RES 2026-12,Sumbul Siddiqui,9
+RES 2026-13,Timothy J. Flaherty,1
+RES 2026-13,E. Denise Simmons,2
+RES 2026-13,Ayah Al-Zubi,3
+RES 2026-13,Burhan Azeem,4
+RES 2026-13,Marc C. McGovern,5
+RES 2026-13,Patricia Nolan,6
+RES 2026-13,Jivan Sobrinho-Wheeler,7
+RES 2026-13,Catherine Zusy,8
+RES 2026-13,Sumbul Siddiqui,9
+RES 2026-14,E. Denise Simmons,1
+RES 2026-14,Ayah Al-Zubi,2
+RES 2026-14,Burhan Azeem,3
+RES 2026-14,Timothy J. Flaherty,4
+RES 2026-14,Marc C. McGovern,5
+RES 2026-14,Patricia Nolan,6
+RES 2026-14,Jivan Sobrinho-Wheeler,7
+RES 2026-14,Catherine Zusy,8
+RES 2026-14,Sumbul Siddiqui,9
+RES 2026-15,Marc C. McGovern,1
+RES 2026-15,E. Denise Simmons,2
+RES 2026-15,Ayah Al-Zubi,3
+RES 2026-15,Burhan Azeem,4
+RES 2026-15,Timothy J. Flaherty,5
+RES 2026-15,Patricia Nolan,6
+RES 2026-15,Jivan Sobrinho-Wheeler,7
+RES 2026-15,Catherine Zusy,8
+RES 2026-15,Sumbul Siddiqui,9
+RES 2026-16,E. Denise Simmons,1
+RES 2026-16,Ayah Al-Zubi,2
+RES 2026-16,Burhan Azeem,3
+RES 2026-16,Timothy J. Flaherty,4
+RES 2026-16,Marc C. McGovern,5
+RES 2026-16,Patricia Nolan,6
+RES 2026-16,Jivan Sobrinho-Wheeler,7
+RES 2026-16,Catherine Zusy,8
+RES 2026-16,Sumbul Siddiqui,9
+POR 2026-28,Jivan Sobrinho-Wheeler,1
+POR 2026-28,Marc C. McGovern,2
+POR 2026-28,Ayah Al-Zubi,3
+POR 2026-29,Patricia Nolan,1
+POR 2026-29,Sumbul Siddiqui,2
+POR 2026-29,Ayah Al-Zubi,3
+POR 2026-29,Burhan Azeem,4
+POR 2026-30,Burhan Azeem,1
+POR 2026-30,Marc C. McGovern,2
+POR 2026-30,Jivan Sobrinho-Wheeler,3
+POR 2026-30,E. Denise Simmons,4
+POR 2026-31,Sumbul Siddiqui,1
+POR 2026-31,Jivan Sobrinho-Wheeler,2
+POR 2026-31,Marc C. McGovern,3
+POR 2026-31,Patricia Nolan,4
+POR 2026-31,Burhan Azeem,5
+POR 2026-31,Catherine Zusy,6
+POR 2026-31,Ayah Al-Zubi,7
+POR 2026-32,Patricia Nolan,1
+POR 2026-32,Catherine Zusy,2
+POR 2026-32,Jivan Sobrinho-Wheeler,3
+POR 2026-32,Marc C. McGovern,4
+POR 2026-34,Patricia Nolan,1
+POR 2026-34,Marc C. McGovern,2
+POR 2026-34,Sumbul Siddiqui,3
+POR 2026-35,Marc C. McGovern,1
+POR 2026-35,Ayah Al-Zubi,2
+POR 2026-35,Catherine Zusy,3
+POR 2026-35,Jivan Sobrinho-Wheeler,4
+POR 2026-36,Marc C. McGovern,1
+POR 2026-36,Sumbul Siddiqui,2
+POR 2026-36,E. Denise Simmons,3
+POR 2026-36,Ayah Al-Zubi,4
+POR 2026-36,Jivan Sobrinho-Wheeler,5
+POR 2026-36,Patricia Nolan,6
+RES 2026-18,E. Denise Simmons,1
+RES 2026-18,Ayah Al-Zubi,2
+RES 2026-18,Burhan Azeem,3
+RES 2026-18,Timothy J. Flaherty,4
+RES 2026-18,Marc C. McGovern,5
+RES 2026-18,Patricia Nolan,6
+RES 2026-18,Jivan Sobrinho-Wheeler,7
+RES 2026-18,Catherine Zusy,8
+RES 2026-18,Sumbul Siddiqui,9
+RES 2026-19,E. Denise Simmons,1
+RES 2026-19,Marc C. McGovern,2
+RES 2026-19,Ayah Al-Zubi,3
+RES 2026-19,Burhan Azeem,4
+RES 2026-19,Timothy J. Flaherty,5
+RES 2026-19,Patricia Nolan,6
+RES 2026-19,Jivan Sobrinho-Wheeler,7
+RES 2026-19,Catherine Zusy,8
+RES 2026-19,Sumbul Siddiqui,9
+RES 2026-20,E. Denise Simmons,1
+RES 2026-20,Ayah Al-Zubi,2
+RES 2026-20,Burhan Azeem,3
+RES 2026-20,Timothy J. Flaherty,4
+RES 2026-20,Marc C. McGovern,5
+RES 2026-20,Patricia Nolan,6
+RES 2026-20,Jivan Sobrinho-Wheeler,7
+RES 2026-20,Catherine Zusy,8
+RES 2026-20,Sumbul Siddiqui,9
+RES 2026-21,Marc C. McGovern,1
+RES 2026-21,Ayah Al-Zubi,2
+RES 2026-21,Burhan Azeem,3
+RES 2026-21,Timothy J. Flaherty,4
+RES 2026-21,Patricia Nolan,5
+RES 2026-21,E. Denise Simmons,6
+RES 2026-21,Jivan Sobrinho-Wheeler,7
+RES 2026-21,Catherine Zusy,8
+RES 2026-21,Sumbul Siddiqui,9
+RES 2026-22,E. Denise Simmons,1
+RES 2026-22,Ayah Al-Zubi,2
+RES 2026-22,Burhan Azeem,3
+RES 2026-22,Timothy J. Flaherty,4
+RES 2026-22,Marc C. McGovern,5
+RES 2026-22,Patricia Nolan,6
+RES 2026-22,Jivan Sobrinho-Wheeler,7
+RES 2026-22,Catherine Zusy,8
+RES 2026-22,Sumbul Siddiqui,9
+RES 2026-23,Timothy J. Flaherty,1
+RES 2026-23,Ayah Al-Zubi,2
+RES 2026-23,Burhan Azeem,3
+RES 2026-23,Marc C. McGovern,4
+RES 2026-23,Patricia Nolan,5
+RES 2026-23,E. Denise Simmons,6
+RES 2026-23,Jivan Sobrinho-Wheeler,7
+RES 2026-23,Catherine Zusy,8
+RES 2026-23,Sumbul Siddiqui,9
+RES 2026-24,Timothy J. Flaherty,1
+RES 2026-24,Ayah Al-Zubi,2
+RES 2026-24,Burhan Azeem,3
+RES 2026-24,Marc C. McGovern,4
+RES 2026-24,Patricia Nolan,5
+RES 2026-24,E. Denise Simmons,6
+RES 2026-24,Jivan Sobrinho-Wheeler,7
+RES 2026-24,Catherine Zusy,8
+RES 2026-24,Sumbul Siddiqui,9
+RES 2026-25,Timothy J. Flaherty,1
+RES 2026-25,Ayah Al-Zubi,2
+RES 2026-25,Burhan Azeem,3
+RES 2026-25,Marc C. McGovern,4
+RES 2026-25,Patricia Nolan,5
+RES 2026-25,E. Denise Simmons,6
+RES 2026-25,Jivan Sobrinho-Wheeler,7
+RES 2026-25,Catherine Zusy,8
+RES 2026-25,Sumbul Siddiqui,9
+RES 2026-26,Sumbul Siddiqui,1
+RES 2026-26,E. Denise Simmons,2
+RES 2026-26,Ayah Al-Zubi,3
+RES 2026-26,Burhan Azeem,4
+RES 2026-26,Timothy J. Flaherty,5
+RES 2026-26,Marc C. McGovern,6
+RES 2026-26,Patricia Nolan,7
+RES 2026-26,Jivan Sobrinho-Wheeler,8
+RES 2026-26,Catherine Zusy,9
+RES 2026-27,Timothy J. Flaherty,1
+RES 2026-27,Ayah Al-Zubi,2
+RES 2026-27,Burhan Azeem,3
+RES 2026-27,Marc C. McGovern,4
+RES 2026-27,Patricia Nolan,5
+RES 2026-27,E. Denise Simmons,6
+RES 2026-27,Jivan Sobrinho-Wheeler,7
+RES 2026-27,Catherine Zusy,8
+RES 2026-27,Sumbul Siddiqui,9
+RES 2026-28,Ayah Al-Zubi,1
+RES 2026-28,Burhan Azeem,2
+RES 2026-28,Timothy J. Flaherty,3
+RES 2026-28,Marc C. McGovern,4
+RES 2026-28,Patricia Nolan,5
+RES 2026-28,E. Denise Simmons,6
+RES 2026-28,Jivan Sobrinho-Wheeler,7
+RES 2026-28,Catherine Zusy,8
+RES 2026-28,Sumbul Siddiqui,9
+RES 2026-29,Burhan Azeem,1
+RES 2026-29,Timothy J. Flaherty,2
+RES 2026-29,Marc C. McGovern,3
+RES 2026-29,Patricia Nolan,4
+RES 2026-29,E. Denise Simmons,5
+RES 2026-29,Jivan Sobrinho-Wheeler,6
+RES 2026-29,Catherine Zusy,7
+RES 2026-29,Sumbul Siddiqui,8
+RES 2026-30,E. Denise Simmons,1
+RES 2026-30,Ayah Al-Zubi,2
+RES 2026-30,Burhan Azeem,3
+RES 2026-30,Timothy J. Flaherty,4
+RES 2026-30,Marc C. McGovern,5
+RES 2026-30,Patricia Nolan,6
+RES 2026-30,Jivan Sobrinho-Wheeler,7
+RES 2026-30,Catherine Zusy,8
+RES 2026-30,Sumbul Siddiqui,9
+POR 2026-37,E. Denise Simmons,1
+POR 2026-37,Catherine Zusy,2
+POR 2026-37,Jivan Sobrinho-Wheeler,3
+POR 2026-38,E. Denise Simmons,1
+POR 2026-38,Catherine Zusy,2
+POR 2026-38,Timothy J. Flaherty,3
+POR 2026-39,Ayah Al-Zubi,1
+POR 2026-39,Patricia Nolan,2
+POR 2026-40,Jivan Sobrinho-Wheeler,1
+POR 2026-40,Patricia Nolan,2
+POR 2026-40,Sumbul Siddiqui,3
+POR 2026-40,Ayah Al-Zubi,4
+POR 2026-42,Patricia Nolan,1
+POR 2026-42,Jivan Sobrinho-Wheeler,2
+POR 2026-42,Sumbul Siddiqui,3
+POR 2026-42,Marc C. McGovern,4
+POR 2026-43,Patricia Nolan,1
+POR 2026-43,Jivan Sobrinho-Wheeler,2
+POR 2026-43,Marc C. McGovern,3
+POR 2026-43,Catherine Zusy,4
+POR 2026-44,Sumbul Siddiqui,1
+POR 2026-44,Burhan Azeem,2
+POR 2026-45,Sumbul Siddiqui,1
+POR 2026-45,Burhan Azeem,2
+POR 2026-46,Sumbul Siddiqui,1
+POR 2026-46,Burhan Azeem,2
+POR 2026-46,Marc C. McGovern,3
+POR 2026-47,Marc C. McGovern,1
+POR 2026-47,Jivan Sobrinho-Wheeler,2
+POR 2026-47,Patricia Nolan,3
+POR 2026-47,Ayah Al-Zubi,4
+POR 2026-48,Sumbul Siddiqui,1
+POR 2026-48,Burhan Azeem,2
+POR 2026-49,Marc C. McGovern,1
+POR 2026-49,Jivan Sobrinho-Wheeler,2
+POR 2026-49,Patricia Nolan,3
+POR 2026-49,Ayah Al-Zubi,4
+POR 2026-49,Timothy J. Flaherty,5
+POR 2026-50,Catherine Zusy,1
+POR 2026-50,Patricia Nolan,2
+RES 2026-34,E. Denise Simmons,1
+RES 2026-34,Ayah Al-Zubi,2
+RES 2026-34,Burhan Azeem,3
+RES 2026-34,Timothy J. Flaherty,4
+RES 2026-34,Marc C. McGovern,5
+RES 2026-34,Patricia Nolan,6
+RES 2026-34,Jivan Sobrinho-Wheeler,7
+RES 2026-34,Catherine Zusy,8
+RES 2026-34,Sumbul Siddiqui,9
+RES 2026-35,E. Denise Simmons,1
+RES 2026-35,Ayah Al-Zubi,2
+RES 2026-35,Burhan Azeem,3
+RES 2026-35,Timothy J. Flaherty,4
+RES 2026-35,Marc C. McGovern,5
+RES 2026-35,Patricia Nolan,6
+RES 2026-35,Jivan Sobrinho-Wheeler,7
+RES 2026-35,Catherine Zusy,8
+RES 2026-35,Sumbul Siddiqui,9
+RES 2026-36,E. Denise Simmons,1
+RES 2026-36,Ayah Al-Zubi,2
+RES 2026-36,Burhan Azeem,3
+RES 2026-36,Timothy J. Flaherty,4
+RES 2026-36,Marc C. McGovern,5
+RES 2026-36,Patricia Nolan,6
+RES 2026-36,Jivan Sobrinho-Wheeler,7
+RES 2026-36,Catherine Zusy,8
+RES 2026-36,Sumbul Siddiqui,9
+RES 2026-39,E. Denise Simmons,1
+RES 2026-39,Ayah Al-Zubi,2
+RES 2026-39,Burhan Azeem,3
+RES 2026-39,Timothy J. Flaherty,4
+RES 2026-39,Marc C. McGovern,5
+RES 2026-39,Patricia Nolan,6
+RES 2026-39,Jivan Sobrinho-Wheeler,7
+RES 2026-39,Catherine Zusy,8
+RES 2026-39,Sumbul Siddiqui,9
+POR 2026-52,Marc C. McGovern,1
+POR 2026-52,Sumbul Siddiqui,2
+POR 2026-53,Marc C. McGovern,1
+POR 2026-53,Sumbul Siddiqui,2
+RES 2026-37,Timothy J. Flaherty,1
+RES 2026-37,Ayah Al-Zubi,2
+RES 2026-37,Burhan Azeem,3
+RES 2026-37,Marc C. McGovern,4
+RES 2026-37,Patricia Nolan,5
+RES 2026-37,Jivan Sobrinho-Wheeler,6
+RES 2026-37,Catherine Zusy,7
+RES 2026-37,Sumbul Siddiqui,8
+RES 2026-38,Timothy J. Flaherty,1
+RES 2026-40,Timothy J. Flaherty,1
+RES 2026-40,Ayah Al-Zubi,2
+RES 2026-40,Burhan Azeem,3
+RES 2026-40,Marc C. McGovern,4
+RES 2026-40,Patricia Nolan,5
+RES 2026-40,Jivan Sobrinho-Wheeler,6
+RES 2026-40,Catherine Zusy,7
+RES 2026-40,Sumbul Siddiqui,8
+RES 2026-41,E. Denise Simmons,1
+RES 2026-41,Timothy J. Flaherty,2
+RES 2026-41,Ayah Al-Zubi,3
+RES 2026-41,Burhan Azeem,4
+RES 2026-41,Marc C. McGovern,5
+RES 2026-41,Patricia Nolan,6
+RES 2026-41,Jivan Sobrinho-Wheeler,7
+RES 2026-41,Catherine Zusy,8
+RES 2026-41,Sumbul Siddiqui,9
+RES 2026-42,E. Denise Simmons,1
+RES 2026-42,Timothy J. Flaherty,2
+RES 2026-42,Patricia Nolan,3
+RES 2026-42,Ayah Al-Zubi,4
+RES 2026-42,Burhan Azeem,5
+RES 2026-42,Marc C. McGovern,6
+RES 2026-42,Catherine Zusy,7
+RES 2026-42,Sumbul Siddiqui,8
+RES 2026-43,Marc C. McGovern,1
+RES 2026-43,Ayah Al-Zubi,2
+RES 2026-43,E. Denise Simmons,3
+RES 2026-43,Timothy J. Flaherty,4
+RES 2026-43,Patricia Nolan,5
+RES 2026-43,Burhan Azeem,6
+RES 2026-43,Catherine Zusy,7
+RES 2026-43,Sumbul Siddiqui,8
+RES 2026-44,E. Denise Simmons,1
+RES 2026-44,Ayah Al-Zubi,2
+RES 2026-44,Burhan Azeem,3
+RES 2026-44,Timothy J. Flaherty,4
+RES 2026-44,Marc C. McGovern,5
+RES 2026-44,Patricia Nolan,6
+RES 2026-44,Catherine Zusy,7
+RES 2026-44,Sumbul Siddiqui,8
+RES 2026-45,Sumbul Siddiqui,1
+RES 2026-45,E. Denise Simmons,2
+RES 2026-45,Ayah Al-Zubi,3
+RES 2026-45,Burhan Azeem,4
+RES 2026-45,Timothy J. Flaherty,5
+RES 2026-45,Marc C. McGovern,6
+RES 2026-45,Patricia Nolan,7
+RES 2026-45,Catherine Zusy,8
+RES 2026-46,Jivan Sobrinho-Wheeler,1
+RES 2026-46,Sumbul Siddiqui,2
+RES 2026-46,Marc C. McGovern,3
+RES 2026-46,Ayah Al-Zubi,4
+RES 2026-46,Burhan Azeem,5
+RES 2026-46,Timothy J. Flaherty,6
+RES 2026-46,Patricia Nolan,7
+RES 2026-46,E. Denise Simmons,8
+RES 2026-46,Catherine Zusy,9
+RES 2026-47,Timothy J. Flaherty,1
+RES 2026-47,Ayah Al-Zubi,2
+RES 2026-47,Burhan Azeem,3
+RES 2026-47,Marc C. McGovern,4
+RES 2026-47,Patricia Nolan,5
+RES 2026-47,E. Denise Simmons,6
+RES 2026-47,Jivan Sobrinho-Wheeler,7
+RES 2026-47,Catherine Zusy,8
+RES 2026-47,Sumbul Siddiqui,9
+RES 2026-48,E. Denise Simmons,1
+RES 2026-48,Ayah Al-Zubi,2
+RES 2026-48,Burhan Azeem,3
+RES 2026-48,Timothy J. Flaherty,4
+RES 2026-48,Marc C. McGovern,5
+RES 2026-48,Patricia Nolan,6
+RES 2026-48,Jivan Sobrinho-Wheeler,7
+RES 2026-48,Catherine Zusy,8
+RES 2026-48,Sumbul Siddiqui,9
+POR 2026-56,Marc C. McGovern,1
+POR 2026-56,Jivan Sobrinho-Wheeler,2
+POR 2026-56,Sumbul Siddiqui,3
+POR 2026-56,E. Denise Simmons,4
+RES 2026-49,Sumbul Siddiqui,1
+RES 2026-49,Ayah Al-Zubi,2
+RES 2026-49,Burhan Azeem,3
+RES 2026-49,Timothy J. Flaherty,4
+RES 2026-49,Marc C. McGovern,5
+RES 2026-49,Patricia Nolan,6
+RES 2026-49,E. Denise Simmons,7
+RES 2026-49,Jivan Sobrinho-Wheeler,8
+RES 2026-49,Catherine Zusy,9
+RES 2026-50,Sumbul Siddiqui,1
+RES 2026-50,Ayah Al-Zubi,2
+RES 2026-50,Burhan Azeem,3
+RES 2026-50,Timothy J. Flaherty,4
+RES 2026-50,Marc C. McGovern,5
+RES 2026-50,Patricia Nolan,6
+RES 2026-50,E. Denise Simmons,7
+RES 2026-50,Jivan Sobrinho-Wheeler,8
+RES 2026-50,Catherine Zusy,9
+RES 2026-51,Timothy J. Flaherty,1
+RES 2026-51,Ayah Al-Zubi,2
+RES 2026-51,Burhan Azeem,3
+RES 2026-51,Marc C. McGovern,4
+RES 2026-51,Patricia Nolan,5
+RES 2026-51,E. Denise Simmons,6
+RES 2026-51,Catherine Zusy,7
+RES 2026-51,Sumbul Siddiqui,8
+RES 2026-52,E. Denise Simmons,1
+RES 2026-52,Ayah Al-Zubi,2
+RES 2026-52,Burhan Azeem,3
+RES 2026-52,Timothy J. Flaherty,4
+RES 2026-52,Marc C. McGovern,5
+RES 2026-52,Patricia Nolan,6
+RES 2026-52,Jivan Sobrinho-Wheeler,7
+RES 2026-52,Catherine Zusy,8
+RES 2026-52,Sumbul Siddiqui,9
+RES 2026-53,E. Denise Simmons,1
+RES 2026-53,Ayah Al-Zubi,2
+RES 2026-53,Burhan Azeem,3
+RES 2026-53,Timothy J. Flaherty,4
+RES 2026-53,Marc C. McGovern,5
+RES 2026-53,Patricia Nolan,6
+RES 2026-53,Jivan Sobrinho-Wheeler,7
+RES 2026-53,Catherine Zusy,8
+RES 2026-53,Sumbul Siddiqui,9
+RES 2026-54,E. Denise Simmons,1
+RES 2026-54,Ayah Al-Zubi,2
+RES 2026-54,Burhan Azeem,3
+RES 2026-54,Timothy J. Flaherty,4
+RES 2026-54,Marc C. McGovern,5
+RES 2026-54,Patricia Nolan,6
+RES 2026-54,Jivan Sobrinho-Wheeler,7
+RES 2026-54,Catherine Zusy,8
+RES 2026-54,Sumbul Siddiqui,9
+RES 2026-55,E. Denise Simmons,1
+RES 2026-55,Ayah Al-Zubi,2
+RES 2026-55,Burhan Azeem,3
+RES 2026-55,Timothy J. Flaherty,4
+RES 2026-55,Marc C. McGovern,5
+RES 2026-55,Patricia Nolan,6
+RES 2026-55,Jivan Sobrinho-Wheeler,7
+RES 2026-55,Catherine Zusy,8
+RES 2026-55,Sumbul Siddiqui,9
+RES 2026-56,Timothy J. Flaherty,1
+RES 2026-56,Sumbul Siddiqui,2
+RES 2026-56,Ayah Al-Zubi,3
+RES 2026-56,Burhan Azeem,4
+RES 2026-56,Marc C. McGovern,5
+RES 2026-56,Patricia Nolan,6
+RES 2026-56,E. Denise Simmons,7
+RES 2026-56,Jivan Sobrinho-Wheeler,8
+RES 2026-56,Catherine Zusy,9
+POR 2026-57,Sumbul Siddiqui,1
+POR 2026-57,Marc C. McGovern,2
+POR 2026-57,E. Denise Simmons,3
+POR 2026-57,Jivan Sobrinho-Wheeler,4
+POR 2026-58,Marc C. McGovern,1
+POR 2026-58,Sumbul Siddiqui,2
+POR 2026-58,Patricia Nolan,3
+POR 2026-58,Timothy J. Flaherty,4
+POR 2026-59,Ayah Al-Zubi,1
+POR 2026-59,Sumbul Siddiqui,2
+POR 2026-59,Jivan Sobrinho-Wheeler,3
+POR 2026-59,Patricia Nolan,4
+POR 2026-61,Marc C. McGovern,1
+POR 2026-61,Sumbul Siddiqui,2
+POR 2026-61,E. Denise Simmons,3
+POR 2026-61,Ayah Al-Zubi,4
+POR 2026-61,Timothy J. Flaherty,5
+POR 2026-61,Patricia Nolan,6
+POR 2026-61,Burhan Azeem,7
+POR 2026-62,Catherine Zusy,1
+POR 2026-62,Timothy J. Flaherty,2
+POR 2026-62,Patricia Nolan,3
+POR 2026-65,Patricia Nolan,1
+POR 2026-65,Marc C. McGovern,2
+POR 2026-66,E. Denise Simmons,1
+POR 2026-66,Sumbul Siddiqui,2
+POR 2026-66,Catherine Zusy,3
+POR 2026-67,E. Denise Simmons,1
+POR 2026-67,Marc C. McGovern,2
+POR 2026-67,Catherine Zusy,3
+POR 2026-67,Patricia Nolan,4
+POR 2026-67,Timothy J. Flaherty,5
+POR 2026-68,Marc C. McGovern,1
+POR 2026-68,Patricia Nolan,2
+POR 2026-69,Patricia Nolan,1
+POR 2026-69,Sumbul Siddiqui,2
+POR 2026-69,Marc C. McGovern,3
+POR 2026-69,Catherine Zusy,4
+POR 2026-69,Ayah Al-Zubi,5
+POR 2026-70,Sumbul Siddiqui,1
+POR 2026-70,Patricia Nolan,2
+POR 2026-71,Sumbul Siddiqui,1
+POR 2026-71,Marc C. McGovern,2
+POR 2026-71,Patricia Nolan,3
+RES 2026-60,Timothy J. Flaherty,1
+RES 2026-60,Ayah Al-Zubi,2
+RES 2026-60,Burhan Azeem,3
+RES 2026-60,Marc C. McGovern,4
+RES 2026-60,Patricia Nolan,5
+RES 2026-60,E. Denise Simmons,6
+RES 2026-60,Jivan Sobrinho-Wheeler,7
+RES 2026-60,Catherine Zusy,8
+RES 2026-61,E. Denise Simmons,1
+RES 2026-61,Sumbul Siddiqui,2
+RES 2026-61,Ayah Al-Zubi,3
+RES 2026-61,Burhan Azeem,4
+RES 2026-61,Timothy J. Flaherty,5
+RES 2026-61,Marc C. McGovern,6
+RES 2026-61,Patricia Nolan,7
+RES 2026-61,Jivan Sobrinho-Wheeler,8
+RES 2026-61,Catherine Zusy,9
+RES 2026-62,Marc C. McGovern,1
+RES 2026-62,Ayah Al-Zubi,2
+RES 2026-62,Burhan Azeem,3
+RES 2026-62,Timothy J. Flaherty,4
+RES 2026-62,Patricia Nolan,5
+RES 2026-62,E. Denise Simmons,6
+RES 2026-62,Jivan Sobrinho-Wheeler,7
+RES 2026-62,Catherine Zusy,8
+RES 2026-62,Sumbul Siddiqui,9
+RES 2026-64,Ayah Al-Zubi,1
+RES 2026-64,Jivan Sobrinho-Wheeler,2
+RES 2026-64,Sumbul Siddiqui,3
+RES 2026-64,Patricia Nolan,4
+RES 2026-64,Burhan Azeem,5
+RES 2026-64,Timothy J. Flaherty,6
+RES 2026-64,Marc C. McGovern,7
+RES 2026-64,E. Denise Simmons,8
+RES 2026-64,Catherine Zusy,9
+POR 2026-72,Catherine Zusy,1
+POR 2026-72,Patricia Nolan,2
+POR 2026-73,Patricia Nolan,1
+POR 2026-73,Timothy J. Flaherty,2
+POR 2026-74,Patricia Nolan,1
+POR 2026-74,Timothy J. Flaherty,2
+POR 2026-75,Jivan Sobrinho-Wheeler,1
+POR 2026-75,Sumbul Siddiqui,2
+POR 2026-75,Patricia Nolan,3
+POR 2026-75,Ayah Al-Zubi,4
+POR 2026-76,Ayah Al-Zubi,1
+POR 2026-76,Jivan Sobrinho-Wheeler,2
+POR 2026-77,Patricia Nolan,1
+POR 2026-77,Sumbul Siddiqui,2
+POR 2026-77,Marc C. McGovern,3
+POR 2026-77,Catherine Zusy,4
+POR 2026-77,Timothy J. Flaherty,5
+POR 2026-77,Burhan Azeem,6
+POR 2026-77,Ayah Al-Zubi,7
+RES 2026-65,Sumbul Siddiqui,1
+RES 2026-65,Ayah Al-Zubi,2
+RES 2026-65,Burhan Azeem,3
+RES 2026-65,Timothy J. Flaherty,4
+RES 2026-65,Patricia Nolan,5
+RES 2026-65,E. Denise Simmons,6
+RES 2026-65,Jivan Sobrinho-Wheeler,7
+RES 2026-65,Catherine Zusy,8
+RES 2026-67,Sumbul Siddiqui,1
+RES 2026-67,Ayah Al-Zubi,2
+RES 2026-67,Burhan Azeem,3
+RES 2026-67,Timothy J. Flaherty,4
+RES 2026-67,Marc C. McGovern,5
+RES 2026-67,Patricia Nolan,6
+RES 2026-67,E. Denise Simmons,7
+RES 2026-67,Jivan Sobrinho-Wheeler,8
+RES 2026-67,Catherine Zusy,9
+POR 2026-78,Ayah Al-Zubi,1
+POR 2026-78,Jivan Sobrinho-Wheeler,2
+POR 2026-78,Sumbul Siddiqui,3
+POR 2026-78,Patricia Nolan,4
+POR 2026-79,Ayah Al-Zubi,1
+POR 2026-79,Jivan Sobrinho-Wheeler,2
+POR 2026-79,Sumbul Siddiqui,3
+POR 2026-79,Marc C. McGovern,4
+POR 2026-80,Catherine Zusy,1
+POR 2026-80,Jivan Sobrinho-Wheeler,2
+POR 2026-80,Patricia Nolan,3
+POR 2026-80,Burhan Azeem,4
+POR 2026-81,Catherine Zusy,1
+POR 2026-81,Patricia Nolan,2
+POR 2026-81,Sumbul Siddiqui,3
+POR 2026-81,Timothy J. Flaherty,4
+POR 2026-82,Catherine Zusy,1
+POR 2026-82,Sumbul Siddiqui,2
+POR 2026-82,Timothy J. Flaherty,3
+RES 2026-73,Timothy J. Flaherty,1
+RES 2026-73,Ayah Al-Zubi,2
+RES 2026-73,Burhan Azeem,3
+RES 2026-73,Marc C. McGovern,4
+RES 2026-73,Patricia Nolan,5
+RES 2026-73,E. Denise Simmons,6
+RES 2026-73,Jivan Sobrinho-Wheeler,7
+RES 2026-73,Catherine Zusy,8
+RES 2026-74,Marc C. McGovern,1
+RES 2026-74,Sumbul Siddiqui,2
+RES 2026-74,Ayah Al-Zubi,3
+RES 2026-74,Burhan Azeem,4
+RES 2026-74,Timothy J. Flaherty,5
+RES 2026-74,Patricia Nolan,6
+RES 2026-74,E. Denise Simmons,7
+RES 2026-74,Jivan Sobrinho-Wheeler,8
+RES 2026-74,Catherine Zusy,9
+RES 2026-75,Marc C. McGovern,1
+RES 2026-75,Ayah Al-Zubi,2
+RES 2026-75,Burhan Azeem,3
+RES 2026-75,Timothy J. Flaherty,4
+RES 2026-75,Patricia Nolan,5
+RES 2026-75,E. Denise Simmons,6
+RES 2026-75,Jivan Sobrinho-Wheeler,7
+RES 2026-75,Catherine Zusy,8
+RES 2026-75,Sumbul Siddiqui,9
+RES 2026-76,Sumbul Siddiqui,1
+RES 2026-76,Ayah Al-Zubi,2
+RES 2026-76,Burhan Azeem,3
+RES 2026-76,Timothy J. Flaherty,4
+RES 2026-76,Patricia Nolan,5
+RES 2026-76,Marc C. McGovern,6
+RES 2026-76,E. Denise Simmons,7
+RES 2026-76,Jivan Sobrinho-Wheeler,8
+RES 2026-76,Catherine Zusy,9
+POR 2026-93,Marc C. McGovern,1
+POR 2026-93,Sumbul Siddiqui,2
+POR 2026-93,Timothy J. Flaherty,3
+POR 2026-95,Jivan Sobrinho-Wheeler,1
+POR 2026-95,Marc C. McGovern,2
+POR 2026-95,Ayah Al-Zubi,3
+POR 2026-96,Jivan Sobrinho-Wheeler,1
+POR 2026-96,Marc C. McGovern,2
+POR 2026-96,Burhan Azeem,3
+POR 2026-96,Sumbul Siddiqui,4
+POR 2026-96,Patricia Nolan,5
+POR 2026-96,Ayah Al-Zubi,6
+RES 2026-79,Timothy J. Flaherty,1
+RES 2026-79,Ayah Al-Zubi,2
+RES 2026-79,Burhan Azeem,3
+RES 2026-79,Marc C. McGovern,4
+RES 2026-79,Patricia Nolan,5
+RES 2026-79,E. Denise Simmons,6
+RES 2026-79,Catherine Zusy,7
+RES 2026-79,Sumbul Siddiqui,8
+RES 2026-80,E. Denise Simmons,1
+RES 2026-80,Ayah Al-Zubi,2
+RES 2026-80,Burhan Azeem,3
+RES 2026-80,Timothy J. Flaherty,4
+RES 2026-80,Marc C. McGovern,5
+RES 2026-80,Patricia Nolan,6
+RES 2026-80,Catherine Zusy,7
+RES 2026-80,Sumbul Siddiqui,8
+RES 2026-83,E. Denise Simmons,1
+RES 2026-83,Ayah Al-Zubi,2
+RES 2026-83,Burhan Azeem,3
+RES 2026-83,Timothy J. Flaherty,4
+RES 2026-83,Marc C. McGovern,5
+RES 2026-83,Patricia Nolan,6
+RES 2026-83,Catherine Zusy,7
+RES 2026-83,Sumbul Siddiqui,8
+POR 2026-94,E. Denise Simmons,1
+POR 2026-94,Catherine Zusy,2
+POR 2026-97,Jivan Sobrinho-Wheeler,1
+POR 2026-97,Ayah Al-Zubi,2
+POR 2026-97,Sumbul Siddiqui,3
+POR 2026-98,Ayah Al-Zubi,1
+POR 2026-98,Jivan Sobrinho-Wheeler,2
+POR 2026-98,Marc C. McGovern,3
+POR 2026-98,Patricia Nolan,4
+POR 2026-99,Jivan Sobrinho-Wheeler,1
+POR 2026-99,Patricia Nolan,2
+POR 2026-99,Sumbul Siddiqui,3
+POR 2026-99,Marc C. McGovern,4
+POR 2026-100,Patricia Nolan,1
+POR 2026-100,Timothy J. Flaherty,2
+POR 2026-100,Catherine Zusy,3
+POR 2026-100,Sumbul Siddiqui,4
+POR 2026-101,Patricia Nolan,1
+POR 2026-101,E. Denise Simmons,2
+POR 2026-102,Timothy J. Flaherty,1
+POR 2026-102,E. Denise Simmons,2
+RES 2026-81,Sumbul Siddiqui,1
+RES 2026-81,Ayah Al-Zubi,2
+RES 2026-81,Burhan Azeem,3
+RES 2026-81,Timothy J. Flaherty,4
+RES 2026-81,Marc C. McGovern,5
+RES 2026-81,Patricia Nolan,6
+RES 2026-81,E. Denise Simmons,7
+RES 2026-81,Jivan Sobrinho-Wheeler,8
+RES 2026-81,Catherine Zusy,9
+RES 2026-82,Marc C. McGovern,1
+RES 2026-82,Ayah Al-Zubi,2
+RES 2026-82,Burhan Azeem,3
+RES 2026-82,Timothy J. Flaherty,4
+RES 2026-82,Patricia Nolan,5
+RES 2026-82,E. Denise Simmons,6
+RES 2026-82,Jivan Sobrinho-Wheeler,7
+RES 2026-82,Catherine Zusy,8
+RES 2026-82,Sumbul Siddiqui,9
+RES 2026-84,Sumbul Siddiqui,1
+RES 2026-84,E. Denise Simmons,2
+RES 2026-84,Ayah Al-Zubi,3
+RES 2026-84,Burhan Azeem,4
+RES 2026-84,Timothy J. Flaherty,5
+RES 2026-84,Marc C. McGovern,6
+RES 2026-84,Patricia Nolan,7
+RES 2026-84,Jivan Sobrinho-Wheeler,8
+RES 2026-84,Catherine Zusy,9
+RES 2026-85,Sumbul Siddiqui,1
+RES 2026-85,Ayah Al-Zubi,2
+RES 2026-85,Burhan Azeem,3
+RES 2026-85,Timothy J. Flaherty,4
+RES 2026-85,Marc C. McGovern,5
+RES 2026-85,Patricia Nolan,6
+RES 2026-85,E. Denise Simmons,7
+RES 2026-85,Jivan Sobrinho-Wheeler,8
+RES 2026-85,Catherine Zusy,9
+RES 2026-86,E. Denise Simmons,1
+RES 2026-86,Ayah Al-Zubi,2
+RES 2026-86,Burhan Azeem,3
+RES 2026-86,Timothy J. Flaherty,4
+RES 2026-86,Marc C. McGovern,5
+RES 2026-86,Patricia Nolan,6
+RES 2026-86,Jivan Sobrinho-Wheeler,7
+RES 2026-86,Catherine Zusy,8
+RES 2026-86,Sumbul Siddiqui,9
+RES 2026-87,Timothy J. Flaherty,1
+RES 2026-87,Ayah Al-Zubi,2
+RES 2026-87,Burhan Azeem,3
+RES 2026-87,Marc C. McGovern,4
+RES 2026-87,Patricia Nolan,5
+RES 2026-87,E. Denise Simmons,6
+RES 2026-87,Jivan Sobrinho-Wheeler,7
+RES 2026-87,Catherine Zusy,8
+RES 2026-87,Sumbul Siddiqui,9
+RES 2026-88,Timothy J. Flaherty,1
+RES 2026-88,Ayah Al-Zubi,2
+RES 2026-88,Burhan Azeem,3
+RES 2026-88,Marc C. McGovern,4
+RES 2026-88,Patricia Nolan,5
+RES 2026-88,E. Denise Simmons,6
+RES 2026-88,Jivan Sobrinho-Wheeler,7
+RES 2026-88,Catherine Zusy,8
+RES 2026-88,Sumbul Siddiqui,9
+POR 2026-103,Patricia Nolan,1
+POR 2026-103,Jivan Sobrinho-Wheeler,2
+POR 2026-103,Sumbul Siddiqui,3
+POR 2026-103,Ayah Al-Zubi,4
+POR 2026-105,Sumbul Siddiqui,1
+POR 2026-105,Marc C. McGovern,2
+POR 2026-105,Catherine Zusy,3
+POR 2026-107,Timothy J. Flaherty,1
+POR 2026-107,E. Denise Simmons,2
+POR 2026-107,Ayah Al-Zubi,3
+POR 2026-107,Burhan Azeem,4
+POR 2026-107,Marc C. McGovern,5
+POR 2026-107,Patricia Nolan,6
+POR 2026-107,Catherine Zusy,7
+POR 2026-107,Sumbul Siddiqui,8
+RES 2026-89,Marc C. McGovern,1
+RES 2026-90,E. Denise Simmons,1
+RES 2026-91,E. Denise Simmons,1
+RES 2026-92,Catherine Zusy,1
+RES 2026-93,Sumbul Siddiqui,1
+RES 2026-94,Sumbul Siddiqui,1
+POR 2026-108,Marc C. McGovern,1
+POR 2026-108,Sumbul Siddiqui,2
+POR 2026-108,E. Denise Simmons,3
+POR 2026-108,Jivan Sobrinho-Wheeler,4
+POR 2026-108,Ayah Al-Zubi,5
+POR 2026-108,Burhan Azeem,6
+POR 2026-108,Timothy J. Flaherty,7
+POR 2026-108,Patricia Nolan,8
+POR 2026-108,Catherine Zusy,9
+POR 2026-109,E. Denise Simmons,1
+POR 2026-109,Sumbul Siddiqui,2
+POR 2026-110,Patricia Nolan,1
+POR 2026-110,Ayah Al-Zubi,2
+POR 2026-110,Marc C. McGovern,3
+POR 2026-110,Catherine Zusy,4
+POR 2026-111,Catherine Zusy,1
+POR 2026-111,Patricia Nolan,2
+POR 2026-111,Ayah Al-Zubi,3
+POR 2026-111,Timothy J. Flaherty,4
+POR 2026-112,Sumbul Siddiqui,1
+POR 2026-112,Burhan Azeem,2
+POR 2026-113,Sumbul Siddiqui,1
+POR 2026-113,Burhan Azeem,2
+POR 2026-114,Ayah Al-Zubi,1
+POR 2026-114,Patricia Nolan,2
+POR 2026-115,Ayah Al-Zubi,1
+POR 2026-115,Jivan Sobrinho-Wheeler,2
+POR 2026-115,Marc C. McGovern,3
+POR 2026-115,Patricia Nolan,4
+POR 2026-116,Ayah Al-Zubi,1
+POR 2026-116,Jivan Sobrinho-Wheeler,2
+POR 2026-116,Marc C. McGovern,3
+POR 2026-116,Sumbul Siddiqui,4
+POR 2026-117,E. Denise Simmons,1
+POR 2026-117,Sumbul Siddiqui,2
+POR 2026-118,Ayah Al-Zubi,1
+POR 2026-118,Jivan Sobrinho-Wheeler,2
+POR 2026-118,Sumbul Siddiqui,3
+POR 2026-118,Patricia Nolan,4
+RES 2026-95,E. Denise Simmons,1
+RES 2026-95,Timothy J. Flaherty,2
+RES 2026-95,Marc C. McGovern,3
+RES 2026-95,Sumbul Siddiqui,4
+RES 2026-95,Ayah Al-Zubi,5
+RES 2026-95,Burhan Azeem,6
+RES 2026-95,Patricia Nolan,7
+RES 2026-95,Catherine Zusy,8
+RES 2026-96,E. Denise Simmons,1
+RES 2026-96,Ayah Al-Zubi,2
+RES 2026-96,Burhan Azeem,3
+RES 2026-96,Timothy J. Flaherty,4
+RES 2026-96,Marc C. McGovern,5
+RES 2026-96,Patricia Nolan,6
+RES 2026-96,Catherine Zusy,7
+RES 2026-96,Sumbul Siddiqui,8
+RES 2026-97,Sumbul Siddiqui,1
+RES 2026-97,Ayah Al-Zubi,2
+RES 2026-97,Burhan Azeem,3
+RES 2026-97,Timothy J. Flaherty,4
+RES 2026-97,Marc C. McGovern,5
+RES 2026-97,Patricia Nolan,6
+RES 2026-97,E. Denise Simmons,7
+RES 2026-97,Catherine Zusy,8
+RES 2026-98,E. Denise Simmons,1
+RES 2026-98,Ayah Al-Zubi,2
+RES 2026-98,Burhan Azeem,3
+RES 2026-98,Timothy J. Flaherty,4
+RES 2026-98,Marc C. McGovern,5
+RES 2026-98,Patricia Nolan,6
+RES 2026-98,Catherine Zusy,7
+RES 2026-98,Sumbul Siddiqui,8
+POR 2026-119,E. Denise Simmons,1
+POR 2026-119,Marc C. McGovern,2
+POR 2026-119,Timothy J. Flaherty,3
+POR 2026-120,E. Denise Simmons,1
+POR 2026-120,Timothy J. Flaherty,2
+POR 2026-121,Sumbul Siddiqui,1
+POR 2026-121,Marc C. McGovern,2
+POR 2026-121,Jivan Sobrinho-Wheeler,3
+POR 2026-121,Catherine Zusy,4
+POR 2026-121,Timothy J. Flaherty,5
+POR 2026-122,Timothy J. Flaherty,1
+POR 2026-122,E. Denise Simmons,2
+POR 2026-123,Timothy J. Flaherty,1
+POR 2026-123,Catherine Zusy,2
+RES 2026-99,Sumbul Siddiqui,1
+RES 2026-99,Ayah Al-Zubi,2
+RES 2026-99,Burhan Azeem,3
+RES 2026-99,Timothy J. Flaherty,4
+RES 2026-99,Marc C. McGovern,5
+RES 2026-99,Patricia Nolan,6
+RES 2026-99,E. Denise Simmons,7
+RES 2026-99,Jivan Sobrinho-Wheeler,8
+RES 2026-99,Catherine Zusy,9
+RES 2026-100,Timothy J. Flaherty,1
+RES 2026-100,E. Denise Simmons,2
+RES 2026-100,Ayah Al-Zubi,3
+RES 2026-100,Burhan Azeem,4
+RES 2026-100,Marc C. McGovern,5
+RES 2026-100,Patricia Nolan,6
+RES 2026-100,Catherine Zusy,7
+RES 2026-100,Sumbul Siddiqui,8
+RES 2026-101,Catherine Zusy,1
+RES 2026-101,Ayah Al-Zubi,2
+RES 2026-101,Burhan Azeem,3
+RES 2026-101,Timothy J. Flaherty,4
+RES 2026-101,Marc C. McGovern,5
+RES 2026-101,Patricia Nolan,6
+RES 2026-101,E. Denise Simmons,7
+RES 2026-101,Sumbul Siddiqui,8
+POR 2026-124,Patricia Nolan,1
+POR 2026-124,Sumbul Siddiqui,2
+POR 2026-124,Marc C. McGovern,3
+POR 2026-124,Catherine Zusy,4
+POR 2026-124,E. Denise Simmons,5
+POR 2026-125,Jivan Sobrinho-Wheeler,1
+POR 2026-125,Sumbul Siddiqui,2
+POR 2026-125,Ayah Al-Zubi,3
+POR 2026-125,Marc C. McGovern,4
+POR 2026-129,Burhan Azeem,1
+POR 2026-129,Jivan Sobrinho-Wheeler,2
+POR 2026-129,Patricia Nolan,3
+POR 2026-129,Marc C. McGovern,4
+POR 2026-130,Burhan Azeem,1
+POR 2026-130,Sumbul Siddiqui,2
+POR 2026-130,Ayah Al-Zubi,3
+POR 2026-130,Marc C. McGovern,4
+POR 2026-131,Patricia Nolan,1
+POR 2026-131,Jivan Sobrinho-Wheeler,2
+POR 2026-131,Burhan Azeem,3
+POR 2026-132,Burhan Azeem,1
+POR 2026-132,Jivan Sobrinho-Wheeler,2
+POR 2026-132,Marc C. McGovern,3
+POR 2026-137,Jivan Sobrinho-Wheeler,1
+POR 2026-137,Sumbul Siddiqui,2
+POR 2026-137,Patricia Nolan,3
+POR 2026-138,Jivan Sobrinho-Wheeler,1
+POR 2026-138,Marc C. McGovern,2
+POR 2026-138,Ayah Al-Zubi,3
+POR 2026-139,Burhan Azeem,1
+POR 2026-139,Marc C. McGovern,2
+RES 2026-102,E. Denise Simmons,1
+RES 2026-102,Ayah Al-Zubi,2
+RES 2026-102,Burhan Azeem,3
+RES 2026-102,Timothy J. Flaherty,4
+RES 2026-102,Marc C. McGovern,5
+RES 2026-102,Patricia Nolan,6
+RES 2026-102,Catherine Zusy,7
+RES 2026-102,Sumbul Siddiqui,8
+RES 2026-103,Marc C. McGovern,1
+RES 2026-103,Ayah Al-Zubi,2
+RES 2026-103,Burhan Azeem,3
+RES 2026-103,Timothy J. Flaherty,4
+RES 2026-103,Patricia Nolan,5
+RES 2026-103,E. Denise Simmons,6
+RES 2026-103,Catherine Zusy,7
+RES 2026-103,Sumbul Siddiqui,8
+RES 2026-105,E. Denise Simmons,1
+RES 2026-105,Sumbul Siddiqui,2
+RES 2026-105,Ayah Al-Zubi,3
+RES 2026-105,Burhan Azeem,4
+RES 2026-105,Timothy J. Flaherty,5
+RES 2026-105,Marc C. McGovern,6
+RES 2026-105,Patricia Nolan,7
+RES 2026-105,Jivan Sobrinho-Wheeler,8
+RES 2026-105,Catherine Zusy,9
+RES 2026-106,E. Denise Simmons,1
+RES 2026-106,Ayah Al-Zubi,2
+RES 2026-106,Burhan Azeem,3
+RES 2026-106,Timothy J. Flaherty,4
+RES 2026-106,Marc C. McGovern,5
+RES 2026-106,Patricia Nolan,6
+RES 2026-106,Catherine Zusy,7
+RES 2026-106,Sumbul Siddiqui,8
+RES 2026-107,Marc C. McGovern,1
+RES 2026-107,E. Denise Simmons,2
+RES 2026-107,Ayah Al-Zubi,3
+RES 2026-107,Burhan Azeem,4
+RES 2026-107,Timothy J. Flaherty,5
+RES 2026-107,Patricia Nolan,6
+RES 2026-107,Catherine Zusy,7
+RES 2026-107,Sumbul Siddiqui,8
+RES 2026-108,E. Denise Simmons,1
+RES 2026-108,Ayah Al-Zubi,2
+RES 2026-108,Burhan Azeem,3
+RES 2026-108,Timothy J. Flaherty,4
+RES 2026-108,Marc C. McGovern,5
+RES 2026-108,Patricia Nolan,6
+RES 2026-108,Catherine Zusy,7
+RES 2026-108,Sumbul Siddiqui,8
+RES 2026-109,Patricia Nolan,1
+RES 2026-109,Sumbul Siddiqui,2
+RES 2026-109,Ayah Al-Zubi,3
+RES 2026-109,Burhan Azeem,4
+RES 2026-109,Timothy J. Flaherty,5
+RES 2026-109,Marc C. McGovern,6
+RES 2026-109,E. Denise Simmons,7
+RES 2026-109,Jivan Sobrinho-Wheeler,8
+RES 2026-109,Catherine Zusy,9
+RES 2026-110,Sumbul Siddiqui,1
+RES 2026-110,Ayah Al-Zubi,2
+RES 2026-110,Burhan Azeem,3
+RES 2026-110,Timothy J. Flaherty,4
+RES 2026-110,Marc C. McGovern,5
+RES 2026-110,Patricia Nolan,6
+RES 2026-110,E. Denise Simmons,7
+RES 2026-110,Jivan Sobrinho-Wheeler,8
+RES 2026-110,Catherine Zusy,9
+RES 2026-111,Timothy J. Flaherty,1
+RES 2026-112,Timothy J. Flaherty,1
+RES 2026-113,Patricia Nolan,1
+RES 2026-113,Marc C. McGovern,2
+RES 2026-114,Timothy J. Flaherty,1
+RES 2026-116,Timothy J. Flaherty,1
+RES 2026-117,Marc C. McGovern,1
+RES 2026-117,Sumbul Siddiqui,2
+RES 2026-117,E. Denise Simmons,3
+RES 2026-118,Sumbul Siddiqui,1
+RES 2026-118,Marc C. McGovern,2
+RES 2026-118,E. Denise Simmons,3
+POR 2026-133,E. Denise Simmons,1
+POR 2026-133,Marc C. McGovern,2
+POR 2026-133,Sumbul Siddiqui,3
+POR 2026-134,E. Denise Simmons,1
+POR 2026-134,Burhan Azeem,2
+POR 2026-135,E. Denise Simmons,1
+POR 2026-135,Jivan Sobrinho-Wheeler,2
+POR 2026-135,Marc C. McGovern,3
+POR 2026-136,E. Denise Simmons,1
+POR 2026-136,Timothy J. Flaherty,2
+POR 2026-140,Marc C. McGovern,1
+POR 2026-140,E. Denise Simmons,2
+POR 2026-140,Burhan Azeem,3
+POR 2026-141,Sumbul Siddiqui,1
+POR 2026-141,Burhan Azeem,2
+POR 2026-142,Sumbul Siddiqui,1
+POR 2026-142,Burhan Azeem,2
+POR 2026-143,Sumbul Siddiqui,1
+POR 2026-143,Patricia Nolan,2
+POR 2026-143,Marc C. McGovern,3
+POR 2026-143,Timothy J. Flaherty,4
+POR 2026-144,E. Denise Simmons,1
+POR 2026-144,Marc C. McGovern,2
+POR 2026-145,Catherine Zusy,1
+POR 2026-145,Marc C. McGovern,2
+POR 2026-145,Patricia Nolan,3
+POR 2026-146,Patricia Nolan,1
+POR 2026-146,Sumbul Siddiqui,2
+POR 2026-146,Marc C. McGovern,3
+POR 2026-146,Jivan Sobrinho-Wheeler,4
+POR 2026-147,Patricia Nolan,1
+POR 2026-147,Ayah Al-Zubi,2
+POR 2026-148,Catherine Zusy,1
+POR 2026-148,Ayah Al-Zubi,2
+POR 2026-148,Timothy J. Flaherty,3
+POR 2026-149,E. Denise Simmons,1
+POR 2026-149,Marc C. McGovern,2
+POR 2026-149,Jivan Sobrinho-Wheeler,3
+POR 2026-150,E. Denise Simmons,1
+POR 2026-150,Timothy J. Flaherty,2
+POR 2026-151,Sumbul Siddiqui,1
+POR 2026-151,Marc C. McGovern,2
+POR 2026-151,E. Denise Simmons,3
+POR 2026-151,Burhan Azeem,4
+POR 2026-152,Patricia Nolan,1
+POR 2026-152,Jivan Sobrinho-Wheeler,2
+POR 2026-152,Ayah Al-Zubi,3
+POR 2026-152,Sumbul Siddiqui,4
+POR 2026-153,Patricia Nolan,1
+POR 2026-153,Jivan Sobrinho-Wheeler,2
+RES 2026-119,E. Denise Simmons,1
+RES 2026-119,Ayah Al-Zubi,2
+RES 2026-119,Burhan Azeem,3
+RES 2026-119,Timothy J. Flaherty,4
+RES 2026-119,Marc C. McGovern,5
+RES 2026-119,Patricia Nolan,6
+RES 2026-119,Jivan Sobrinho-Wheeler,7
+RES 2026-119,Catherine Zusy,8
+RES 2026-119,Sumbul Siddiqui,9
+RES 2026-120,E. Denise Simmons,1
+RES 2026-120,Ayah Al-Zubi,2
+RES 2026-120,Burhan Azeem,3
+RES 2026-120,Timothy J. Flaherty,4
+RES 2026-120,Marc C. McGovern,5
+RES 2026-120,Patricia Nolan,6
+RES 2026-120,Jivan Sobrinho-Wheeler,7
+RES 2026-120,Catherine Zusy,8
+RES 2026-120,Sumbul Siddiqui,9
+RES 2026-121,E. Denise Simmons,1
+RES 2026-121,Ayah Al-Zubi,2
+RES 2026-121,Burhan Azeem,3
+RES 2026-121,Timothy J. Flaherty,4
+RES 2026-121,Marc C. McGovern,5
+RES 2026-121,Patricia Nolan,6
+RES 2026-121,Jivan Sobrinho-Wheeler,7
+RES 2026-121,Catherine Zusy,8
+RES 2026-121,Sumbul Siddiqui,9
+RES 2026-122,E. Denise Simmons,1
+RES 2026-122,Ayah Al-Zubi,2
+RES 2026-122,Burhan Azeem,3
+RES 2026-122,Timothy J. Flaherty,4
+RES 2026-122,Marc C. McGovern,5
+RES 2026-122,Patricia Nolan,6
+RES 2026-122,Jivan Sobrinho-Wheeler,7
+RES 2026-122,Catherine Zusy,8
+RES 2026-122,Sumbul Siddiqui,9
+RES 2026-123,E. Denise Simmons,1
+RES 2026-123,Ayah Al-Zubi,2
+RES 2026-123,Burhan Azeem,3
+RES 2026-123,Timothy J. Flaherty,4
+RES 2026-123,Marc C. McGovern,5
+RES 2026-123,Patricia Nolan,6
+RES 2026-123,Jivan Sobrinho-Wheeler,7
+RES 2026-123,Catherine Zusy,8
+RES 2026-123,Sumbul Siddiqui,9
+RES 2026-124,Marc C. McGovern,1
+RES 2026-124,Ayah Al-Zubi,2
+RES 2026-124,Burhan Azeem,3
+RES 2026-124,Timothy J. Flaherty,4
+RES 2026-124,Patricia Nolan,5
+RES 2026-124,E. Denise Simmons,6
+RES 2026-124,Jivan Sobrinho-Wheeler,7
+RES 2026-124,Catherine Zusy,8
+RES 2026-124,Sumbul Siddiqui,9
+RES 2026-125,Timothy J. Flaherty,1
+RES 2026-125,Ayah Al-Zubi,2
+RES 2026-125,Burhan Azeem,3
+RES 2026-125,Marc C. McGovern,4
+RES 2026-125,Patricia Nolan,5
+RES 2026-125,E. Denise Simmons,6
+RES 2026-125,Jivan Sobrinho-Wheeler,7
+RES 2026-125,Catherine Zusy,8
+RES 2026-125,Sumbul Siddiqui,9
+RES 2026-126,Catherine Zusy,1
+RES 2026-126,Sumbul Siddiqui,2
+RES 2026-128,E. Denise Simmons,1
+RES 2026-128,Ayah Al-Zubi,2
+RES 2026-128,Burhan Azeem,3
+RES 2026-128,Timothy J. Flaherty,4
+RES 2026-128,Marc C. McGovern,5
+RES 2026-128,Patricia Nolan,6
+RES 2026-128,Jivan Sobrinho-Wheeler,7
+RES 2026-128,Catherine Zusy,8
+RES 2026-128,Sumbul Siddiqui,9
+RES 2026-129,E. Denise Simmons,1
+RES 2026-129,Ayah Al-Zubi,2
+RES 2026-129,Burhan Azeem,3
+RES 2026-129,Timothy J. Flaherty,4
+RES 2026-129,Marc C. McGovern,5
+RES 2026-129,Patricia Nolan,6
+RES 2026-129,Jivan Sobrinho-Wheeler,7
+RES 2026-129,Catherine Zusy,8
+RES 2026-129,Sumbul Siddiqui,9
+POR 2026-160,E. Denise Simmons,1
+POR 2026-160,Marc C. McGovern,2
+POR 2026-160,Jivan Sobrinho-Wheeler,3
+POR 2026-160,Ayah Al-Zubi,4
+POR 2026-160,Patricia Nolan,5
+POR 2026-161,Jivan Sobrinho-Wheeler,1
+POR 2026-161,Marc C. McGovern,2
+POR 2026-161,Ayah Al-Zubi,3
+POR 2026-161,Sumbul Siddiqui,4
+POR 2026-162,Jivan Sobrinho-Wheeler,1
+POR 2026-162,Marc C. McGovern,2
+POR 2026-162,Burhan Azeem,3
+POR 2026-162,Ayah Al-Zubi,4
+POR 2026-162,E. Denise Simmons,5
+POR 2026-162,Patricia Nolan,6
+POR 2026-163,E. Denise Simmons,1
+POR 2026-163,Timothy J. Flaherty,2
+POR 2026-164,Sumbul Siddiqui,1
+POR 2026-164,Burhan Azeem,2
+POR 2026-165,Sumbul Siddiqui,1
+POR 2026-165,Burhan Azeem,2
+POR 2026-166,Catherine Zusy,1
+POR 2026-166,Sumbul Siddiqui,2
+POR 2026-166,E. Denise Simmons,3
+POR 2026-167,Sumbul Siddiqui,1
+POR 2026-167,Burhan Azeem,2
+POR 2026-168,Sumbul Siddiqui,1
+POR 2026-168,Burhan Azeem,2
+POR 2026-168,Patricia Nolan,3
+POR 2026-169,Catherine Zusy,1
+POR 2026-169,Sumbul Siddiqui,2
+POR 2026-169,Patricia Nolan,3
+POR 2026-170,Sumbul Siddiqui,1
+POR 2026-170,Marc C. McGovern,2
+POR 2026-170,E. Denise Simmons,3
+POR 2026-170,Catherine Zusy,4
+POR 2026-170,Ayah Al-Zubi,5
+POR 2026-170,Burhan Azeem,6
+POR 2026-170,Marc C. McGovern,7
+POR 2026-170,Patricia Nolan,8
+POR 2026-170,Jivan Sobrinho-Wheeler,9
+POR 2026-171,Sumbul Siddiqui,1
+POR 2026-171,Ayah Al-Zubi,2
+POR 2026-171,Marc C. McGovern,3
+POR 2026-171,Burhan Azeem,4
+POR 2026-171,Patricia Nolan,5
+POR 2026-172,Timothy J. Flaherty,1
+POR 2026-172,E. Denise Simmons,2
+RES 2026-130,E. Denise Simmons,1
+RES 2026-130,Ayah Al-Zubi,2
+RES 2026-130,Burhan Azeem,3
+RES 2026-130,Timothy J. Flaherty,4
+RES 2026-130,Marc C. McGovern,5
+RES 2026-130,Patricia Nolan,6
+RES 2026-130,Jivan Sobrinho-Wheeler,7
+RES 2026-130,Catherine Zusy,8
+RES 2026-130,Sumbul Siddiqui,9
+RES 2026-131,E. Denise Simmons,1
+RES 2026-131,Timothy J. Flaherty,2
+RES 2026-131,Ayah Al-Zubi,3
+RES 2026-131,Burhan Azeem,4
+RES 2026-131,Marc C. McGovern,5
+RES 2026-131,Patricia Nolan,6
+RES 2026-131,Jivan Sobrinho-Wheeler,7
+RES 2026-131,Catherine Zusy,8
+RES 2026-131,Sumbul Siddiqui,9
+RES 2026-132,E. Denise Simmons,1
+RES 2026-132,Timothy J. Flaherty,2
+RES 2026-132,Ayah Al-Zubi,3
+RES 2026-132,Burhan Azeem,4
+RES 2026-132,Marc C. McGovern,5
+RES 2026-132,Patricia Nolan,6
+RES 2026-132,Jivan Sobrinho-Wheeler,7
+RES 2026-132,Catherine Zusy,8
+RES 2026-132,Sumbul Siddiqui,9
+RES 2026-133,Marc C. McGovern,1
+RES 2026-133,Ayah Al-Zubi,2
+RES 2026-133,Burhan Azeem,3
+RES 2026-133,Timothy J. Flaherty,4
+RES 2026-133,Patricia Nolan,5
+RES 2026-133,E. Denise Simmons,6
+RES 2026-133,Jivan Sobrinho-Wheeler,7
+RES 2026-133,Catherine Zusy,8
+RES 2026-133,Sumbul Siddiqui,9
+RES 2026-135,E. Denise Simmons,1
+RES 2026-135,Ayah Al-Zubi,2
+RES 2026-135,Burhan Azeem,3
+RES 2026-135,Timothy J. Flaherty,4
+RES 2026-135,Marc C. McGovern,5
+RES 2026-135,Patricia Nolan,6
+RES 2026-135,Jivan Sobrinho-Wheeler,7
+RES 2026-135,Catherine Zusy,8
+RES 2026-135,Sumbul Siddiqui,9
+RES 2026-136,Sumbul Siddiqui,1
+RES 2026-136,E. Denise Simmons,2
+RES 2026-136,Marc C. McGovern,3
+RES 2026-136,Ayah Al-Zubi,4
+RES 2026-136,Burhan Azeem,5
+RES 2026-136,Timothy J. Flaherty,6
+RES 2026-136,Patricia Nolan,7
+RES 2026-136,Jivan Sobrinho-Wheeler,8
+RES 2026-136,Catherine Zusy,9
+POR 2026-173,Patricia Nolan,1
+POR 2026-173,Ayah Al-Zubi,2
+POR 2026-173,Jivan Sobrinho-Wheeler,3
+POR 2026-174,Marc C. McGovern,1
+POR 2026-174,Jivan Sobrinho-Wheeler,2
+POR 2026-174,Burhan Azeem,3
+POR 2026-174,Ayah Al-Zubi,4
+POR 2026-175,Sumbul Siddiqui,1
+POR 2026-175,Burhan Azeem,2
+POR 2026-176,Sumbul Siddiqui,1
+POR 2026-176,Patricia Nolan,2
+POR 2026-176,Ayah Al-Zubi,3
+POR 2026-177,Sumbul Siddiqui,1
+POR 2026-177,Patricia Nolan,2
+POR 2026-177,Ayah Al-Zubi,3
+POR 2026-178,Marc C. McGovern,1
+POR 2026-178,Jivan Sobrinho-Wheeler,2
+POR 2026-178,E. Denise Simmons,3
+POR 2026-178,Sumbul Siddiqui,4
+POR 2026-179,Ayah Al-Zubi,1
+POR 2026-179,Jivan Sobrinho-Wheeler,2
+POR 2026-180,E. Denise Simmons,1
+POR 2026-180,Sumbul Siddiqui,2
+POR 2026-181,Catherine Zusy,1
+POR 2026-181,E. Denise Simmons,2
+POR 2026-181,Timothy J. Flaherty,3
+POR 2026-182,Sumbul Siddiqui,1
+POR 2026-182,Jivan Sobrinho-Wheeler,2
+POR 2026-182,Marc C. McGovern,3
+POR 2026-182,Ayah Al-Zubi,4
+POR 2026-184,Jivan Sobrinho-Wheeler,1
+POR 2026-184,Marc C. McGovern,2
+POR 2026-184,Sumbul Siddiqui,3
+POR 2026-184,Patricia Nolan,4
+POR 2026-184,Ayah Al-Zubi,5
+RES 2026-137,E. Denise Simmons,1
+RES 2026-137,Ayah Al-Zubi,2
+RES 2026-137,Burhan Azeem,3
+RES 2026-137,Timothy J. Flaherty,4
+RES 2026-137,Marc C. McGovern,5
+RES 2026-137,Patricia Nolan,6
+RES 2026-137,Jivan Sobrinho-Wheeler,7
+RES 2026-137,Catherine Zusy,8
+RES 2026-137,Sumbul Siddiqui,9
+RES 2026-138,Timothy J. Flaherty,1
+RES 2026-138,Ayah Al-Zubi,2
+RES 2026-138,Burhan Azeem,3
+RES 2026-138,Marc C. McGovern,4
+RES 2026-138,Patricia Nolan,5
+RES 2026-138,E. Denise Simmons,6
+RES 2026-138,Jivan Sobrinho-Wheeler,7
+RES 2026-138,Catherine Zusy,8
+RES 2026-138,Sumbul Siddiqui,9
+RES 2026-139,Catherine Zusy,1
+RES 2026-139,Ayah Al-Zubi,2
+RES 2026-139,Burhan Azeem,3
+RES 2026-139,Timothy J. Flaherty,4
+RES 2026-139,Marc C. McGovern,5
+RES 2026-139,Patricia Nolan,6
+RES 2026-139,Jivan Sobrinho-Wheeler,7
+RES 2026-139,Sumbul Siddiqui,8
+RES 2026-140,Catherine Zusy,1
+RES 2026-140,Ayah Al-Zubi,2
+RES 2026-140,Burhan Azeem,3
+RES 2026-140,Timothy J. Flaherty,4
+RES 2026-140,Marc C. McGovern,5
+RES 2026-140,Patricia Nolan,6
+RES 2026-140,E. Denise Simmons,7
+RES 2026-140,Jivan Sobrinho-Wheeler,8
+RES 2026-140,Sumbul Siddiqui,9
+RES 2026-141,Catherine Zusy,1
+RES 2026-141,Ayah Al-Zubi,2
+RES 2026-141,Burhan Azeem,3
+RES 2026-141,Timothy J. Flaherty,4
+RES 2026-141,Marc C. McGovern,5
+RES 2026-141,Patricia Nolan,6
+RES 2026-141,E. Denise Simmons,7
+RES 2026-141,Jivan Sobrinho-Wheeler,8
+RES 2026-141,Sumbul Siddiqui,9
+RES 2026-142,E. Denise Simmons,1
+RES 2026-142,Ayah Al-Zubi,2
+RES 2026-142,Burhan Azeem,3
+RES 2026-142,Timothy J. Flaherty,4
+RES 2026-142,Marc C. McGovern,5
+RES 2026-142,Patricia Nolan,6
+RES 2026-142,Jivan Sobrinho-Wheeler,7
+RES 2026-142,Catherine Zusy,8
+RES 2026-142,Sumbul Siddiqui,9
+POR 2026-185,Jivan Sobrinho-Wheeler,1
+POR 2026-185,Ayah Al-Zubi,2
+POR 2026-185,Marc C. McGovern,3
+POR 2026-185,Sumbul Siddiqui,4
+POR 2026-185,Patricia Nolan,5
+POR 2026-186,Patricia Nolan,1
+POR 2026-186,Jivan Sobrinho-Wheeler,2
+POR 2026-186,Sumbul Siddiqui,3
+POR 2026-186,Burhan Azeem,4
+RES 2026-143,E. Denise Simmons,1
+RES 2026-143,Ayah Al-Zubi,2
+RES 2026-143,Burhan Azeem,3
+RES 2026-143,Timothy J. Flaherty,4
+RES 2026-143,Marc C. McGovern,5
+RES 2026-143,Patricia Nolan,6
+RES 2026-143,Jivan Sobrinho-Wheeler,7
+RES 2026-143,Catherine Zusy,8
+RES 2026-143,Sumbul Siddiqui,9
+RES 2026-144,Sumbul Siddiqui,1
+RES 2026-144,Ayah Al-Zubi,2
+RES 2026-144,Burhan Azeem,3
+RES 2026-144,Timothy J. Flaherty,4
+RES 2026-144,Marc C. McGovern,5
+RES 2026-144,Patricia Nolan,6
+RES 2026-144,E. Denise Simmons,7
+RES 2026-144,Jivan Sobrinho-Wheeler,8
+RES 2026-144,Catherine Zusy,9
+RES 2026-147,E. Denise Simmons,1
+RES 2026-147,Ayah Al-Zubi,2
+RES 2026-147,Burhan Azeem,3
+RES 2026-147,Timothy J. Flaherty,4
+RES 2026-147,Marc C. McGovern,5
+RES 2026-147,Patricia Nolan,6
+RES 2026-147,Jivan Sobrinho-Wheeler,7
+RES 2026-147,Catherine Zusy,8
+RES 2026-147,Sumbul Siddiqui,9
+POR 2026-187,E. Denise Simmons,1
+POR 2026-187,Timothy J. Flaherty,2
+POR 2026-187,Marc C. McGovern,3
+POR 2026-187,Ayah Al-Zubi,4
+POR 2026-189,Marc C. McGovern,1
+POR 2026-189,Sumbul Siddiqui,2
+POR 2026-189,E. Denise Simmons,3
+POR 2026-189,Timothy J. Flaherty,4
+POR 2026-190,Jivan Sobrinho-Wheeler,1
+POR 2026-190,Marc C. McGovern,2
+POR 2026-190,Ayah Al-Zubi,3
+POR 2026-190,Sumbul Siddiqui,4
+POR 2026-191,Patricia Nolan,1
+POR 2026-191,Catherine Zusy,2
+POR 2026-191,Sumbul Siddiqui,3
+POR 2026-191,E. Denise Simmons,4
+POR 2026-192,Sumbul Siddiqui,1
+POR 2026-192,Burhan Azeem,2
+POR 2026-193,Ayah Al-Zubi,1
+POR 2026-193,Burhan Azeem,2
+POR 2026-193,Jivan Sobrinho-Wheeler,3
+POR 2026-193,Marc C. McGovern,4
+POR 2026-193,Patricia Nolan,5
+POR 2026-195,Ayah Al-Zubi,1
+POR 2026-195,Jivan Sobrinho-Wheeler,2
+POR 2026-196,Ayah Al-Zubi,1
+POR 2026-196,Jivan Sobrinho-Wheeler,2
+POR 2026-197,Sumbul Siddiqui,1
+POR 2026-197,Burhan Azeem,2
+POR 2026-197,Patricia Nolan,3
+POR 2026-198,Sumbul Siddiqui,1
+POR 2026-198,Burhan Azeem,2
+POR 2026-199,Catherine Zusy,1
+POR 2026-199,Patricia Nolan,2
+POR 2026-199,Sumbul Siddiqui,3
+POR 2026-199,Burhan Azeem,4
+POR 2026-199,Ayah Al-Zubi,5
+POR 2026-199,Timothy J. Flaherty,6
+POR 2026-199,Marc C. McGovern,7
+POR 2026-199,E. Denise Simmons,8
+POR 2026-199,Jivan Sobrinho-Wheeler,9
+POR 2026-200,Ayah Al-Zubi,1
+POR 2026-200,Jivan Sobrinho-Wheeler,2
+POR 2026-200,Patricia Nolan,3
+POR 2026-200,Sumbul Siddiqui,4
+POR 2026-203,Sumbul Siddiqui,1
+POR 2026-203,Jivan Sobrinho-Wheeler,2
+POR 2026-203,E. Denise Simmons,3
+RES 2026-148,Sumbul Siddiqui,1
+RES 2026-148,Ayah Al-Zubi,2
+RES 2026-148,Burhan Azeem,3
+RES 2026-148,Timothy J. Flaherty,4
+RES 2026-148,Marc C. McGovern,5
+RES 2026-148,Patricia Nolan,6
+RES 2026-148,E. Denise Simmons,7
+RES 2026-148,Jivan Sobrinho-Wheeler,8
+RES 2026-148,Catherine Zusy,9
+RES 2026-150,Sumbul Siddiqui,1
+RES 2026-150,Ayah Al-Zubi,2
+RES 2026-150,Burhan Azeem,3
+RES 2026-150,Timothy J. Flaherty,4
+RES 2026-150,Marc C. McGovern,5
+RES 2026-150,Patricia Nolan,6
+RES 2026-150,E. Denise Simmons,7
+RES 2026-150,Jivan Sobrinho-Wheeler,8
+RES 2026-150,Catherine Zusy,9
+RES 2026-151,Marc C. McGovern,1
+RES 2026-151,Ayah Al-Zubi,2
+RES 2026-151,Burhan Azeem,3
+RES 2026-151,Timothy J. Flaherty,4
+RES 2026-151,Patricia Nolan,5
+RES 2026-151,E. Denise Simmons,6
+RES 2026-151,Jivan Sobrinho-Wheeler,7
+RES 2026-151,Catherine Zusy,8
+RES 2026-151,Sumbul Siddiqui,9
+RES 2026-152,Sumbul Siddiqui,1
+RES 2026-152,Ayah Al-Zubi,2
+RES 2026-152,Burhan Azeem,3
+RES 2026-152,Timothy J. Flaherty,4
+RES 2026-152,Marc C. McGovern,5
+RES 2026-152,Patricia Nolan,6
+RES 2026-152,E. Denise Simmons,7
+RES 2026-152,Jivan Sobrinho-Wheeler,8
+RES 2026-152,Catherine Zusy,9
+RES 2026-153,Sumbul Siddiqui,1
+RES 2026-153,Ayah Al-Zubi,2
+RES 2026-153,Burhan Azeem,3
+RES 2026-153,Timothy J. Flaherty,4
+RES 2026-153,Marc C. McGovern,5
+RES 2026-153,Patricia Nolan,6
+RES 2026-153,E. Denise Simmons,7
+RES 2026-153,Jivan Sobrinho-Wheeler,8
+RES 2026-153,Catherine Zusy,9
+RES 2026-155,Timothy J. Flaherty,1
+RES 2026-155,Ayah Al-Zubi,2
+RES 2026-155,Burhan Azeem,3
+RES 2026-155,Marc C. McGovern,4
+RES 2026-155,Patricia Nolan,5
+RES 2026-155,E. Denise Simmons,6
+RES 2026-155,Jivan Sobrinho-Wheeler,7
+RES 2026-155,Catherine Zusy,8
+RES 2026-155,Sumbul Siddiqui,9
+POR 2026-204,Sumbul Siddiqui,1
+POR 2026-204,Jivan Sobrinho-Wheeler,2
+POR 2026-204,Marc C. McGovern,3
+POR 2026-205,Sumbul Siddiqui,1
+POR 2026-205,Jivan Sobrinho-Wheeler,2
+POR 2026-205,Marc C. McGovern,3
+POR 2026-205,Catherine Zusy,4
+POR 2026-205,Ayah Al-Zubi,5
+POR 2026-205,Burhan Azeem,6
+POR 2026-205,Timothy J. Flaherty,7
+POR 2026-205,Patricia Nolan,8
+POR 2026-205,E. Denise Simmons,9
+POR 2026-206,Catherine Zusy,1
+POR 2026-206,Patricia Nolan,2
+POR 2026-206,Sumbul Siddiqui,3
+POR 2026-207,Ayah Al-Zubi,1
+POR 2026-207,Jivan Sobrinho-Wheeler,2
+POR 2026-207,Marc C. McGovern,3
+POR 2026-207,Sumbul Siddiqui,4
+RES 2026-156,Sumbul Siddiqui,1
+RES 2026-156,Ayah Al-Zubi,2
+RES 2026-156,Burhan Azeem,3
+RES 2026-156,Timothy J. Flaherty,4
+RES 2026-156,Marc C. McGovern,5
+RES 2026-156,Patricia Nolan,6
+RES 2026-156,E. Denise Simmons,7
+RES 2026-156,Jivan Sobrinho-Wheeler,8
+RES 2026-156,Catherine Zusy,9
+RES 2026-157,E. Denise Simmons,1
+RES 2026-157,Ayah Al-Zubi,2
+RES 2026-157,Burhan Azeem,3
+RES 2026-157,Timothy J. Flaherty,4
+RES 2026-157,Marc C. McGovern,5
+RES 2026-157,Patricia Nolan,6
+RES 2026-157,Jivan Sobrinho-Wheeler,7
+RES 2026-157,Catherine Zusy,8
+RES 2026-157,Sumbul Siddiqui,9
+RES 2026-158,Marc C. McGovern,1
+RES 2026-158,Ayah Al-Zubi,2
+RES 2026-158,Sumbul Siddiqui,3
+RES 2026-158,Burhan Azeem,4
+RES 2026-158,Timothy J. Flaherty,5
+RES 2026-158,Patricia Nolan,6
+RES 2026-158,E. Denise Simmons,7
+RES 2026-158,Jivan Sobrinho-Wheeler,8
+RES 2026-158,Catherine Zusy,9
+POR 2026-208,Jivan Sobrinho-Wheeler,1
+POR 2026-208,Sumbul Siddiqui,2
+POR 2026-208,Marc C. McGovern,3
+POR 2026-208,Ayah Al-Zubi,4
+POR 2026-209,Sumbul Siddiqui,1
+POR 2026-209,Burhan Azeem,2
+POR 2026-210,Sumbul Siddiqui,1
+POR 2026-210,Marc C. McGovern,2
+POR 2026-211,Marc C. McGovern,1
+POR 2026-211,Sumbul Siddiqui,2
+POR 2026-211,Jivan Sobrinho-Wheeler,3
+POR 2026-211,Patricia Nolan,4
+POR 2026-212,Timothy J. Flaherty,1
+POR 2026-212,E. Denise Simmons,2
+POR 2026-213,Timothy J. Flaherty,1
+POR 2026-213,E. Denise Simmons,2
+POR 2026-214,Marc C. McGovern,1
+POR 2026-214,Patricia Nolan,2
+RES 2026-159,E. Denise Simmons,1
+RES 2026-159,Ayah Al-Zubi,2
+RES 2026-159,Burhan Azeem,3
+RES 2026-159,Timothy J. Flaherty,4
+RES 2026-159,Marc C. McGovern,5
+RES 2026-159,Patricia Nolan,6
+RES 2026-159,Catherine Zusy,7
+RES 2026-159,Sumbul Siddiqui,8
+RES 2026-160,Timothy J. Flaherty,1
+RES 2026-160,Ayah Al-Zubi,2
+RES 2026-160,Burhan Azeem,3
+RES 2026-160,Marc C. McGovern,4
+RES 2026-160,Patricia Nolan,5
+RES 2026-160,E. Denise Simmons,6
+RES 2026-160,Catherine Zusy,7
+RES 2026-160,Sumbul Siddiqui,8
+RES 2026-161,E. Denise Simmons,1
+RES 2026-161,Marc C. McGovern,2
+RES 2026-161,Ayah Al-Zubi,3
+RES 2026-161,Burhan Azeem,4
+RES 2026-161,Timothy J. Flaherty,5
+RES 2026-161,Patricia Nolan,6
+RES 2026-161,Catherine Zusy,7
+RES 2026-161,Sumbul Siddiqui,8
+POR 2026-215,Patricia Nolan,1
+POR 2026-215,Marc C. McGovern,2
+POR 2026-216,Timothy J. Flaherty,1
+POR 2026-216,E. Denise Simmons,2
+POR 2026-216,Ayah Al-Zubi,3
+POR 2026-216,Jivan Sobrinho-Wheeler,4
+POR 2026-216,Marc C. McGovern,5
+POR 2026-216,Patricia Nolan,6
+POR 2026-217,Catherine Zusy,1
+POR 2026-217,Patricia Nolan,2
+POR 2026-218,Patricia Nolan,1
+POR 2026-218,Sumbul Siddiqui,2
+POR 2026-218,Marc C. McGovern,3
+POR 2026-218,Jivan Sobrinho-Wheeler,4
+POR 2026-220,Ayah Al-Zubi,1
+POR 2026-220,Jivan Sobrinho-Wheeler,2
+POR 2026-220,Sumbul Siddiqui,3
+RES 2026-162,E. Denise Simmons,1
+RES 2026-162,Ayah Al-Zubi,2
+RES 2026-162,Burhan Azeem,3
+RES 2026-162,Timothy J. Flaherty,4
+RES 2026-162,Marc C. McGovern,5
+RES 2026-162,Patricia Nolan,6
+RES 2026-162,Catherine Zusy,7
+RES 2026-162,Sumbul Siddiqui,8
+RES 2026-163,E. Denise Simmons,1
+RES 2026-163,Ayah Al-Zubi,2
+RES 2026-163,Burhan Azeem,3
+RES 2026-163,Timothy J. Flaherty,4
+RES 2026-163,Marc C. McGovern,5
+RES 2026-163,Patricia Nolan,6
+RES 2026-163,Catherine Zusy,7
+RES 2026-163,Sumbul Siddiqui,8
+RES 2026-164,Marc C. McGovern,1
+RES 2026-164,Ayah Al-Zubi,2
+RES 2026-164,Burhan Azeem,3
+RES 2026-164,Timothy J. Flaherty,4
+RES 2026-164,Patricia Nolan,5
+RES 2026-164,E. Denise Simmons,6
+RES 2026-164,Catherine Zusy,7
+RES 2026-164,Sumbul Siddiqui,8
+RES 2026-165,Marc C. McGovern,1
+RES 2026-165,E. Denise Simmons,2
+RES 2026-165,Ayah Al-Zubi,3
+RES 2026-165,Burhan Azeem,4
+RES 2026-165,Timothy J. Flaherty,5
+RES 2026-165,Patricia Nolan,6
+RES 2026-165,Catherine Zusy,7
+RES 2026-165,Sumbul Siddiqui,8
+POR 2026-219,Ayah Al-Zubi,1
+POR 2026-219,Jivan Sobrinho-Wheeler,2
+POR 2026-219,Burhan Azeem,3
+POR 2026-219,Marc C. McGovern,4
+POR 2026-219,Patricia Nolan,5
+POR 2026-219,Sumbul Siddiqui,6
+POR 2026-222,Marc C. McGovern,1
+POR 2026-222,Sumbul Siddiqui,2
+POR 2026-222,E. Denise Simmons,3
+POR 2026-225,Sumbul Siddiqui,1
+POR 2026-225,Patricia Nolan,2
+POR 2026-225,Marc C. McGovern,3
+POR 2026-225,Catherine Zusy,4

@@ -1,0 +1,69 @@
+name: Weekly update and deploy
+
+on:
+  schedule:
+    - cron: "0 13 * * 3"   # Wednesdays 13:00 UTC; the Council meets Mondays and posts Final Actions within ~2 days
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch new meetings from the City Clerk (PrimeGov)
+        run: python scripts/fetch_pg.py
+
+      - name: Parse and build the database
+        run: |
+          python scripts/parse_pg.py
+          python scripts/build.py
+
+      - name: Draft categories for new split votes (Claude)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/categorize.py
+
+      - name: Build site data
+        run: python scripts/make_dashboard_data.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dashboard/data.json dashboard/orders.json data/categories_auto.json *.csv 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No data changes"; else git commit -m "Weekly data update $(date -u +%Y-%m-%d)" && git push; fi
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site/data
+          cp dashboard/* _site/
+          cp cambridge_council_votes.sqlite *.csv _site/data/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

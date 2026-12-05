@@ -1,0 +1,1395 @@
+[
+ {
+  "id": 4013,
+  "date": "Jan 3, 2022 10:00 AM",
+  "title": "City Council - Inaugural Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4014,
+  "date": "Jan 10, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4015,
+  "date": "Jan 24, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4016,
+  "date": "Jan 31, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4017,
+  "date": "Feb 7, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4055,
+  "date": "Feb 8, 2022 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4018,
+  "date": "Feb 14, 2022 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4019,
+  "date": "Feb 28, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4020,
+  "date": "Mar 7, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4717,
+  "date": "Mar 7, 2022 9:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4021,
+  "date": "Mar 14, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4022,
+  "date": "Mar 21, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4023,
+  "date": "Mar 28, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4024,
+  "date": "Apr 4, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4025,
+  "date": "Apr 11, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4026,
+  "date": "Apr 25, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4027,
+  "date": "May 2, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4028,
+  "date": "May 9, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4029,
+  "date": "May 16, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4118,
+  "date": "May 23, 2022 10:30 AM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4030,
+  "date": "May 23, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4117,
+  "date": "May 24, 2022 6:00 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4124,
+  "date": "Jun 1, 2022 6:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4071,
+  "date": "Jun 6, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4127,
+  "date": "Jun 6, 2022 6:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4032,
+  "date": "Jun 13, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4143,
+  "date": "Jun 27, 2022 4:30 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4072,
+  "date": "Jun 27, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4146,
+  "date": "Jun 29, 2022 3:00 PM",
+  "title": "City Council - Ad-Hoc",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4147,
+  "date": "Jul 5, 2022 11:00 AM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4154,
+  "date": "Jul 20, 2022 4:30 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4102,
+  "date": "Aug 1, 2022 5:30 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4157,
+  "date": "Sep 12, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4178,
+  "date": "Sep 19, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4179,
+  "date": "Oct 3, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4197,
+  "date": "Oct 3, 2022 6:30 PM",
+  "title": "City Council - Public Hearing",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4180,
+  "date": "Oct 17, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4181,
+  "date": "Oct 24, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4182,
+  "date": "Oct 31, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4321,
+  "date": "Nov 2, 2022 5:00 PM",
+  "title": "City Council - TEST MEETING",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4183,
+  "date": "Nov 7, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4184,
+  "date": "Nov 14, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4185,
+  "date": "Nov 21, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4186,
+  "date": "Nov 28, 2022 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4187,
+  "date": "Dec 5, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4188,
+  "date": "Dec 12, 2022 5:00 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4189,
+  "date": "Dec 19, 2022 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4248,
+  "date": "Jan 9, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4273,
+  "date": "Jan 18, 2023 3:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4249,
+  "date": "Jan 23, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4279,
+  "date": "Jan 25, 2023 3:30 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4250,
+  "date": "Jan 30, 2023 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4251,
+  "date": "Feb 6, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4252,
+  "date": "Feb 13, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4301,
+  "date": "Feb 14, 2023 5:00 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4289,
+  "date": "Feb 16, 2023 10:00 AM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4253,
+  "date": "Feb 27, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4254,
+  "date": "Mar 6, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4255,
+  "date": "Mar 13, 2023 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4256,
+  "date": "Mar 20, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4311,
+  "date": "Mar 22, 2023 3:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4257,
+  "date": "Mar 27, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4258,
+  "date": "Apr 3, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4259,
+  "date": "Apr 10, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4260,
+  "date": "Apr 24, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4261,
+  "date": "May 1, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4262,
+  "date": "May 8, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4263,
+  "date": "May 15, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4264,
+  "date": "May 22, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4265,
+  "date": "Jun 5, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4266,
+  "date": "Jun 12, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4267,
+  "date": "Jun 26, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4353,
+  "date": "Aug 7, 2023 5:30 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4418,
+  "date": "Aug 23, 2023 2:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4384,
+  "date": "Sep 11, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4385,
+  "date": "Sep 18, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4386,
+  "date": "Oct 2, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4426,
+  "date": "Oct 2, 2023 6:30 PM",
+  "title": "City Council - Public Hearing",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4387,
+  "date": "Oct 16, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4388,
+  "date": "Oct 23, 2023 3:00 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4389,
+  "date": "Oct 30, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4390,
+  "date": "Nov 6, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4391,
+  "date": "Nov 13, 2023 3:00 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4454,
+  "date": "Nov 17, 2023 10:00 AM",
+  "title": "City Council - Ad-Hoc",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4392,
+  "date": "Nov 20, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4393,
+  "date": "Nov 27, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4394,
+  "date": "Dec 4, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4395,
+  "date": "Dec 11, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4462,
+  "date": "Dec 18, 2023 2:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4396,
+  "date": "Dec 18, 2023 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4463,
+  "date": "Jan 1, 2024 10:00 AM",
+  "title": "City Council - Inaugural Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4464,
+  "date": "Jan 8, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4465,
+  "date": "Jan 22, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4466,
+  "date": "Jan 29, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4491,
+  "date": "Feb 5, 2024 3:00 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4467,
+  "date": "Feb 5, 2024 6:00 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4468,
+  "date": "Feb 12, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4502,
+  "date": "Feb 13, 2024 8:30 AM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4469,
+  "date": "Feb 26, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4470,
+  "date": "Mar 4, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4471,
+  "date": "Mar 11, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4472,
+  "date": "Mar 18, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4473,
+  "date": "Mar 25, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4474,
+  "date": "Apr 1, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4475,
+  "date": "Apr 8, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4527,
+  "date": "Apr 11, 2024 3:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4477,
+  "date": "Apr 29, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4539,
+  "date": "Apr 30, 2024 10:00 AM",
+  "title": "City Council - Continued Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4478,
+  "date": "May 6, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4479,
+  "date": "May 13, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4627,
+  "date": "May 13, 2024 6:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4480,
+  "date": "May 20, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4481,
+  "date": "Jun 3, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4482,
+  "date": "Jun 10, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4483,
+  "date": "Jun 17, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4484,
+  "date": "Jun 24, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4552,
+  "date": "Aug 5, 2024 5:30 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4572,
+  "date": "Sep 9, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4576,
+  "date": "Sep 16, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4577,
+  "date": "Sep 23, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4578,
+  "date": "Sep 30, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4579,
+  "date": "Oct 7, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4590,
+  "date": "Oct 7, 2024 6:30 PM",
+  "title": "City Council - Public Hearing",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4580,
+  "date": "Oct 21, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4581,
+  "date": "Oct 28, 2024 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4582,
+  "date": "Nov 4, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4583,
+  "date": "Nov 18, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4584,
+  "date": "Nov 25, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4585,
+  "date": "Dec 2, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4586,
+  "date": "Dec 9, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4626,
+  "date": "Dec 10, 2024 12:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4587,
+  "date": "Dec 16, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4588,
+  "date": "Dec 23, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4589,
+  "date": "Dec 30, 2024 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4630,
+  "date": "Jan 6, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4631,
+  "date": "Jan 13, 2025 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4664,
+  "date": "Jan 27, 2025 4:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4632,
+  "date": "Jan 27, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4669,
+  "date": "Feb 3, 2025 4:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4633,
+  "date": "Feb 3, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4672,
+  "date": "Feb 10, 2025 3:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4634,
+  "date": "Feb 10, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4675,
+  "date": "Feb 18, 2025 3:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4635,
+  "date": "Feb 24, 2025 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4685,
+  "date": "Mar 3, 2025 10:00 AM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4644,
+  "date": "Mar 3, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4643,
+  "date": "Mar 10, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4645,
+  "date": "Mar 17, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4646,
+  "date": "Mar 24, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4647,
+  "date": "Mar 31, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4648,
+  "date": "Apr 7, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4649,
+  "date": "Apr 14, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4650,
+  "date": "Apr 28, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4651,
+  "date": "May 5, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4652,
+  "date": "May 12, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4653,
+  "date": "May 19, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4654,
+  "date": "Jun 2, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4655,
+  "date": "Jun 9, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4656,
+  "date": "Jun 16, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4657,
+  "date": "Jun 23, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4658,
+  "date": "Jun 30, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4775,
+  "date": "Jul 21, 2025 10:00 AM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4755,
+  "date": "Jul 23, 2025 2:00 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4745,
+  "date": "Aug 4, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4756,
+  "date": "Sep 8, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4787,
+  "date": "Sep 9, 2025 11:00 AM",
+  "title": "City Council - City Clerk Preliminary Screening Committee",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4757,
+  "date": "Sep 15, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4791,
+  "date": "Sep 19, 2025 9:30 AM",
+  "title": "City Council - City Clerk Preliminary Screening Committee",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4793,
+  "date": "Sep 24, 2025 11:00 AM",
+  "title": "City Council - City Clerk Preliminary Screening Committee",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4758,
+  "date": "Sep 29, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4759,
+  "date": "Oct 6, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4790,
+  "date": "Oct 6, 2025 6:30 PM",
+  "title": "City Council - Public Hearing",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4799,
+  "date": "Oct 10, 2025 10:00 AM",
+  "title": "City Council - City Clerk Preliminary Screening Committee",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4760,
+  "date": "Oct 20, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4800,
+  "date": "Oct 20, 2025 6:30 PM",
+  "title": "City Council - Public Hearing",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4761,
+  "date": "Oct 27, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4770,
+  "date": "Nov 3, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4762,
+  "date": "Nov 10, 2025 5:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4763,
+  "date": "Nov 17, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4764,
+  "date": "Nov 24, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4765,
+  "date": "Dec 1, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4766,
+  "date": "Dec 8, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4767,
+  "date": "Dec 15, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4819,
+  "date": "Dec 17, 2025 3:30 PM",
+  "title": "City Council - Special Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4768,
+  "date": "Dec 22, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4769,
+  "date": "Dec 29, 2025 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": true,
+  "has_minutes": false
+ },
+ {
+  "id": 4822,
+  "date": "Jan 5, 2026 10:00 AM",
+  "title": "City Council - Inaugural Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4826,
+  "date": "Jan 12, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4827,
+  "date": "Jan 26, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4828,
+  "date": "Feb 2, 2026 3:30 PM",
+  "title": "City Council - Roundtable/Working Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4829,
+  "date": "Feb 9, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4830,
+  "date": "Feb 23, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4831,
+  "date": "Mar 2, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4832,
+  "date": "Mar 9, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4833,
+  "date": "Mar 16, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4847,
+  "date": "Mar 23, 2026 2:30 PM",
+  "title": "City Council - City Clerk Preliminary Screening Committee",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4834,
+  "date": "Mar 23, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4835,
+  "date": "Mar 30, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ },
+ {
+  "id": 4836,
+  "date": "Apr 6, 2026 5:30 PM",
+  "title": "City Council - Regular Meeting",
+  "cancelled": false,
+  "has_minutes": true
+ }
+]
