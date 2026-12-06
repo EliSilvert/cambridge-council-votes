@@ -82,6 +82,7 @@ for i, p in enumerate(P):
 {byc}
 <h2>About this data</h2>
 <p class="cap">Source: Cambridge City Clerk meeting records, through {fd(d["latest"])}. Updated weekly. Issue and side labels are editorial judgments; procedural votes are not assigned a side. <a href="../">Method and full data</a>.</p>
+<p class="cap">An independent, nonpartisan project. Not affiliated with the City of Cambridge, any councillor, or any campaign. Spot a mistake? <a href="https://github.com/EliSilvert/cambridge-council-votes/issues/new?title=Correction%3A+{e(name).replace(' ', '+')}&labels=correction">Report it</a>.</p>
 </main></body></html>'''
     open(f'{D}/councillors/{slug}.html', 'w').write(page)
 open(f'{D}/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
