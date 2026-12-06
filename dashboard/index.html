@@ -3,10 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Which Cambridge councillor votes like you?</title>
-<meta name="description" content="Pick a side on local issues and see which Cambridge City Councillor's voting record matches yours.">
+<title>Which Cambridge city councillor votes like you? | Cambridge, MA City Council voting records</title>
+<meta name="description" content="Take a 2-minute quiz on housing, bike lanes, policing and more, and see which Cambridge, MA city councillor's real voting record matches yours. Built from official City Clerk records since 2022.">
+<link rel="canonical" href="https://elisilvert.github.io/cambridge-council-votes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambridge City Council votes">
+<meta property="og:url" content="https://elisilvert.github.io/cambridge-council-votes/">
 <meta property="og:title" content="Which Cambridge councillor votes like you?">
-<meta property="og:description" content="Pick a side on local issues. See who matches, based on real City Council votes since 2022.">
+<meta property="og:description" content="Pick a side on 9 local issues. See who matches, based on real City Council votes since 2022.">
+<meta property="og:image" content="https://elisilvert.github.io/cambridge-council-votes/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' transform='rotate(45 16 16)' fill='%23ffd400' stroke='%23111' stroke-width='2.5'/%3E%3C/svg%3E">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Which Cambridge councillor votes like you?", "url": "https://elisilvert.github.io/cambridge-council-votes/", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "A quiz and voting-record explorer for the Cambridge, Massachusetts City Council, built from official City Clerk records since 2022."}, {"@context": "https://schema.org", "@type": "Dataset", "name": "Cambridge, MA City Council roll-call votes, 2022 to present", "description": "Every recorded City Council vote on policy orders, ordinances, City Manager items and resolutions in Cambridge, Massachusetts since January 2022, with each councillor's vote. Compiled from City Clerk meeting records and updated weekly.", "url": "https://elisilvert.github.io/cambridge-council-votes/", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "isAccessibleForFree": true, "spatialCoverage": "Cambridge, Massachusetts", "temporalCoverage": "2022-01-01/..", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://elisilvert.github.io/cambridge-council-votes/data/votes.csv"}, {"@type": "DataDownload", "encodingFormat": "application/vnd.sqlite3", "contentUrl": "https://elisilvert.github.io/cambridge-council-votes/data/cambridge_council_votes.sqlite"}]}]</script>
+<script src="analytics.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -151,6 +160,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,su
 <h1>Which Cambridge councillor votes like you?</h1>
 <p class="lead" id="lead">Pick a side on a few local issues. See which councillor's real voting record is closest to yours.</p>
 <p class="src" id="srcline"></p>
+<noscript><p>This page needs JavaScript for the quiz. You can still read each councillor's voting record: see the links at the bottom of the page, or <a href="data/votes.csv">download the data</a>.</p></noscript>
 </header>
 <nav><div class="w tabs" role="tablist">
 <button role="tab" id="t-issues" aria-selected="true" aria-controls="p-issues">Issues</button>
@@ -202,6 +212,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,su
 <li>"Go deeper" splits three issues (policing, housing, bike lanes) into two parts each, by grouping their votes by topic. Those groupings are our judgment, based on where councillors' votes diverge.</li>
 <li>"Something else on your mind?" uses policy orders councillors sponsored. The first-listed sponsor counts double.</li>
 <li>Labels: <span class="tag d">Decisive</span> on the winning side of a vote decided by one. <span class="tag s">Dissent</span> one of one or two against a big majority.</li>
+<li>Each councillor's full record: <span id="plinks"></span></li>
 <li>Data: <a href="data/cambridge_council_votes.sqlite">SQLite</a> · <a href="data/votes.csv">votes.csv</a> · <a href="https://github.com/EliSilvert/cambridge-council-votes">code &amp; method</a></li>
 </ul>
 </footer>
@@ -357,7 +368,8 @@ function profile(el){
   <h3>Where they stand</h3><div class="key"><span><i></i>${esc(L(i))}</span>${anyYou?'<span><u></u>You</span>':''}<span class="sa">◀ side A</span><span class="sb">side B ▶</span></div>
   <div class="pos">${CK.map(k=>[k,...(SUBS[k]||[])].map(t=>{const q=pos[i][t],u=st.you[t],sb=!!DEF[t].parent;if(sb&&q.p===null)return'';return `<div class="prow${sb?' sub':''}"><span>${sb?'↳ ':''}${esc(sb?DEF[t].short||DEF[t].name:DEF[t].name)}</span><span class="pt">${q.p===null?'':`<i style="left:${q.p*100}%" title="${q.a} A, ${q.b} B"></i>`}${u!==undefined?`<u style="left:${u}%"></u>`:''}</span></div>`}).join('')).join('')}</div>
   <h3 style="margin-top:14px">Their most contested votes</h3><p class="cap">Votes they decided, or where they stood almost alone.</p>${sig.map(v=>card(v,i)).join('')||'<p class="cap">None in this period.</p>'}
-  <button class="btn" style="margin-top:10px;width:100%" data-allv="${i}">All ${mine.length} of their split votes</button>`;
+  <button class="btn" style="margin-top:10px;width:100%" data-allv="${i}">All ${mine.length} of their split votes</button>
+  <p class="cap" style="margin:10px 0 0;text-align:center"><a href="councillors/${P[i].slug}.html">${esc(P[i].name)}'s full record page</a></p>`;
 }
 
 // ---------- votes tab
@@ -382,7 +394,7 @@ function bar(){
   $('#bart').innerHTML=done?(ms.length?`Closest: <b>${esc(P[ms[0].i].name)}</b> ${pct(ms[0].m)}`:'Done'):`<b>${Math.round(d/CK.length*100)}% done</b> · ${d} of ${CK.length} issues<div class="prog light"><i style="width:${d/CK.length*100}%"></i></div>`;
 }
 function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2200)}
-async function share(){
+async function share(){window.track&&track('share',{complete:complete()});
   const ms=matches(),url=shareURL();
   const text=complete()&&ms.length?`My closest match on the Cambridge City Council is ${P[ms[0].i].name} (${pct(ms[0].m)}). Who's yours?`:'Which Cambridge councillor votes like you?';
   if(navigator.share){try{await navigator.share({title:document.title,text,url});return}catch(e){if(e.name==='AbortError')return}}
@@ -390,7 +402,7 @@ async function share(){
 }
 
 // ---------- tabs
-function tab(t,scroll){
+function tab(t,scroll){if(t!==st.tab&&window.track)track('tab_view',{tab:t});
   st.tab=t;['issues','people','votes'].forEach(x=>{$('#t-'+x).setAttribute('aria-selected',x===t);$('#p-'+x).hidden=x!==t});
   if(t==='people')peopleTab();if(t==='votes')votesTab();if(t==='issues')ALLK.forEach(dots);
   if(scroll!==false)window.scrollTo({top:$('nav').offsetTop,behavior:'instant'});
@@ -399,7 +411,7 @@ function all(){compute();header();issues();if(st.tab==='people')peopleTab();if(s
 
 function setYou(k,x){
   const was=complete();st.you[k]=x;delete st.skip[DEF[k].parent||k];if(st.shared){st.shared=false;$('#shared').hidden=true}save();refresh(k);
-  if(!was&&complete())toast('Done! Your closest match is below.');
+  if(!was&&complete())(toast('Done! Your closest match is below.'),window.track&&track('quiz_complete',{issues_set:nAns()}));
 }
 function bind(){
   document.addEventListener('input',e=>{const r=e.target;if(r.matches('input[type=range][data-k]'))setYou(r.dataset.k,+r.value)});
@@ -409,7 +421,7 @@ function bind(){
     if(t.dataset.show){st.show[t.dataset.show]=t.checked;dots(t.dataset.show)}});
   document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
     if(b.dataset.clear!==undefined){const k=b.dataset.clear;delete st.you[k];save();refresh(k)}
-    else if(b.dataset.skip!==undefined){const k=b.dataset.skip,was=complete();st.skip[k]=1;save();refresh(k);if(!was&&complete())toast('Done! Your closest match is below.')}
+    else if(b.dataset.skip!==undefined){const k=b.dataset.skip,was=complete();st.skip[k]=1;save();refresh(k);if(!was&&complete())(toast('Done! Your closest match is below.'),window.track&&track('quiz_complete',{issues_set:nAns()}))}
     else if(b.dataset.unskip!==undefined){const k=b.dataset.unskip;delete st.skip[k];save();refresh(k)}
     else if(b.dataset.share){share()}
     else if(b.dataset.votes){$('#fc').value=b.dataset.votes;st.topic='';$('#fp').value='';st.shown=20;tab('votes')}
@@ -447,6 +459,7 @@ Promise.all([fetch('data.json',{cache:'no-cache'}).then(r=>r.json()),fetch('orde
   $('#fc').innerHTML='<option value="">All issues</option>'+CK.map(k=>`<option value="${k}">${esc(C[k].name)}</option>`).join('')+'<option value="zz">Procedural / other</option>';
   $('#fp').innerHTML='<option value="">Anyone</option>'+P.map((p,i)=>`<option value="${i}">${esc(p.name)}</option>`).join('');
   $('#sug').innerHTML=['bike lanes','affordable housing','trees','rats','child care','small business'].map(s=>`<button data-s="${s}">${s}</button>`).join('');
+  $('#plinks').innerHTML=P.filter(p=>p.slug).map(p=>`<a href="councillors/${p.slug}.html">${esc(p.name)}</a>`).join(' · ');
   bind();all();
   if(h.tab&&['people','votes'].includes(h.tab))tab(h.tab,false);
 }).catch(e=>{document.querySelector('main').insertAdjacentHTML('afterbegin',`<p>Could not load data: ${esc(e.message)}</p>`)});

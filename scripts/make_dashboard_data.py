@@ -15,7 +15,7 @@ summ={r[0]:r for r in c.execute('select councillor,recorded_votes,imputed_yes,ye
 people=[]
 for n,f,l in sorted(cl,key=lambda r:r[0].split()[-1]):
     s=summ.get(n)
-    people.append(dict(name=n,last=n.split()[-1],first=f,lastVote=l,current=l>=CUR_FROM,
+    people.append(dict(name=n,slug=re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-'),last=n.split()[-1],first=f,lastVote=l,current=l>=CUR_FROM,
         recorded=s[1],imputed=s[2]))
 names=[p['name'] for p in people]
 rows=c.execute('''select a.action_id,a.item_id,a.meeting_date,a.result,a.tally,a.source_url,i.title,i.item_type_label,i.sponsors from actions a join items i using(item_id) order by a.meeting_date''').fetchall()

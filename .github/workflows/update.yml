@@ -53,8 +53,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/categorize.py
 
-      - name: Build site data
-        run: python scripts/make_dashboard_data.py
+      - name: Build site data and councillor pages
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          python scripts/make_dashboard_data.py
+          python scripts/make_static_pages.py
 
       - name: Commit updated data
         run: |
@@ -83,7 +87,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site/data
-          cp dashboard/* _site/
+          cp -r dashboard/. _site/
           cp cambridge_council_votes.sqlite *.csv _site/data/
 
       - uses: actions/configure-pages@v5
