@@ -8,3 +8,4 @@ data/raw/pg20*.json
 data/raw/meetings_pg.json
 data/raw/parsed_pg.json
 _site/
+data/new_auto.json

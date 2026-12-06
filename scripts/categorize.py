@@ -21,7 +21,7 @@ MAX_PER_RUN = 40  # bounds the cost of a single run (~a few cents per vote)
 def split_votes():
     """Every action with at least one yes and at least one no or present."""
     c = sqlite3.connect(os.path.join(BASE, 'cambridge_council_votes.sqlite'))
-    rows = c.execute('''select a.action_id, a.item_id, a.meeting_date, a.meeting_type, a.result, i.title, i.item_type_label, i.sponsors
+    rows = c.execute('''select a.action_id, a.item_id, a.meeting_date, a.meeting_type, a.result, i.title, i.item_type_label, i.sponsors, a.source_url
                         from actions a join items i using(item_id) order by a.meeting_date, a.action_id''').fetchall()
     votes = {}
     for aid, n, v in c.execute("select action_id, councillor, vote from votes where recorded=1"):
@@ -30,11 +30,11 @@ def split_votes():
     for iid, d, res in c.execute('select item_id, meeting_date, result from actions order by meeting_date, action_id'):
         hist.setdefault(iid, []).append(f'{d}: {res}')
     out = []
-    for aid, iid, d, mtype, res, title, typ, spons in rows:
+    for aid, iid, d, mtype, res, title, typ, spons, url in rows:
         vs = votes.get(aid, {})
         if not any(v == 'yes' for v in vs.values()) or not any(v in ('no', 'present') for v in vs.values()):
             continue
-        out.append(dict(key=f'{iid}|{d}', item=iid, date=d, meeting=mtype, result=res, type=typ, sponsors=spons,
+        out.append(dict(key=f'{iid}|{d}', item=iid, date=d, url=url, meeting=mtype, result=res, type=typ, sponsors=spons,
                         title=re.sub(r'\s+', ' ', title).strip(), votes=vs, history=hist.get(iid, [])))
     return out
 
@@ -114,6 +114,7 @@ def main():
 
     assert set(Decision.model_fields['category'].annotation.__args__) - {'other'} == set(CATEGORIES), 'category list out of date'
     client = anthropic.Anthropic()
+    new_keys = []
     system = build_system()
     for s in todo:
         tally = {k: [n for n, v in s['votes'].items() if v == k] for k in ('yes', 'no', 'present', 'absent')}
@@ -146,6 +147,10 @@ def main():
                                   head=d.headline.strip(), confidence=d.confidence, reason=d.reason, model=r.model)
         print(' ', s['key'], '->', auto[s['key']].get('cat'), auto[s['key']].get('yes', ''), auto[s['key']].get('head', d.reason)[:80])
         json.dump(auto, open(AUTO, 'w'), indent=1, ensure_ascii=False, sort_keys=True)
+        new_keys.append(s['key'])
+        # list of this run's drafts, for the review email (scripts/review_issue.py)
+        json.dump({k: dict(auto[k], title=t['title'], url=t['url'], result=t['result']) for k in new_keys for t in todo if t['key'] == k},
+                  open(os.path.join(BASE, 'data', 'new_auto.json'), 'w'), indent=1, ensure_ascii=False)
 
 
 if __name__ == '__main__':
