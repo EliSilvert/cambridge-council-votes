@@ -229,8 +229,8 @@ function header(){
   const sc=V.filter(v=>v.sc),ty={};sc.forEach(v=>{const t=v.type.toLowerCase();ty[t]=(ty[t]||0)+1});
   const T=[['policy order','policy orders'],['ordinance','ordinances'],['application/petition','zoning petitions'],['city manager agenda item','City Manager items'],['resolution','resolutions']].filter(([t])=>ty[t]).map(([,l])=>l);
   const y0=sc.length?sc[0].date.slice(0,4):'2022';
-  $('#lead').innerHTML=`Pick a side on ${CK.length} local issues. We compare you with how each councillor voted on <b>${sc.length} contested council votes</b> since ${y0}.`;
-  $('#srcline').textContent=`Votes on ${T.slice(0,-1).join(', ')}${T.length>1?' and ':''}${T[T.length-1]||''}, from City Clerk records${DATA.latest?' through '+fd(DATA.latest):''}.`;
+  $('#lead').innerHTML=`Pick a side on ${CK.length} local issues. We compare you with how each councillor voted on <b>${sc.length} contested council votes</b> since ${y0}. The votes come from the City Clerk's official meeting records and include ${T.slice(0,-1).join(', ')}${T.length>1?' and ':''}${T[T.length-1]||''}.`;
+  $('#srcline').textContent=DATA.latest?`Includes meetings through ${fd(DATA.latest)}.`:'';
 }
 
 // ---------- issues tab
