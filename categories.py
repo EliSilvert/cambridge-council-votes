@@ -7,12 +7,12 @@
 CATEGORIES = {
  'housing':   dict(name='Housing & zoning', A='More homes: upzone, fund affordable housing, add tenant protections', B='Go slower: limit height and density, preserve neighborhood scale'),
  'streets':   dict(name='Bike lanes & street space', A='Build bike lanes and car-free space on schedule', B='Delay or revise them for parking, traffic and business concerns'),
- 'curb':      dict(name='Curb cuts & parking', A='Keep curb space public; charge more for parking', B='Grant private driveways and protect parking access'),
+ 'curb':      dict(name='Driveways & street parking', A='Protect public street parking: turn down private driveways (curb cuts) that remove spaces, and charge more for resident permits', B='Let homeowners cut the curb for private driveways, and keep resident parking cheap and easy'),
  'policing':  dict(name='Policing & surveillance', A='Restrict police tools, add oversight, fund alternatives', B='Approve police equipment, funding and surveillance tools'),
  'climate':   dict(name='Climate & environment', A='Faster, stricter climate and environmental rules', B='Slower or more flexible timelines'),
  'labor':     dict(name='Labor & schools', A='Council actively backs union and teacher campaigns', B='Council stays out of, or delays, labor stances'),
  'world':     dict(name='National & world affairs', A='Council takes stances on national and international issues', B='Keep the Council agenda local'),
- 'governance':dict(name='Council rules & city structure', A='Change rules and structures, add oversight', B='Keep the current process'),
+ 'governance':dict(name='How city government works', A='Change it: study an elected mayor, give the Council more oversight of city departments, rewrite Council rules', B='Keep the current setup: a City Manager-led government, current Council rules, and a high bar for charter changes'),
  'spending':  dict(name='Spending & revenue', A='Fund new programs and push for new revenue', B='Hold back on new spending and revenue'),
 }
 
