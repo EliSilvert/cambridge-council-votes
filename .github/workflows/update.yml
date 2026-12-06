@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 13 * * 3"   # Wednesdays 13:00 UTC; the Council meets Mondays and posts Final Actions within ~2 days
   workflow_dispatch:
+    inputs:
+      test_review_email:
+        description: "Send a sample review email (opens a test issue)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -59,11 +64,14 @@ jobs:
           if git diff --cached --quiet; then echo "No data changes"; else git commit -m "Weekly data update $(date -u +%Y-%m-%d)" && git push; fi
 
       - name: Email a review list (opens a GitHub issue) if new votes were sorted
-        if: steps.categorize.outcome == 'success'
+        if: steps.categorize.outcome == 'success' || inputs.test_review_email
         env:
           GH_TOKEN: ${{ github.token }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: |
+          if [ "${{ inputs.test_review_email }}" = "true" ]; then
+            echo '{"TEST 2026-1|2026-01-01":{"cat":null,"reason":"SAMPLE ONLY: this is a test of the weekly review email.","title":"Test item (not a real vote)","url":"https://github.com/${{ github.repository }}","result":"n/a"}}' > data/new_auto.json
+          fi
           python scripts/review_issue.py > review.md
           if [ -s review.md ]; then
             n=$(python -c "import json;print(len(json.load(open('data/new_auto.json'))))")
