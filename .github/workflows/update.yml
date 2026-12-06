@@ -41,6 +41,8 @@ jobs:
           python scripts/build.py
 
       - name: Draft categories for new split votes (Claude)
+        id: categorize
+        continue-on-error: true   # a key problem should not stop the site from updating
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/categorize.py
@@ -67,3 +69,9 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      - name: Flag a categorizer problem
+        if: steps.categorize.outcome == 'failure'
+        run: |
+          echo "::error::The categorize step failed (often a missing or invalid ANTHROPIC_API_KEY). The site was still updated; new votes show as uncategorized."
+          exit 1
