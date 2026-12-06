@@ -3,320 +3,401 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cambridge Council Votes</title>
+<title>Which Cambridge councillor votes like you?</title>
+<meta name="description" content="Pick a side on local issues and see which Cambridge City Councillor's voting record matches yours.">
+<meta property="og:title" content="Which Cambridge councillor votes like you?">
+<meta property="og:description" content="Pick a side on local issues. See who matches, based on real City Council votes since 2022.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE plain public-data reference: facts, tables, few words
-   IDEA a government statistical abstract: numbered tables, rules, source lines
-   PICTURE issue spectrums with councillor markers; your marker in yellow
-   COLOUR white, black, grey rules; side A navy, side B ochre; yellow only for "you"
-   TYPE Public Sans throughout
-   LAYOUT single 1040px column; spectrums + match side by side above 900px */
+/* VOICE plain, friendly, few words; facts over adjectives
+   IDEA a quiz that is really a voting record: you first, councillors on request
+   COLOUR white/black; side A navy, side B ochre; yellow = you
+   TYPE Public Sans
+   LAYOUT one 680px column, phone first, three tabs, sticky result bar */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#111,#e9eaec);--mut:light-dark(#5f6368,#9aa0a6);--ln:light-dark(#dadce0,#33363b);--pl:light-dark(#f4f5f6,#1c1f23);--a:light-dark(#1f4e8c,#7aa7e6);--b:light-dark(#a8661c,#e0a256);--you:#ffd400}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip}
-.w{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
-header{border-bottom:3px solid var(--ink);padding:28px 0 16px}
-h1{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 6px;letter-spacing:-.01em}
-h2{font-size:22px;margin:0 0 4px}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:hidden;padding-bottom:84px}
+.w{max-width:680px;margin:0 auto;padding:0 16px}
+header{padding:36px 0 20px}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.05;margin:0 0 12px;font-weight:800;letter-spacing:-.02em}
+.lead{font-size:18px;margin:0 0 8px}
 .src{font-size:14px;color:var(--mut);margin:0}
-section{padding:28px 0;border-bottom:1px solid var(--ln)}
-.cap{font-size:14px;color:var(--mut);margin:0 0 12px}
-.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin-top:16px}
-label{font-size:13px;color:var(--mut);display:grid;gap:3px}
-select,input,button{font:inherit;font-size:16px;color:var(--ink)}
-select,input[type=search]{min-height:42px;padding:6px 10px;border:1px solid var(--ln);border-radius:3px;background:var(--bg)}
-.tog{display:flex;border:1px solid var(--ln);border-radius:3px;overflow:hidden}
-.tog button{min-height:42px;padding:6px 12px;border:0;background:var(--bg);cursor:pointer}
-.tog button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.kp{display:flex;flex-wrap:wrap;gap:8px 40px;margin-top:18px}
-.kp b{font-size:32px;line-height:1;display:block}.kp span{font-size:14px;color:var(--mut)}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th{font-size:13px;color:var(--mut);font-weight:600;text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px}
-td{border-bottom:1px solid var(--ln);padding:8px}
-td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-tr.click{cursor:pointer}tr.click:hover td{background:var(--pl)}
-.lnk{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
-.g2{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:32px;align-items:start}
-@media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}}
-.side{position:sticky;top:12px;border:1px solid var(--ln);padding:16px}@media(max-width:900px){.side{position:static}}
-.row{padding:10px 0;border-top:1px solid var(--ln)}
-.rh{display:flex;justify-content:space-between;gap:10px;font-weight:600}.rh span{font-weight:400;font-size:13px;color:var(--mut)}
-.poles{display:flex;justify-content:space-between;gap:16px;font-size:13px}.poles span:last-child{text-align:right}
-.pa{color:var(--a)}.pb{color:var(--b)}
-.track{position:relative;height:var(--h,50px)}
-.track::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid var(--ln)}
-.track::after{content:"";position:absolute;left:50%;top:30%;bottom:30%;border-left:1px dashed var(--ln)}
-.dot{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:700;background:var(--bg);border:2px solid var(--ink);color:var(--ink);cursor:pointer;padding:0;z-index:1}
-.dot.few{border-style:dashed}.dot.sel{background:var(--ink);color:var(--bg)}
-.dot.you{width:20px;height:20px;border-radius:2px;transform:translate(-50%,-50%) rotate(45deg);background:var(--you);border:2px solid #111;cursor:default;z-index:2}
-.you5{display:flex;gap:4px;align-items:center;font-size:13px;flex-wrap:wrap}
-.you5 b{font-weight:400;color:var(--mut);margin-right:4px}
-.you5 button{min-height:34px;min-width:44px;padding:2px 8px;border:1px solid var(--ln);background:var(--bg);border-radius:3px;cursor:pointer;font-size:14px}
-.you5 button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.you5 .a[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}.you5 .b[aria-pressed=true]{background:var(--b);border-color:var(--b);color:#fff}
-.bar{display:grid;grid-template-columns:8em minmax(0,1fr) 3em;gap:8px;align-items:center;margin:6px 0;font-size:15px}
-.bar i{display:block;height:12px;background:var(--ink)}.bar.top i{background:var(--you);outline:1px solid #111}
-.bar .n{text-align:right;font-variant-numeric:tabular-nums}
-.pos{display:grid;grid-template-columns:12em minmax(0,1fr) 2.5em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
-.pos .t{position:relative;height:2px;background:var(--ln)}
-.pos .t i{position:absolute;top:-6px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink)}
-.pos .n{color:var(--mut);text-align:right}
-.pd summary{list-style:none;cursor:pointer;padding:3px 0;margin:0}.pd summary::-webkit-details-marker{display:none}
-.pd summary:hover span:first-child{text-decoration:underline;text-underline-offset:3px}
-.pd summary span:first-child::after{content:" ▸";color:var(--mut)}.pd[open] summary span:first-child::after{content:" ▾"}
-.pdef{border-left:3px solid var(--ln);padding:2px 0 4px 10px;margin:2px 0 8px;font-size:14px}.pdef p{margin:3px 0}
-.tag.au{border-style:dashed;color:var(--mut);border-color:var(--mut)}
-.v{padding:10px 0;border-top:1px solid var(--ln)}
+h2{font-size:22px;margin:0 0 4px;line-height:1.2}
+h3{font-size:17px;margin:0 0 2px;line-height:1.3}
+.cap{font-size:14px;color:var(--mut);margin:0 0 10px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+.tabs{display:flex}
+.tabs button{flex:1;font:inherit;font-weight:700;font-size:16px;padding:14px 4px 12px;border:0;border-bottom:3px solid transparent;background:none;color:var(--mut);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.opts{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;color:var(--mut);padding:10px 0}
+select,input,button{font:inherit;color:var(--ink)}
+select,input[type=search]{font-size:16px;min-height:42px;padding:6px 10px;border:1px solid var(--ln);border-radius:6px;background:var(--bg);max-width:100%}
+.opts select{min-height:36px;font-size:14px;padding:4px 8px}
+label.ck{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+label.ck input{width:18px;height:18px;margin:0}
+.btn{min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);cursor:pointer;font-weight:600}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.lnk{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:inherit}
+a{color:inherit;text-underline-offset:3px}
+[hidden]{display:none!important}
+.panel{padding-bottom:24px}
+
+/* issue cards */
+.issue{border-top:1px solid var(--ln);padding:22px 0}
+.issue .n{font-size:13px;color:var(--mut)}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px;font-size:14px;line-height:1.35}
+.sides div:last-child{text-align:right}
+.sa{color:var(--a)}.sb{color:var(--b)}
+.sides b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.scale{position:relative}
+.dots{position:relative;height:0;transition:height .2s}
+.dot{position:absolute;transform:translate(-50%,0);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:700;background:var(--bg);border:2px solid var(--ink);color:var(--ink);padding:0;cursor:pointer}
+.dot.few{border-style:dashed}
+input[type=range]{-webkit-appearance:none;appearance:none;width:calc(100% + 26px);margin:6px -13px 0;height:44px;background:transparent;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--ln) 50%,var(--b))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--ln) 50%,var(--b))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:4px;transform:rotate(45deg);background:var(--you);border:2px solid #111}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:4px;transform:rotate(45deg);background:var(--you);border:2px solid #111}
+input[type=range].unset::-webkit-slider-thumb{background:var(--bg);border:2px dashed var(--mut)}
+input[type=range].unset::-moz-range-thumb{background:var(--bg);border:2px dashed var(--mut)}
+input[type=range].unset::-webkit-slider-runnable-track{opacity:.45}
+input[type=range]:focus-visible{outline:3px solid var(--you);outline-offset:2px}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:-4px}
+.yv{font-size:14px;margin:6px 0 0;min-height:21px}
+.yv b{font-weight:700}
+.irow{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:14px}
+.who{margin-top:10px;font-size:14px}
+.who ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:2px}
+.who li{display:flex;justify-content:space-between;gap:10px}
+
+/* match + cards */
+.card{border:1px solid var(--ln);border-radius:8px;margin:10px 0;overflow:hidden}
+.card>summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+.card>summary::-webkit-details-marker{display:none}
+.card>summary .sub{grid-column:1;font-size:13px;color:var(--mut)}
+.card>summary .pc{grid-row:1/3;grid-column:2;text-align:right;font-weight:800;font-size:24px;line-height:1}
+.card>summary .pc small{display:block;font-size:11px;font-weight:400;color:var(--mut)}
+.card[open]>summary{border-bottom:1px solid var(--ln)}
+.card .body{padding:14px 16px}
+.mbar{height:6px;background:var(--pl);border-radius:3px;grid-column:1;margin-top:6px}
+.mbar i{display:block;height:100%;background:var(--ink);border-radius:3px}
+.card.top .mbar i{background:var(--you)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+.facts div{background:var(--pl);border-radius:6px;padding:8px}
+.facts b{display:block;font-size:20px;line-height:1.1}
+.facts span{font-size:12px;color:var(--mut)}
+.pos{margin:4px 0 10px}
+.prow{display:grid;grid-template-columns:7.5em 1fr;gap:10px;align-items:center;font-size:13px;margin:7px 0}
+.pt{position:relative;height:16px}
+.pt::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:linear-gradient(90deg,var(--a),var(--ln) 50%,var(--b))}
+.pt i{position:absolute;top:1px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink)}
+.pt u{position:absolute;top:2px;width:11px;height:11px;margin-left:-5.5px;transform:rotate(45deg);background:var(--you);border:1.5px solid #111}
+.key{font-size:12px;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ink);vertical-align:-1px;margin-right:4px}
+.key u{display:inline-block;width:9px;height:9px;transform:rotate(45deg);background:var(--you);border:1px solid #111;margin-right:5px}
+
+/* votes */
+.v{padding:14px 0;border-top:1px solid var(--ln)}
 .v .m{font-size:13px;color:var(--mut)}
-.v h3{font-size:16px;margin:2px 0;font-weight:600;line-height:1.35}
-.v p{margin:2px 0;font-size:14px}
-.tag{font-size:12px;font-weight:700;padding:1px 6px;border:1px solid var(--ink);border-radius:2px;white-space:nowrap}
-.tag.d{background:var(--you);border-color:var(--you);color:#111}.tag.s{background:var(--ink);color:var(--bg)}
-.rc{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px}
-.rc span{font-size:12px;padding:1px 6px;border:1px solid var(--ln);white-space:nowrap}
+.v h3{margin:3px 0}
+.v p{margin:3px 0;font-size:14px}
+.tag{font-size:11px;font-weight:700;padding:1px 6px;border:1px solid var(--ink);border-radius:3px;white-space:nowrap}
+.tag.d{background:var(--you);border-color:var(--you);color:#111}.tag.s{background:var(--ink);color:var(--bg)}.tag.au{border-style:dashed;color:var(--mut);border-color:var(--mut)}
+.rc{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.rc span{font-size:12px;padding:2px 6px;border:1px solid var(--ln);border-radius:3px;white-space:nowrap}
 .rc .n{background:var(--ink);color:var(--bg);border-color:var(--ink)}.rc .p{border-style:dashed}.rc .a{color:var(--mut);border-color:transparent}.rc .hl{outline:2px solid var(--you)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.chips button{min-height:34px;padding:2px 10px;border:1px solid var(--ln);background:var(--bg);border-radius:17px;cursor:pointer;font-size:14px}
-.prof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px}@media(max-width:760px){.prof{grid-template-columns:minmax(0,1fr)}}
-.facts td:first-child{color:var(--mut);width:55%}
-.scroll{overflow-x:auto}
-.mx{width:auto;font-size:13px}.mx th,.mx td{padding:5px 7px;text-align:center;border:0}.mx th.r{text-align:right}
-.more{margin-top:12px;min-height:42px;padding:6px 16px;border:1px solid var(--ink);background:var(--bg);cursor:pointer}
-button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,tr:focus-visible{outline:3px solid var(--you);outline-offset:2px}
-a{color:inherit;text-underline-offset:3px}
-ul{margin:6px 0;padding-left:18px;font-size:14px}li{margin:3px 0}
-@media(max-width:600px){.bar{grid-template-columns:6.5em minmax(0,1fr) 2.6em}.pos{grid-template-columns:8.5em minmax(0,1fr) 2em}td,th{padding:6px 4px}table{font-size:14px}}
+.chips button{min-height:36px;padding:4px 12px;border:1px solid var(--ln);background:var(--bg);border-radius:18px;cursor:pointer;font-size:14px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.filters .full{grid-column:1/-1}
+.filters label{font-size:13px;color:var(--mut);display:grid;gap:2px}
+.more{margin-top:12px;width:100%}
+.vb{font-size:13px}.vb .y{color:var(--a);font-weight:700}.vb .no{color:var(--b);font-weight:700}
+
+/* sticky bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ink);color:var(--bg);transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}
+.bar .w{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.bar .t{flex:1;font-size:14px;line-height:1.3}
+.bar .t b{font-size:16px}
+.bar button{min-height:42px;padding:6px 12px;border-radius:6px;border:1px solid var(--bg);background:transparent;color:var(--bg);font-weight:700;cursor:pointer;white-space:nowrap}
+.bar button.y{background:var(--you);color:#111;border-color:var(--you)}
+.banner{background:var(--you);color:#111;padding:10px 16px;font-size:14px;text-align:center}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font-size:14px;z-index:7}
+footer{border-top:1px solid var(--ln);padding:20px 0 30px;font-size:14px;color:var(--mut)}
+footer ul{padding-left:18px;margin:6px 0}footer li{margin:4px 0}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--you);outline-offset:2px}
+@media(max-width:420px){.sides{gap:10px;font-size:13px}.facts b{font-size:18px}.prow{grid-template-columns:6.5em 1fr}}
 </style>
 </head>
 <body>
-<header><div class="w">
-<h1>Cambridge City Council voting record</h1>
-<p class="src">Split votes (at least one no or present), Jan 2022 – <span id="latest">present</span>. Updated weekly. Source: Cambridge City Clerk.</p>
-<div class="ctl">
- <label>Period<select id="per"></select></label>
- <label>Councillors<span class="tog"><button id="wCur" aria-pressed="true">Current council</button><button id="wAll" aria-pressed="false">All who served</button></span></label>
-</div>
-<div class="kp" id="kp"></div>
-</div></header>
+<div class="banner" id="shared" hidden>You're looking at someone's shared answers. Move any slider to make them your own.</div>
+<header class="w">
+<h1>Which Cambridge councillor votes like you?</h1>
+<p class="lead" id="lead">Pick a side on a few local issues. See which councillor's real voting record is closest to yours.</p>
+<p class="src" id="srcline"></p>
+</header>
+<nav><div class="w tabs" role="tablist">
+<button role="tab" id="t-issues" aria-selected="true" aria-controls="p-issues">Issues</button>
+<button role="tab" id="t-people" aria-selected="false" aria-controls="p-people">Councillors</button>
+<button role="tab" id="t-votes" aria-selected="false" aria-controls="p-votes">Votes</button>
+</div></nav>
 <main class="w">
-<section id="top">
-<h2>Most contested issues</h2>
-<p class="cap">Ranked by how many votes split and how close they were. Select a row to see the votes.</p>
-<div class="scroll"><table id="ttab"></table></div>
-<button class="more" id="tall">Show all issues</button>
-</section>
+<div class="opts"><label>Votes from <select id="per"></select></label><label class="ck"><input type="checkbox" id="former"> Include former councillors</label></div>
 
-<section id="stand">
-<div class="g2"><div>
-<h2>Where councillors stand</h2>
-<p class="cap">Position = share of split votes on each side. Dashed = fewer than 3 votes. Set your own view under each issue.</p>
-<p class="cap" id="legend"></p>
-<div id="rows"></div>
-</div>
-<aside class="side" aria-live="polite"><h2>Closest to you</h2><p class="cap" id="mnote"></p><div id="match"></div><button class="lnk cap" id="clr" style="margin-top:8px">Clear my answers</button></aside>
-</div>
-</section>
-
-<section id="contact">
-<h2>Who works on your issue?</h2>
-<p class="cap">Search policy orders by keyword. Councillors are ranked by how many matching orders they sponsored. The first-listed sponsor counts double.</p>
-<div class="ctl" style="margin-top:0"><label style="flex:1;max-width:420px">Issue<input type="search" id="q2" placeholder="e.g. trees, rats, bike lanes, child care"></label></div>
+<section class="panel" id="p-issues" role="tabpanel" aria-labelledby="t-issues">
+<p class="cap">Slide to where you stand. Skip any issue you don't care about. Councillors stay hidden unless you tap "Show councillors", so they don't sway you.</p>
+<div id="issues"></div>
+<div class="issue" id="find">
+<h2>Something else on your mind?</h2>
+<p class="cap">Type any topic. See who has pushed for it and how they voted.</p>
+<input type="search" id="q2" placeholder="e.g. trees, rats, child care" style="width:100%">
 <div class="chips" id="sug"></div>
 <div id="cres"></div>
-</section>
-
-<section id="profile">
-<h2>Councillor</h2>
-<div class="ctl" style="margin-top:4px"><label>Name<select id="psel"></select></label></div>
-<div id="pbody" style="margin-top:16px"></div>
-</section>
-
-
-<section id="blocs">
-<h2>How often each pair votes alike</h2>
-<p class="cap">% of shared split votes. Blank = fewer than 5 shared votes.</p>
-<div class="scroll"><table class="mx" id="mx"></table></div>
-</section>
-
-<section id="votes">
-<h2>All split votes</h2>
-<div class="ctl" style="margin-top:4px">
- <label>Issue<select id="fc"></select></label>
- <label>Topic<select id="ft"></select></label>
- <label>Councillor<select id="fp"></select></label>
- <label>Search<input type="search" id="fq"></label>
- <label style="display:flex;gap:6px;align-items:center;min-height:42px;color:var(--ink)"><input type="checkbox" id="fx" style="width:18px;height:18px"> Close votes only</label>
 </div>
-<p class="cap" id="fn" style="margin-top:10px"></p>
-<div id="vl"></div><button class="more" id="vm" hidden>Show more</button>
 </section>
 
-<section id="notes">
-<h2>Notes</h2>
-<ul>
-<li>Data: Cambridge City Clerk meeting records (Open Meeting Portal 2022–Jan 2026, PrimeGov since). Each vote links to its record. Download everything: <a href="data/cambridge_council_votes.sqlite">SQLite</a>, <a href="data/votes.csv">votes.csv</a>, <a href="data/actions.csv">actions.csv</a>, <a href="data/items.csv">items.csv</a>.</li>
-<li>Issue, topic and which side a yes vote supported were assigned by reading each item. Procedural or unclear votes are listed as "Other" and not scored.</li>
-<li>Close vote: decided by one vote, or passed with a bare 5 votes against 3 or more. Issue ranking weights each split vote by its margin (5–4 counts most, 8–1 least). Votes cast as one batch count once.</li>
-<li>Labels: <span class="tag d">Decisive</span> on the winning side of a close vote. <span class="tag s">Dissent</span> one of one or two votes against a large majority. <span class="tag">Broke with allies</span> voted against both closest allies.</li>
-<li><span class="tag au">Auto</span> New split votes are categorized automatically by an AI model (Claude) each week, then reviewed by hand. Until reviewed they carry this label.</li>
-<li>"Who works on your issue" counts sponsorship of policy orders only, not votes.</li>
-</ul>
+<section class="panel" id="p-people" role="tabpanel" aria-labelledby="t-people" hidden>
+<p class="cap" id="pnote"></p>
+<div id="people"></div>
+</section>
+
+<section class="panel" id="p-votes" role="tabpanel" aria-labelledby="t-votes" hidden>
+<p class="cap">Every vote where councillors disagreed. Most debated:</p>
+<div class="chips" id="topchips"></div>
+<div class="filters">
+<label>Issue<select id="fc"></select></label>
+<label>Councillor<select id="fp"></select></label>
+<label class="full">Search<input type="search" id="fq" placeholder="Words in the title"></label>
+<label class="ck full" style="color:var(--ink);font-size:14px"><input type="checkbox" id="fx"> Close votes only (decided by one vote)</label>
+</div>
+<p class="cap" id="fn"></p>
+<div id="vl"></div><button class="btn more" id="vm" hidden>Show more</button>
 </section>
 </main>
+<footer class="w">
+<b style="color:var(--ink)">How this works</b>
+<ul>
+<li>Source: official City Clerk meeting records, Jan 2022 on. Every vote links to its record. Updated weekly.</li>
+<li>Only "split" votes count: votes where at least one councillor voted no or present. Unanimous votes say nothing about differences.</li>
+<li>Each split vote was read and assigned an issue and the side a yes vote supported. Procedural votes are left out. <span class="tag au">Auto</span> marks new votes sorted by an AI model (Claude) and not yet checked by a person.</li>
+<li>A councillor's position on an issue is the share of their votes on each side. Your match is how close your sliders are to those positions, averaged over the issues you set.</li>
+<li>"Something else on your mind?" uses policy orders councillors sponsored. The first-listed sponsor counts double.</li>
+<li>Labels: <span class="tag d">Decisive</span> on the winning side of a vote decided by one. <span class="tag s">Dissent</span> one of one or two against a big majority.</li>
+<li>Data: <a href="data/cambridge_council_votes.sqlite">SQLite</a> · <a href="data/votes.csv">votes.csv</a> · <a href="https://github.com/EliSilvert/cambridge-council-votes">code &amp; method</a></li>
+</ul>
+</footer>
+<div class="bar" id="bar"><div class="w"><div class="t" id="bart"></div><button id="bsee">All matches</button><button class="y" id="bshare">Share</button></div></div>
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fd=d=>{const[y,m,x]=d.split('-').map(Number);return new Date(y,m-1,x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
-const PER=[['all','All years','2022-01-01','2099-12-31'],['t26','2026–27 term','2026-01-01','2027-12-31'],['t24','2024–25 term','2024-01-01','2025-12-31'],['t22','2022–23 term','2022-01-01','2023-12-31'],...[2026,2025,2024,2023,2022].map(y=>['y'+y,String(y),y+'-01-01',y+'-12-31'])];
-let P,C,TC,ALL,ORD,CK,V,pos,agr,ally;
-const st={per:'all',who:'cur',you:{},ex:false,sel:0,shown:25,tall:false};
-try{const s=JSON.parse(localStorage.getItem('ccv-you')||'null');if(s)st.you=s}catch(e){}
-const save=()=>{try{localStorage.setItem('ccv-you',JSON.stringify(st.you))}catch(e){}};
+const PER=[['all','All years','2022-01-01','2099-12-31'],['t26','2026–27 term','2026-01-01','2027-12-31'],['t24','2024–25 term','2024-01-01','2025-12-31'],['t22','2022–23 term','2022-01-01','2023-12-31']];
+let P,C,TC,ALL,ORD,CK,V,pos;
+const st={per:'all',former:false,you:{},shared:false,show:{},shown:20,tab:'issues',topic:''};
 const ini=n=>{const w=n.split(' ');return w[0][0]+w[w.length-1][0]};
 const L=i=>P[i].last;
 const yn=x=>x==='y'||x==='n';
 const pct=x=>Math.round(x*100)+'%';
 const range=()=>PER.find(p=>p[0]===st.per);
-function inPer(d){const r=range();return d>=r[2]&&d<=r[3]}
-function people(){const act=new Set();V.forEach(v=>Object.keys(v.v).forEach(k=>act.add(+k)));return P.map((_,i)=>i).filter(i=>act.has(i)&&(st.who==='all'||P[i].current))}
+const inPer=d=>{const r=range();return d>=r[2]&&d<=r[3]};
 
+// ---------- state <-> storage / link
+function enc(){return CK.filter(k=>st.you[k]!==undefined).map(k=>k+'.'+st.you[k]).join('-')}
+function save(){try{localStorage.setItem('ccv-you2',JSON.stringify(st.you))}catch(e){}}
+function readHash(){const h=new URLSearchParams(location.hash.slice(1));return{a:h.get('a'),tab:h.get('tab')}}
+function shareURL(){return location.origin+location.pathname+'#a='+enc()}
+
+function people(){const act=new Set();V.forEach(v=>Object.keys(v.v).forEach(k=>act.add(+k)));return P.map((_,i)=>i).filter(i=>act.has(i)&&(st.former||P[i].current))}
 function compute(){
   V=ALL.filter(v=>inPer(v.date));
   const seen=new Set();V.forEach(v=>{v.first=!v.group||!seen.has(v.group);if(v.group)seen.add(v.group);v.sc=!!v.cat&&v.first});
-  pos=P.map((_,i)=>{const o={};CK.forEach(k=>{let a=0,b=0;V.forEach(v=>{if(!v.sc||v.cat!==k||!yn(v.v[i]))return;((v.v[i]==='y')===(v.yes==='A'))?a++:b++});o[k]={n:a+b,p:a+b?b/(a+b):null}});return o});
-  agr=P.map((_,i)=>P.map((_,j)=>{let s=0,t=0;V.forEach(v=>{if(!v.first)return;if(yn(v.v[i])&&yn(v.v[j])){t++;if(v.v[i]===v.v[j])s++}});return t?{p:s/t,t}:null}));
-  ally=P.map((_,i)=>P.map((_,j)=>j).filter(j=>j!==i&&agr[i][j]&&agr[i][j].t>=8).sort((x,y)=>agr[i][y].p-agr[i][x].p).slice(0,2));
+  pos=P.map((_,i)=>{const o={};CK.forEach(k=>{let a=0,b=0;V.forEach(v=>{if(!v.sc||v.cat!==k||!yn(v.v[i]))return;((v.v[i]==='y')===(v.yes==='A'))?a++:b++});o[k]={n:a+b,a,b,p:a+b?b/(a+b):null}});return o});
+}
+function matches(){
+  const ks=CK.filter(k=>st.you[k]!==undefined);if(!ks.length)return[];
+  return people().map(i=>{let s=0,w=0;ks.forEach(k=>{const q=pos[i][k];if(q.p===null)return;s+=1-Math.abs(st.you[k]/100-q.p);w++});return{i,m:w?s/w:null,w}}).filter(o=>o.m!==null).sort((a,b)=>b.m-a.m);
+}
+const word=(k,x)=>{const c=C[k];if(x===undefined)return'';const s=x<50?c.A:c.B,d=Math.abs(x-50);return d<8?'Somewhere in the middle':`${d>32?'Strongly':d>18?'Mostly':'Slightly'}: ${s.charAt(0).toLowerCase()+s.slice(1)}`};
+
+// ---------- header
+function header(){
+  const sc=V.filter(v=>v.sc),ty={};sc.forEach(v=>{const t=v.type.toLowerCase();ty[t]=(ty[t]||0)+1});
+  const T=[['policy order','policy orders'],['ordinance','ordinances'],['application/petition','zoning petitions'],['city manager agenda item','City Manager items'],['resolution','resolutions']].filter(([t])=>ty[t]).map(([,l])=>l);
+  const y0=sc.length?sc[0].date.slice(0,4):'2022';
+  $('#lead').innerHTML=`Pick a side on ${CK.length} local issues. We compare you with how each councillor voted on <b>${sc.length} contested council votes</b> since ${y0}.`;
+  $('#srcline').textContent=`Votes on ${T.slice(0,-1).join(', ')}${T.length>1?' and ':''}${T[T.length-1]||''}, from City Clerk records${DATA.latest?' through '+fd(DATA.latest):''}.`;
 }
 
-function kp(){
-  const n=V.filter(v=>v.first).length,c=V.filter(v=>v.first&&v.decisive.length).length;
-  const top=topics()[0];
-  $('#kp').innerHTML=`<div><b>${n}</b><span>split votes</span></div><div><b>${c}</b><span>close votes</span></div>${top?`<div><b>${esc(top.t)}</b><span>most contested issue</span></div>`:''}`;
+// ---------- issues tab
+function issues(){
+  $('#issues').innerHTML=CK.map(k=>{const c=C[k],n=V.filter(v=>v.sc&&v.cat===k).length,tops=Object.keys(TC).filter(t=>TC[t]===k&&V.some(v=>v.sc&&v.topic===t)).slice(0,4);
+  const u=st.you[k];
+  return `<div class="issue" id="i-${k}"><h2>${esc(c.name)}</h2><div class="n">${n} vote${n===1?'':'s'}${tops.length?' · '+esc(tops.join(', ')):''}</div>
+  <div class="sides"><div class="sa"><b>Side A</b>${esc(c.A)}</div><div class="sb"><b>Side B</b>${esc(c.B)}</div></div>
+  <div class="scale"><div class="dots" id="d-${k}"></div></div>
+  <input type="range" min="0" max="100" step="1" value="${u??50}" class="${u===undefined?'unset':''}" data-k="${k}" aria-label="Where you stand on ${esc(c.name)}: 0 is side A, 100 is side B">
+  <div class="ends"><span>◀ Side A</span><span>Side B ▶</span></div>
+  <p class="yv" id="y-${k}">${u===undefined?'<span class="cap">Not set. Drag or tap the line.</span>':'<b>You:</b> '+esc(word(k,u))}</p>
+  <div class="irow"><label class="ck"><input type="checkbox" data-show="${k}" ${st.show[k]?'checked':''}> Show councillors</label>${u!==undefined?`<button class="lnk" data-clear="${k}">Clear</button>`:''}<button class="lnk" data-votes="${k}">See the votes</button></div>
+  <div class="who" id="w-${k}"></div></div>`}).join('');
+  CK.forEach(dots);
 }
-function topics(){
-  const m={};V.forEach(v=>{if(!v.topic||!v.first)return;const o=m[v.topic]??={t:v.topic,cat:v.cat,n:0,c:0,w:0,last:''};o.n++;if(v.decisive.length)o.c++;const vs=Object.values(v.v),yy=vs.filter(x=>x==='y').length,nn=vs.filter(x=>x!=='y'&&x!=='a').length;o.w+=Math.max(0,1-(Math.abs(yy-nn)-1)/7);if(v.date>o.last)o.last=v.date});
-  return Object.values(m).sort((a,b)=>b.w-a.w||b.n-a.n);
-}
-function ttab(){
-  const t=topics();const show=st.tall?t:t.slice(0,8);
-  $('#ttab').innerHTML=`<thead><tr><th>Issue</th><th>Area</th><th class="n">Split votes</th><th class="n">Close</th><th class="n">Latest</th></tr></thead><tbody>${show.map(o=>`<tr class="click" data-topic="${esc(o.t)}" tabindex="0"><td><b>${esc(o.t)}</b></td><td>${esc(C[o.cat].name)}</td><td class="n">${o.n}</td><td class="n">${o.c}</td><td class="n">${fd(o.last)}</td></tr>`).join('')||'<tr><td colspan="5">No categorized split votes in this period.</td></tr>'}</tbody>`;
-  $('#tall').hidden=t.length<=8;$('#tall').textContent=st.tall?'Show top 8':'Show all '+t.length+' issues';
-}
-
-const LV=[['A2','◀◀','a'],['A1','◀','a'],['0','–',''],['B1','▶','b'],['B2','▶▶','b']];
-const LVN=['Strongly side A','Lean side A','No view','Lean side B','Strongly side B'];
-const yp=k=>{const y=st.you[k];if(!y||y==='0')return null;return{p:y[0]==='A'?(y[1]==='2'?0:.25):(y[1]==='2'?1:.75),w:+y[1]}};
-function rows(){
-  const ids=people();
-  $('#legend').textContent=ids.map(i=>ini(P[i].name)+' '+L(i)).join(' · ');
-  $('#rows').innerHTML=CK.map(k=>{const c=C[k];const n=V.filter(v=>v.sc&&v.cat===k).length;return `<div class="row"><div class="rh">${esc(c.name)}<span>${n} votes</span></div><div class="poles"><span class="pa">${esc(c.A)}</span><span class="pb">${esc(c.B)}</span></div><div class="track" id="tr-${k}"></div><div class="you5" role="group" aria-label="Your view on ${esc(c.name)}"><b>You</b>${LV.map(([val,lab,cl],x)=>`<button class="${cl}" data-k="${k}" data-v="${val}" aria-pressed="${(st.you[k]||'0')===val}" aria-label="${LVN[x]}" title="${LVN[x]}">${lab}</button>`).join('')}</div></div>`}).join('');
-  CK.forEach(k=>track(k,ids));
-}
-function track(k,ids){
-  const el=$('#tr-'+k);if(!el)return;const W=el.clientWidth||600,pd=18;
-  const it=ids.filter(i=>pos[i][k].p!==null).map(i=>({i,x:pd+pos[i][k].p*(W-2*pd)})).sort((a,b)=>a.x-b.x);
-  const ln=[];it.forEach(o=>{let l=0;while(ln[l]!==undefined&&o.x-ln[l]<32)l++;ln[l]=o.x;o.l=l});
-  const nl=Math.max(1,ln.length),H=Math.max(50,nl*32+14);el.style.setProperty('--h',H+'px');
-  const y=l=>nl===1?H/2:H/2+(l%2?1:-1)*Math.ceil(l/2)*32;const u=yp(k);
-  el.innerHTML=it.map(o=>{const q=pos[o.i][k];return `<button class="dot${q.n<3?' few':''}${st.sel===o.i?' sel':''}" style="left:${o.x}px;top:${y(o.l)}px" data-p="${o.i}" title="${esc(P[o.i].name)}: ${pct(1-q.p)} side A, ${pct(q.p)} side B, ${q.n} votes">${esc(ini(P[o.i].name))}</button>`}).join('')+(u?`<span class="dot you" style="left:${pd+u.p*(W-2*pd)}px;top:${H/2}px" title="You"></span>`:'')+(it.length?'':'<span class="cap" style="position:absolute;top:4px">No votes in this period.</span>');
-}
-function match(){
-  const ks=CK.filter(k=>yp(k));
-  if(!ks.length){$('#mnote').textContent='Set your view on any issue.';$('#match').innerHTML='';return}
-  const r=people().map(i=>{let s=0,w=0;ks.forEach(k=>{const q=pos[i][k];if(q.p===null)return;const u=yp(k);s+=u.w*(1-Math.abs(u.p-q.p));w+=u.w});return{i,m:w?s/w:null}}).filter(o=>o.m!==null).sort((a,b)=>b.m-a.m);
-  $('#mnote').textContent=st.ex?'Example answers shown. Change any.':`${ks.length} issue${ks.length>1?'s':''} answered.`;
-  $('#match').innerHTML=r.map((o,x)=>`<div class="bar${x?'':' top'}"><span>${esc(L(o.i))}</span><span><i style="width:${pct(o.m)}"></i></span><span class="n">${pct(o.m)}</span></div>`).join('');
+function dots(k){
+  const el=$('#d-'+k),w=$('#w-'+k);if(!el)return;
+  if(!st.show[k]){el.innerHTML='';el.style.height='0';w.innerHTML='';return}
+  const W=el.clientWidth||300,ids=people().filter(i=>pos[i][k].p!==null);
+  const it=ids.map(i=>({i,x:pos[i][k].p*W})).sort((a,b)=>a.x-b.x),ln=[];
+  it.forEach(o=>{let l=0;while(ln[l]!==undefined&&o.x-ln[l]<30)l++;ln[l]=o.x;o.l=l});
+  el.style.height=(Math.max(1,ln.length)*30+6)+'px';
+  el.innerHTML=it.map(o=>{const q=pos[o.i][k];return `<button class="dot${q.n<3?' few':''}" style="left:${o.x}px;bottom:${o.l*30}px" data-p="${o.i}" title="${esc(P[o.i].name)}: ${q.a} side A, ${q.b} side B">${esc(ini(P[o.i].name))}</button>`}).join('')||'';
+  w.innerHTML=ids.length?`<ul>${ids.sort((x,y)=>pos[x][k].p-pos[y][k].p).map(i=>{const q=pos[i][k];return `<li><button class="lnk" data-p="${i}">${esc(P[i].name)}</button><span class="vb"><span class="y">${q.a} A</span> · <span class="no">${q.b} B</span></span></li>`}).join('')}</ul><p class="cap" style="margin:6px 0 0">Votes on each side. Dashed circle = fewer than 3 votes.</p>`:'<p class="cap">No votes on this issue in this period.</p>';
 }
 
+// ---------- topic search
+function contact(){
+  const q=$('#q2').value.trim().toLowerCase(),out=$('#cres');
+  if(q.length<3){out.innerHTML='';return}
+  const stem=w=>w.replace(/(ing|ies|es|s|ed)$/,''),stop=new Set(['the','and','for','with','city','that','this','about']);
+  const toks=q.split(/[^a-z0-9]+/).filter(w=>w.length>=3&&!stop.has(w)).map(stem);if(!toks.length){out.innerHTML='';return}
+  const hit=t=>toks.every(k=>t.toLowerCase().split(/[^a-z0-9]+/).some(w=>stem(w).startsWith(k)));
+  const ords=ORD.filter(o=>inPer(o[1])&&hit(o[2]));
+  const vts=V.filter(v=>v.first&&hit(v.title+' '+(v.head||'')+' '+(v.topic||'')));
+  const ids=new Set(people());const sc={};
+  ords.forEach(o=>o[3].forEach((i,x)=>{if(!ids.has(i))return;const s=sc[i]??={i,s:0,n:0,lead:0,ex:[]};s.s+=x?1:2;s.n++;if(!x)s.lead++;if(s.ex.length<2)s.ex.push(o)}));
+  vts.forEach(v=>Object.keys(v.v).forEach(k=>{const i=+k;if(ids.has(i)&&yn(v.v[i]))sc[i]??={i,s:0,n:0,lead:0,ex:[]}}));
+  const rk=Object.values(sc).sort((a,b)=>b.s-a.s||a.i-b.i);
+  if(!ords.length&&!vts.length){out.innerHTML=`<p>Nothing matches “${esc(q)}”. Try a shorter word.</p>`;return}
+  out.innerHTML=`<p class="cap">${ords.length} policy order${ords.length===1?'':'s'} and ${vts.length} split vote${vts.length===1?'':'s'} mention this.</p>`+rk.slice(0,9).map(s=>{
+    const my=vts.filter(v=>yn(v.v[s.i])).slice(0,3);
+    return `<div class="card"><div class="body"><h3><button class="lnk" data-p="${s.i}" style="font-weight:700">${esc(P[s.i].name)}</button></h3>
+    <p class="cap" style="margin:2px 0 6px">${s.n?`Sponsored ${s.n} order${s.n===1?'':'s'} on this${s.lead?` (led ${s.lead})`:''}`:'Sponsored none'}</p>
+    ${s.ex.map(o=>`<p style="margin:4px 0;font-size:14px">“${esc(snip(o[2],toks))}” <span class="cap">${o[1].slice(0,4)}</span></p>`).join('')}
+    ${my.length?`<p style="margin:8px 0 0;font-size:14px"><b>On split votes:</b></p>${my.map(v=>`<p class="vb" style="margin:2px 0"><b>${v.v[s.i]==='y'?'Yes':'No'}</b> on ${esc(v.head||v.title.slice(0,90))} <span class="cap">(${v.passed?'passed':'failed'})</span></p>`).join('')}`:''}
+    </div></div>`}).join('');
+}
+function snip(t,toks){const lw=t.toLowerCase();let ix=-1;for(const k of toks){const m=lw.search(new RegExp('\\b'+k.replace(/[^a-z0-9]/g,'')));if(m>=0&&(ix<0||m<ix))ix=m}if(ix<0||t.length<=110)return t.slice(0,110)+(t.length>110?'…':'');let a=Math.max(0,ix-40);if(a){const sp=t.lastIndexOf(' ',a);a=sp>0&&a-sp<15?sp+1:a;}return(a?'…':'')+t.slice(a,a+110)+(a+110<t.length?'…':'')}
+
+// ---------- councillors tab
 function card(v,hi){
   const c=v.cat?C[v.cat]:null,lb={y:'Yes',n:'No',p:'Present',a:'Absent'};
   const ord=Object.keys(v.v).map(Number).sort((a,b)=>'ynpa'.indexOf(v.v[a])-'ynpa'.indexOf(v.v[b]));
-  let tg='';if(hi!==undefined){if(v.decisive.includes(hi))tg+=' <span class="tag d">Decisive</span>';if(v.minority.includes(hi))tg+=' <span class="tag s">Dissent</span>';if(v.brk)tg+=' <span class="tag">Broke with allies</span>'}
-  return `<div class="v"><div class="m">${fd(v.date)} · ${esc(v.topic||(c?c.name:'Other'))}${tg}${v.auto?' <span class="tag au" title="Issue and side drafted automatically; not yet reviewed">Auto</span>':''}</div><h3>${esc(v.head||v.title.slice(0,200))}</h3>${c?`<p>Yes = <span class="${v.yes==='A'?'pa':'pb'}">${esc(v.yes==='A'?c.A:c.B)}</span></p>`:''}<p><b>${v.passed?'Passed':'Failed'}</b> ${esc((v.result.match(/\[[^\]]+\]/)||[''])[0])} · <a href="${esc(v.url)}">${esc(v.item)}</a></p><div class="rc">${ord.map(i=>`<span class="${v.v[i]}${i===hi?' hl':''}">${esc(L(i))} ${lb[v.v[i]]}</span>`).join('')}</div></div>`;
+  let tg='';if(hi!==undefined){if(v.decisive.includes(hi))tg+=' <span class="tag d">Decisive</span>';if(v.minority.includes(hi))tg+=' <span class="tag s">Dissent</span>'}
+  if(v.auto)tg+=' <span class="tag au" title="Sorted automatically; not yet checked">Auto</span>';
+  return `<div class="v"><div class="m">${fd(v.date)} · ${esc(v.topic||(c?c.name:'Procedural / other'))}${tg}</div><h3>${esc(v.head||v.title.slice(0,160))}</h3>${c?`<p>A yes vote = <span class="${v.yes==='A'?'sa':'sb'}">${esc(v.yes==='A'?c.A:c.B)}</span></p>`:''}<p><b>${v.passed?'Passed':'Failed'}</b> ${esc((v.result.match(/\[[^\]]+\]/)||[''])[0])} · <a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.item)}</a></p><div class="rc">${ord.map(i=>`<span class="${v.v[i]}${i===hi?' hl':''}">${esc(L(i))} ${lb[v.v[i]]}</span>`).join('')}</div></div>`;
+}
+function peopleTab(){
+  const ms=matches(),mm=Object.fromEntries(ms.map(o=>[o.i,o]));const nA=CK.filter(k=>st.you[k]!==undefined).length;
+  $('#pnote').innerHTML=nA?`Ranked by how closely their votes match your answers on ${nA} issue${nA>1?'s':''}. Tap a name for details.`:`Set a few sliders on the <button class="lnk" data-tab="issues">Issues</button> tab to see your match with each councillor.`;
+  const ids=people().sort((a,b)=>(mm[b]?.m??-1)-(mm[a]?.m??-1)||L(a).localeCompare(L(b)));
+  $('#people').innerHTML=ids.map((i,x)=>{const p=P[i],m=mm[i];
+    return `<details class="card${m&&x===0?' top':''}" data-pp="${i}" id="c-${i}"><summary><h3>${esc(p.name)}</h3>${m?`<span class="pc">${pct(m.m)}<small>match</small></span>`:''}<span class="sub">${p.current?'On the council':'Former'} · since ${p.first.slice(0,4)}</span>${m?`<span class="mbar"><i style="width:${pct(m.m)}"></i></span>`:''}</summary><div class="body"></div></details>`}).join('');
+}
+function profile(el){
+  const i=+el.dataset.pp,body=el.querySelector('.body');
+  const mine=V.filter(v=>yn(v.v[i]));
+  if(!mine.length){body.innerHTML='<p>No split votes in this period.</p>';return}
+  const maj=mine.filter(v=>(v.v[i]==='y')===v.passed).length/mine.length;
+  const sc=v=>(v.decisive.includes(i)?3:0)+(v.minority.includes(i)?2:0)+(v.cat?1:0);
+  const g=new Set();const sig=mine.filter(v=>sc(v)>=3).sort((a,b)=>sc(b)-sc(a)||b.date.localeCompare(a.date)).filter(v=>!v.group||(!g.has(v.group)&&g.add(v.group))).slice(0,5);
+  const nOrd=ORD.filter(o=>inPer(o[1])&&o[3].includes(i)).length;
+  const anyYou=CK.some(k=>st.you[k]!==undefined);
+  body.innerHTML=`<div class="facts"><div><b>${pct(maj)}</b><span>votes on the winning side</span></div><div><b>${mine.filter(v=>v.decisive.includes(i)).length}</b><span>decisive votes</span></div><div><b>${nOrd}</b><span>policy orders sponsored</span></div></div>
+  <h3>Where they stand</h3><div class="key"><span><i></i>${esc(L(i))}</span>${anyYou?'<span><u></u>You</span>':''}<span class="sa">◀ side A</span><span class="sb">side B ▶</span></div>
+  <div class="pos">${CK.map(k=>{const q=pos[i][k],u=st.you[k];return `<div class="prow"><span>${esc(C[k].name)}</span><span class="pt">${q.p===null?'':`<i style="left:${q.p*100}%" title="${q.a} A, ${q.b} B"></i>`}${u!==undefined?`<u style="left:${u}%"></u>`:''}</span></div>`}).join('')}</div>
+  <h3 style="margin-top:14px">Their most contested votes</h3><p class="cap">Votes they decided, or where they stood almost alone.</p>${sig.map(v=>card(v,i)).join('')||'<p class="cap">None in this period.</p>'}
+  <button class="btn" style="margin-top:10px;width:100%" data-allv="${i}">All ${mine.length} of their split votes</button>`;
 }
 
-function snip(t,toks){const lw=t.toLowerCase();let ix=-1;for(const k of toks){const m=lw.search(new RegExp('\\b'+k.replace(/[^a-z0-9]/g,'')));if(m>=0&&(ix<0||m<ix))ix=m}if(ix<0||t.length<=120)return t.slice(0,120)+(t.length>120?'…':'');const a=Math.max(0,ix-45);return (a?'…':'')+t.slice(a,a+120)+(a+120<t.length?'…':'')}
-function contact(){
-  const q=$('#q2').value.trim().toLowerCase();const out=$('#cres');
-  if(q.length<3){out.innerHTML='';return}
-  const stem=w=>w.replace(/(ing|ies|es|s|ed)$/,'');
-  const stop=new Set(['the','and','for','with','city','that','this','about']);
-  const toks=q.split(/[^a-z0-9]+/).filter(w=>w.length>=3&&!stop.has(w)).map(stem);
-  if(!toks.length){out.innerHTML='';return}
-  const r=range();
-  const hits=ORD.filter(o=>o[1]>=r[2]&&o[1]<=r[3]&&toks.every(t=>o[2].toLowerCase().split(/[^a-z0-9]+/).some(w=>stem(w).startsWith(t))));
-  const sc={};hits.forEach(o=>o[3].forEach((i,x)=>{const s=sc[i]??={i,s:0,n:0,lead:0,ex:[]};s.s+=x?1:2;s.n++;if(!x)s.lead++;if(s.ex.length<3)s.ex.push(o)}));
-  const ids=new Set(st.who==='all'?P.map((_,i)=>i):P.map((_,i)=>i).filter(i=>P[i].current));
-  const rk=Object.values(sc).filter(s=>ids.has(s.i)).sort((a,b)=>b.s-a.s).slice(0,5);
-  out.innerHTML=!hits.length?`<p>No policy orders match “${esc(q)}” in this period.</p>`:`<p class="cap">${hits.length} matching policy order${hits.length>1?'s':''}.</p><div class="scroll"><table><thead><tr><th>Councillor</th><th class="n">Sponsored</th><th class="n">As lead</th><th>Recent examples</th></tr></thead><tbody>${rk.map(s=>`<tr><td><button class="lnk" data-p="${s.i}">${esc(P[s.i].name)}</button></td><td class="n">${s.n}</td><td class="n">${s.lead}</td><td style="font-size:14px">${s.ex.map(o=>`${esc(snip(o[2],toks))} <span class="cap">(${esc(o[0])})</span>`).join('<br>')}</td></tr>`).join('')||'<tr><td colspan="4">No current councillor sponsored these. Try "All who served".</td></tr>'}</tbody></table></div>`;
-}
-
-function opts(el,val){el.innerHTML=P.map((p,i)=>`<option value="${i}"${i===val?' selected':''}>${esc(p.name)}${p.current?'':' (former)'}</option>`).join('')}
-function profile(){
-  const i=st.sel,p=P[i];$('#psel').value=i;
-  const mine=V.filter(v=>yn(v.v[i]));const[a1,a2]=ally[i];
-  mine.forEach(v=>{v.brk=a1!==undefined&&a2!==undefined&&yn(v.v[a1])&&v.v[a1]===v.v[a2]&&v.v[i]!==v.v[a1]});
-  const sc=v=>(v.decisive.includes(i)?3:0)+(v.minority.includes(i)?2:0)+(v.brk?2:0)+(v.cat?1:0);
-  const g=new Set();const sig=mine.filter(v=>sc(v)>=3).sort((a,b)=>sc(b)-sc(a)||b.date.localeCompare(a.date)).filter(v=>!v.group||(!g.has(v.group)&&g.add(v.group))).slice(0,8);
-  const ot=P.map((_,j)=>j).filter(j=>j!==i&&agr[i][j]&&agr[i][j].t>=8).sort((x,y)=>agr[i][y].p-agr[i][x].p);
-  const br=j=>`<div class="bar"><span>${esc(L(j))}</span><span><i style="width:${pct(agr[i][j].p)}"></i></span><span class="n">${pct(agr[i][j].p)}</span></div>`;
-  $('#pbody').innerHTML=!mine.length?'<p>No split votes in this period.</p>':`<div class="prof"><div>
-  <table class="facts"><tbody><tr><td>Served</td><td>${p.first.slice(0,4)}–${p.current?'present':p.lastVote.slice(0,4)}</td></tr><tr><td>Split votes cast</td><td>${mine.length}</td></tr><tr><td>Voted with majority</td><td>${pct(mine.filter(v=>(v.v[i]==='y')===v.passed).length/mine.length)}</td></tr><tr><td>Decisive votes</td><td>${mine.filter(v=>v.decisive.includes(i)).length}</td></tr><tr><td>Dissents</td><td>${mine.filter(v=>v.minority.includes(i)).length}</td></tr><tr><td>Policy orders sponsored</td><td>${ORD.filter(o=>inPer(o[1])&&o[3].includes(i)).length}</td></tr></tbody></table>
-  <h3 style="margin:18px 0 4px;font-size:16px">Position by issue</h3><p class="cap" style="margin:0 0 4px">Tap an issue to see what each side means.</p><div class="poles cap"><span class="pa">◀ side A</span><span class="pb">side B ▶</span></div>${CK.map(k=>{const q=pos[i][k],na=q.n?Math.round(q.n*(1-q.p)):0,nb=q.n-na;return `<details class="pd"><summary class="pos"><span>${esc(C[k].name)}</span><span class="t">${q.p===null?'':`<i style="left:${q.p*100}%"></i>`}</span><span class="n">${q.n||'–'}</span></summary><div class="pdef"><p><b class="pa">Side A</b> ${esc(C[k].A)}</p><p><b class="pb">Side B</b> ${esc(C[k].B)}</p><p class="cap">${q.n?`${esc(L(i))}: ${na} vote${na===1?'':'s'} with side A, ${nb} with side B.`:'No votes on this issue in this period.'}</p></div></details>`}).join('')}
-  ${ot.length?`<h3 style="margin:18px 0 4px;font-size:16px">Votes most alike</h3>${ot.slice(0,3).map(br).join('')}<h3 style="margin:12px 0 4px;font-size:16px">Least alike</h3>${ot.slice(-3).reverse().map(br).join('')}`:''}
-  </div><div><h3 style="margin:0 0 4px;font-size:16px">Most controversial votes</h3><p class="cap">Decisive votes, dissents and breaks from closest allies${a1!==undefined&&a2!==undefined?` (${esc(L(a1))}, ${esc(L(a2))})`:''}.</p>${sig.map(v=>card(v,i)).join('')||'<p>None in this period.</p>'}</div></div>`;
-}
-function matrix(){
-  const ids=people();const bg=x=>`background:color-mix(in srgb,var(--a) ${Math.round(Math.max(0,(x-.4)/.6)*90)}%,transparent);color:${x>.78?'#fff':'var(--ink)'}`;
-  $('#mx').innerHTML=`<thead><tr><th></th>${ids.map(i=>`<th>${esc(L(i))}</th>`).join('')}</tr></thead><tbody>${ids.map(i=>`<tr><th class="r">${esc(L(i))}</th>${ids.map(j=>{if(i===j)return'<td>–</td>';const a=agr[i][j];return a&&a.t>=5?`<td style="${bg(a.p)}" title="${a.t} shared votes">${Math.round(a.p*100)}</td>`:'<td></td>'}).join('')}</tr>`).join('')}</tbody>`;
+// ---------- votes tab
+function topics(){const m={};V.forEach(v=>{if(!v.topic||!v.first)return;const o=m[v.topic]??={t:v.topic,w:0};const vs=Object.values(v.v),y=vs.filter(x=>x==='y').length,n=vs.filter(x=>x!=='y'&&x!=='a').length;o.w+=Math.max(0,1-(Math.abs(y-n)-1)/7)});return Object.values(m).sort((a,b)=>b.w-a.w).slice(0,8)}
+function votesTab(){
+  $('#topchips').innerHTML=topics().map(o=>`<button data-topic="${esc(o.t)}" aria-pressed="${st.topic===o.t}">${esc(o.t)}</button>`).join('');
+  list();
 }
 function list(){
-  const c=$('#fc').value,t=$('#ft').value,p=$('#fp').value,q=$('#fq').value.trim().toLowerCase(),x=$('#fx').checked;
+  const c=$('#fc').value,p=$('#fp').value,q=$('#fq').value.trim().toLowerCase(),x=$('#fx').checked,t=st.topic;
   const r=V.filter(v=>(!c||(c==='zz'?!v.cat:v.cat===c))&&(!t||v.topic===t)&&(p===''||v.v[+p]!==undefined)&&(!x||v.decisive.length)&&(!q||(v.title+' '+(v.head||'')+' '+v.item+' '+(v.topic||'')).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));
-  $('#fn').textContent=`${r.length} vote${r.length===1?'':'s'}, newest first.`;
+  $('#fn').innerHTML=`${r.length} vote${r.length===1?'':'s'}, newest first.${t?` Showing “${esc(t)}”. <button class="lnk" data-topic="">Clear</button>`:''}`;
   $('#vl').innerHTML=r.slice(0,st.shown).map(v=>card(v,p===''?undefined:+p)).join('')||'<p>No matching votes.</p>';
   $('#vm').hidden=r.length<=st.shown;
 }
-function topicOpts(){const c=$('#fc').value;const cur=$('#ft').value;$('#ft').innerHTML='<option value="">All topics</option>'+Object.keys(TC).filter(t=>!c||TC[t]===c).map(t=>`<option${t===cur?' selected':''}>${esc(t)}</option>`).join('')}
-function all(){compute();kp();ttab();rows();match();profile();matrix();list();contact()}
-function goTopic(t){$('#fc').value=TC[t];topicOpts();$('#ft').value=t;$('#fp').value='';$('#fq').value='';$('#fx').checked=false;st.shown=25;list();$('#votes').scrollIntoView()}
 
-function bind(){
-  document.addEventListener('click',e=>{const tr=e.target.closest('tr[data-topic]');if(tr){goTopic(tr.dataset.topic);return}
-    const b=e.target.closest('button');if(!b)return;
-    if(b.dataset.k){st.ex=false;st.you[b.dataset.k]=b.dataset.v;save();rows();match()}
-    else if(b.dataset.p!==undefined){st.sel=+b.dataset.p;profile();rows();$('#profile').scrollIntoView()}
-    else if(b.dataset.s){$('#q2').value=b.dataset.s;contact()}});
-  document.addEventListener('keydown',e=>{const tr=e.target.closest&&e.target.closest('tr[data-topic]');if(tr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();goTopic(tr.dataset.topic)}});
-  $('#per').onchange=e=>{st.per=e.target.value;st.shown=25;all()};
-  const who=w=>{st.who=w;$('#wCur').setAttribute('aria-pressed',w==='cur');$('#wAll').setAttribute('aria-pressed',w==='all');all()};
-  $('#wCur').onclick=()=>who('cur');$('#wAll').onclick=()=>who('all');
-  $('#tall').onclick=()=>{st.tall=!st.tall;ttab()};
-  $('#clr').onclick=()=>{st.ex=false;st.you={};save();rows();match()};
-  $('#psel').onchange=e=>{st.sel=+e.target.value;profile();rows()};
-  $('#fc').onchange=()=>{topicOpts();st.shown=25;list()};
-  ['#ft','#fp','#fx'].forEach(s=>$(s).addEventListener('change',()=>{st.shown=25;list()}));
-  $('#fq').addEventListener('input',()=>{st.shown=25;list()});
-  $('#q2').addEventListener('input',contact);
-  $('#vm').onclick=()=>{st.shown+=25;list()};
-  let w=0;const ro=new ResizeObserver(()=>{const n=$('#rows').clientWidth;if(n!==w){w=n;const ids=people();CK.forEach(k=>track(k,ids))}});ro.observe($('#rows'));
+// ---------- bar + share
+function bar(){
+  const ms=matches(),nA=CK.filter(k=>st.you[k]!==undefined).length;
+  $('#bar').classList.toggle('on',nA>0);
+  if(nA)$('#bart').innerHTML=ms.length?`Closest: <b>${esc(P[ms[0].i].name)}</b> ${pct(ms[0].m)}<br>${nA} of ${CK.length} issues set`:`${nA} issue set`;
+}
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2200)}
+async function share(){
+  const ms=matches(),url=shareURL();
+  const text=ms.length?`My closest match on the Cambridge City Council is ${P[ms[0].i].name} (${pct(ms[0].m)}). Who's yours?`:'Which Cambridge councillor votes like you?';
+  if(navigator.share){try{await navigator.share({title:document.title,text,url});return}catch(e){if(e.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(text+' '+url);toast('Link copied. Paste it anywhere.')}catch(e){prompt('Copy this link:',url)}
 }
 
+// ---------- tabs
+function tab(t,scroll){
+  st.tab=t;['issues','people','votes'].forEach(x=>{$('#t-'+x).setAttribute('aria-selected',x===t);$('#p-'+x).hidden=x!==t});
+  if(t==='people')peopleTab();if(t==='votes')votesTab();if(t==='issues')CK.forEach(dots);
+  if(scroll!==false)window.scrollTo({top:$('nav').offsetTop,behavior:'instant'});
+}
+function all(){compute();header();issues();if(st.tab==='people')peopleTab();if(st.tab==='votes')votesTab();contact();bar()}
+
+function setYou(k,x){
+  st.you[k]=x;if(st.shared){st.shared=false;$('#shared').hidden=true}save();
+  const r=document.querySelector(`input[data-k="${k}"]`);r.classList.remove('unset');
+  $('#y-'+k).innerHTML='<b>You:</b> '+esc(word(k,x));
+  const row=$('#i-'+k+' .irow');if(!row.querySelector('[data-clear]'))row.querySelector('label').insertAdjacentHTML('afterend',`<button class="lnk" data-clear="${k}">Clear</button>`);
+  bar();history.replaceState(null,'','#a='+enc());
+}
+function bind(){
+  document.addEventListener('input',e=>{const r=e.target;if(r.matches('input[type=range][data-k]'))setYou(r.dataset.k,+r.value)});
+  // a tap on an unset slider at its current spot fires no input event; treat pointerup as setting it
+  document.addEventListener('pointerup',e=>{const r=e.target;if(r.matches&&r.matches('input[type=range].unset'))setYou(r.dataset.k,+r.value)});
+  document.addEventListener('change',e=>{const t=e.target;
+    if(t.dataset.show){st.show[t.dataset.show]=t.checked;dots(t.dataset.show)}});
+  document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.clear!==undefined){const k=b.dataset.clear;delete st.you[k];save();history.replaceState(null,'',enc()?'#a='+enc():location.pathname);const r=document.querySelector(`input[data-k="${k}"]`);r.value=50;r.classList.add('unset');$('#y-'+k).innerHTML='<span class="cap">Not set. Drag or tap the line.</span>';b.remove();bar()}
+    else if(b.dataset.votes){$('#fc').value=b.dataset.votes;st.topic='';$('#fp').value='';st.shown=20;tab('votes')}
+    else if(b.dataset.p!==undefined){const i=+b.dataset.p;if(!st.former&&!P[i].current){st.former=true;$('#former').checked=true}tab('people');const el=$('#c-'+i);if(el){el.open=true;el.scrollIntoView({block:'start'})}}
+    else if(b.dataset.allv!==undefined){$('#fp').value=b.dataset.allv;$('#fc').value='';st.topic='';st.shown=20;tab('votes')}
+    else if(b.dataset.topic!==undefined){st.topic=st.topic===b.dataset.topic?'':b.dataset.topic;if(st.topic)$('#fc').value='';st.shown=20;votesTab()}
+    else if(b.dataset.s){$('#q2').value=b.dataset.s;contact()}
+    else if(b.dataset.tab){tab(b.dataset.tab)}
+  });
+  document.addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.pp!==undefined&&d.open)profile(d)},true);
+  ['issues','people','votes'].forEach(t=>$('#t-'+t).onclick=()=>tab(t));
+  $('#per').onchange=e=>{st.per=e.target.value;st.shown=20;all()};
+  $('#former').onchange=e=>{st.former=e.target.checked;all()};
+  ['#fc','#fp','#fx'].forEach(s=>$(s).addEventListener('change',()=>{st.shown=20;if(s==='#fc')st.topic='';list()}));
+  $('#fq').addEventListener('input',()=>{st.shown=20;list()});
+  $('#q2').addEventListener('input',contact);
+  $('#vm').onclick=()=>{st.shown+=20;list()};
+  $('#bshare').onclick=share;$('#bsee').onclick=()=>tab('people');
+  let w=0;new ResizeObserver(()=>{const n=$('main').clientWidth;if(n!==w){w=n;CK.forEach(dots)}}).observe($('main'));
+}
+
+let DATA;
 Promise.all([fetch('data.json').then(r=>r.json()),fetch('orders.json').then(r=>r.json())]).then(([d,o])=>{
-  P=d.people;C=d.cats;if(d.latest)$('#latest').textContent=fd(d.latest);TC=d.topics;CK=Object.keys(C);ORD=o;
+  DATA=d;P=d.people;C=d.cats;TC=d.topics;CK=Object.keys(C);ORD=o;
   ALL=d.votes.map(v=>({...v,v:Object.fromEntries(Object.entries(v.v).map(([k,x])=>[+k,x]))}));
-  if(!Object.keys(st.you).length){st.you={housing:'A1',streets:'A1',policing:'B1'};st.ex=true}
+  const h=readHash();
+  if(h.a){h.a.split('-').forEach(p=>{const[k,x]=p.split('.');if(C[k]&&x!==''&&!isNaN(+x))st.you[k]=Math.max(0,Math.min(100,+x))});
+    let mine={};try{mine=JSON.parse(localStorage.getItem('ccv-you2')||'{}')}catch(e){}
+    st.shared=JSON.stringify(mine)!==JSON.stringify(st.you)&&Object.keys(st.you).length>0;$('#shared').hidden=!st.shared}
+  else{try{st.you=JSON.parse(localStorage.getItem('ccv-you2')||'{}')}catch(e){}}
   $('#per').innerHTML=PER.map(p=>`<option value="${p[0]}">${p[1]}</option>`).join('');
-  $('#fc').innerHTML='<option value="">All issues</option>'+CK.map(k=>`<option value="${k}">${esc(C[k].name)}</option>`).join('')+'<option value="zz">Other / procedural</option>';
+  $('#fc').innerHTML='<option value="">All issues</option>'+CK.map(k=>`<option value="${k}">${esc(C[k].name)}</option>`).join('')+'<option value="zz">Procedural / other</option>';
   $('#fp').innerHTML='<option value="">Anyone</option>'+P.map((p,i)=>`<option value="${i}">${esc(p.name)}</option>`).join('');
-  const cur=P.map((_,i)=>i).filter(i=>P[i].current);st.sel=cur[0];
-  opts($('#psel'),cur[0]);
-  $('#sug').innerHTML=['bike lanes','affordable housing','trees','rats','child care','ShotSpotter','climate','small business'].map(s=>`<button data-s="${s}">${s}</button>`).join('');
-  topicOpts();bind();all();
+  $('#sug').innerHTML=['bike lanes','affordable housing','trees','rats','child care','small business'].map(s=>`<button data-s="${s}">${s}</button>`).join('');
+  bind();all();
+  if(h.tab&&['people','votes'].includes(h.tab))tab(h.tab,false);
 }).catch(e=>{document.querySelector('main').insertAdjacentHTML('afterbegin',`<p>Could not load data: ${esc(e.message)}</p>`)});
 }
 </script>
