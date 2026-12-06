@@ -1,7 +1,7 @@
 import sqlite3, json, re, sys, os, collections, datetime
 BASE=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0,BASE)
-from categories import CATEGORIES, V, TOPIC_OF, TOPICS
+from categories import CATEGORIES, V, TOPIC_OF, TOPICS, SUBDIMS
 # drafts from scripts/categorize.py; hand-reviewed entries in categories.py always win
 AUTO_P=f'{BASE}/data/categories_auto.json'
 AUTO={k:a for k,a in (json.load(open(AUTO_P)).items() if os.path.exists(AUTO_P) else []) if a.get('cat') and k not in V}
@@ -41,7 +41,7 @@ missing=set(V)-used-set(AUTO)
 print('contested',len(out),'categorized',sum(1 for o in out if o['cat']),'keys not found',missing)
 topics={t:V[ks[0]][0] for t,ks in TOPICS.items()}
 for a in AUTO.values(): topics.setdefault(a['topic'],a['cat'])
-json.dump(dict(generated=datetime.date.today().isoformat(),latest=LATEST,people=people,cats=CATEGORIES,topics=topics,votes=out),open(f'{BASE}/dashboard/data.json','w'),separators=(',',':'),ensure_ascii=False)
+json.dump(dict(generated=datetime.date.today().isoformat(),latest=LATEST,people=people,cats=CATEGORIES,subs=SUBDIMS,topics=topics,votes=out),open(f'{BASE}/dashboard/data.json','w'),separators=(',',':'),ensure_ascii=False)
 print(os.path.getsize(f'{BASE}/dashboard/data.json'))
 
 # sponsored policy orders, for "who to contact"

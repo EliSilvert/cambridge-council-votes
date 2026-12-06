@@ -7,7 +7,7 @@
 CATEGORIES = {
  'housing':   dict(name='Housing & zoning', A='More homes: upzone, fund affordable housing, add tenant protections', B='Go slower: limit height and density, preserve neighborhood scale'),
  'streets':   dict(name='Bike lanes & street space', A='Build bike lanes and car-free space on schedule', B='Delay or revise them for parking, traffic and business concerns'),
- 'curb':      dict(name='Driveways & street parking', A='Protect public street parking: turn down private driveways (curb cuts) that remove spaces, and charge more for resident permits', B='Let homeowners cut the curb for private driveways, and keep resident parking cheap and easy'),
+ 'curb':      dict(name='Driveways & street parking', A='Turn down more driveway requests (curb cuts) and charge more for resident parking permits', B='Approve most driveway requests and keep resident parking permits cheap'),
  'policing':  dict(name='Policing & surveillance', A='Restrict police tools, add oversight, fund alternatives', B='Approve police equipment, funding and surveillance tools'),
  'climate':   dict(name='Climate & environment', A='Faster, stricter climate and environmental rules', B='Slower or more flexible timelines'),
  'labor':     dict(name='Labor & schools', A='Council actively backs union and teacher campaigns', B='Council stays out of, or delays, labor stances'),
@@ -308,3 +308,30 @@ REVIEWED_OTHER = {
     'POR 2026-94|2026-05-18',
     'RECON 2026-3|2026-09-14',
 }
+
+
+# Optional second look ("Go deeper") for issues where the votes show two separate debates.
+# Each sub-dimension reuses the issue's votes from the listed topics; side A/B keep the issue's direction.
+SUBDIMS = {
+ 'policing': [
+   dict(key='policing_tools', short='Equipment & surveillance', name='Police equipment & surveillance', topics=['Police equipment & grants', 'Surveillance technology approvals', 'ShotSpotter'],
+        A='Hold back or stop police equipment, surveillance tech and ShotSpotter', B='Approve police equipment, grants and surveillance tools'),
+   dict(key='policing_alt', short='Oversight & alternatives', name='Oversight & alternatives to police', topics=['Police oversight & alternatives'],
+        A='Add oversight and fund non-police responders such as HEART', B='Keep current oversight and how police respond'),
+ ],
+ 'housing': [
+   dict(key='housing_zoning', short='Zoning for more homes', name='Zoning for more homes', topics=['Citywide multifamily zoning', 'Mass Ave & Cambridge St upzoning', 'Parking minimums & historic preservation'],
+        A='Allow more and taller buildings: multifamily citywide, upzone main streets, drop parking minimums', B='Keep current height and density limits and protect older buildings'),
+   dict(key='housing_afford', short='Affordability tools', name='Affordable-housing tools', topics=['Affordable Housing Overlay', 'Housing funding & transfer fee', 'Tenant protections & broker fees'],
+        A='Use the Affordable Housing Overlay, new housing funds such as a transfer fee, and tenant protections', B='Hold back on these particular tools'),
+ ],
+ 'streets': [
+   dict(key='streets_lanes', short='Bike lane projects', name='Bike lane projects & deadlines', topics=['Mass Ave & Porter Sq bike lanes', 'Cycling Safety Ordinance timeline', 'Garden Street', 'Broadway & Huron Ave bike lanes'],
+        A='Build the planned separated bike lanes on the required schedule', B='Delay or rethink specific lanes over parking and traffic'),
+   dict(key='streets_space', short='Car-free & traffic rules', name='Car-free space & traffic rules', topics=['Memorial Drive & Riverbend Park', 'Traffic rules & enforcement'],
+        A='More car-free space and stricter traffic rules (car-free parkways, lower speeds, no turn on red)', B='Keep roads open to cars and current traffic rules'),
+ ],
+}
+for _c, _ds in SUBDIMS.items():
+    for _d in _ds:
+        assert all(V[TOPICS[t][0]][0] == _c for t in _d['topics']), (_c, _d['key'])
