@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Cambridge city councillor votes like you? | Cambridge, MA City Council voting records</title>
+<meta name="description" content="Take a 2-minute quiz on housing, bike lanes, policing and more, and see which Cambridge, MA city councillor's real voting record matches yours. Built from official City Clerk records since 2022.">
+<link rel="canonical" href="https://elisilvert.github.io/cambridge-council-votes/">
+<meta name="google-site-verification" content="0MaIdUS0ljAp-FZd8VibON3MRz1AKLbdUZWvgJk0XwA">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambridge City Council votes">
+<meta property="og:url" content="https://elisilvert.github.io/cambridge-council-votes/">
+<meta property="og:title" content="Which Cambridge councillor votes like you?">
+<meta property="og:description" content="Pick a side on 9 local issues. See who matches, based on real City Council votes since 2022.">
+<meta property="og:image" content="https://elisilvert.github.io/cambridge-council-votes/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' transform='rotate(45 16 16)' fill='%23ffd400' stroke='%23111' stroke-width='2.5'/%3E%3C/svg%3E">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Which Cambridge councillor votes like you?", "url": "https://elisilvert.github.io/cambridge-council-votes/", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "A quiz and voting-record explorer for the Cambridge, Massachusetts City Council, built from official City Clerk records since 2022."}, {"@context": "https://schema.org", "@type": "Dataset", "name": "Cambridge, MA City Council roll-call votes, 2022 to present", "description": "Every recorded City Council vote on policy orders, ordinances, City Manager items and resolutions in Cambridge, Massachusetts since January 2022, with each councillor's vote. Compiled from City Clerk meeting records and updated weekly.", "url": "https://elisilvert.github.io/cambridge-council-votes/", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "isAccessibleForFree": true, "spatialCoverage": "Cambridge, Massachusetts", "temporalCoverage": "2022-01-01/..", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://elisilvert.github.io/cambridge-council-votes/data/votes.csv"}, {"@type": "DataDownload", "encodingFormat": "application/vnd.sqlite3", "contentUrl": "https://elisilvert.github.io/cambridge-council-votes/data/cambridge_council_votes.sqlite"}]}]</script>
+<script src="analytics.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE plain, friendly, few words; facts over adjectives
+   IDEA a quiz that is really a voting record: you first, councillors on request
+   COLOUR white/black; side A navy, side B ochre; yellow = you
+   TYPE Public Sans
+   LAYOUT one 680px column, phone first, three tabs, sticky result bar */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#111,#e9eaec);--mut:light-dark(#5f6368,#9aa0a6);--ln:light-dark(#dadce0,#33363b);--pl:light-dark(#f4f5f6,#1c1f23);--a:light-dark(#1f4e8c,#7aa7e6);--b:light-dark(#a8661c,#e0a256);--you:#ffd400}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:hidden;padding-bottom:84px}
+.w{max-width:680px;margin:0 auto;padding:0 16px}
+header{padding:36px 0 20px}
+h1{font-size:clamp(30px,8vw,44px);line-height:1.05;margin:0 0 12px;font-weight:800;letter-spacing:-.02em}
+.lead{font-size:18px;margin:0 0 8px}
+.src{font-size:14px;color:var(--mut);margin:0}
+h2{font-size:22px;margin:0 0 4px;line-height:1.2}
+h3{font-size:17px;margin:0 0 2px;line-height:1.3}
+.cap{font-size:14px;color:var(--mut);margin:0 0 10px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+.tabs{display:flex}
+.tabs button{flex:1;font:inherit;font-weight:700;font-size:16px;padding:14px 4px 12px;border:0;border-bottom:3px solid transparent;background:none;color:var(--mut);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.opts{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;color:var(--mut);padding:10px 0}
+select,input,button{font:inherit;color:var(--ink)}
+select,input[type=search]{font-size:16px;min-height:42px;padding:6px 10px;border:1px solid var(--ln);border-radius:6px;background:var(--bg);max-width:100%}
+.opts select{min-height:36px;font-size:14px;padding:4px 8px}
+label.ck{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+label.ck input{width:18px;height:18px;margin:0}
+.btn{min-height:44px;padding:8px 16px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);cursor:pointer;font-weight:600}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.lnk{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:inherit}
+a{color:inherit;text-underline-offset:3px}
+[hidden]{display:none!important}
+.panel{padding-bottom:24px}
+
+/* issue cards */
+.issue{border-top:1px solid var(--ln);padding:22px 0}
+.issue .n{font-size:13px;color:var(--mut)}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px;font-size:14px;line-height:1.35}
+.sides div:last-child{text-align:right}
+.sa{color:var(--a)}.sb{color:var(--b)}
+.sides b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.scale{position:relative}
+.dots{position:relative;height:0;transition:height .2s}
+.dot{position:absolute;transform:translate(-50%,0);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:700;background:var(--bg);border:2px solid var(--ink);color:var(--ink);padding:0;cursor:pointer}
+.dot.few{border-style:dashed}
+input[type=range]{-webkit-appearance:none;appearance:none;width:calc(100% + 26px);margin:6px -13px 0;height:44px;background:transparent;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--ln) 50%,var(--b))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--ln) 50%,var(--b))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:4px;transform:rotate(45deg);background:var(--you);border:2px solid #111}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:4px;transform:rotate(45deg);background:var(--you);border:2px solid #111}
+input[type=range].unset::-webkit-slider-thumb{background:var(--bg);border:2px dashed var(--mut)}
+input[type=range].unset::-moz-range-thumb{background:var(--bg);border:2px dashed var(--mut)}
+input[type=range].unset::-webkit-slider-runnable-track{opacity:.45}
+input[type=range]:focus-visible{outline:3px solid var(--you);outline-offset:2px}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:-4px}
+.yv{font-size:14px;margin:6px 0 0;min-height:21px}
+.yv b{font-weight:700}
+.irow{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:14px}
+.who{margin-top:10px;font-size:14px}
+.who ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:2px}
+.who li{display:flex;justify-content:space-between;gap:10px}
+
+/* match + cards */
+.card{border:1px solid var(--ln);border-radius:8px;margin:10px 0;overflow:hidden}
+.card>summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+.card>summary::-webkit-details-marker{display:none}
+.card>summary .sub{grid-column:1;font-size:13px;color:var(--mut)}
+.card>summary .pc{grid-row:1/3;grid-column:2;text-align:right;font-weight:800;font-size:24px;line-height:1}
+.card>summary .pc small{display:block;font-size:11px;font-weight:400;color:var(--mut)}
+.card[open]>summary{border-bottom:1px solid var(--ln)}
+.card .body{padding:14px 16px}
+.mbar{height:6px;background:var(--pl);border-radius:3px;grid-column:1;margin-top:6px}
+.mbar i{display:block;height:100%;background:var(--ink);border-radius:3px}
+.card.top .mbar i{background:var(--you)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+.facts div{background:var(--pl);border-radius:6px;padding:8px}
+.facts b{display:block;font-size:20px;line-height:1.1}
+.facts span{font-size:12px;color:var(--mut)}
+.pos{margin:4px 0 10px}
+.prow{display:grid;grid-template-columns:9em 1fr;gap:10px;align-items:center;font-size:13px;margin:7px 0}
+.pt{position:relative;height:16px}
+.pt::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:linear-gradient(90deg,var(--a),var(--ln) 50%,var(--b))}
+.pt i{position:absolute;top:1px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--ink)}
+.pt u{position:absolute;top:2px;width:11px;height:11px;margin-left:-5.5px;transform:rotate(45deg);background:var(--you);border:1.5px solid #111}
+.key{font-size:12px;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ink);vertical-align:-1px;margin-right:4px}
+.key u{display:inline-block;width:9px;height:9px;transform:rotate(45deg);background:var(--you);border:1px solid #111;margin-right:5px}
+
+/* votes */
+.v{padding:14px 0;border-top:1px solid var(--ln)}
+.v .m{font-size:13px;color:var(--mut)}
+.v h3{margin:3px 0}
+.v p{margin:3px 0;font-size:14px}
+.tag{font-size:11px;font-weight:700;padding:1px 6px;border:1px solid var(--ink);border-radius:3px;white-space:nowrap}
+.tag.d{background:var(--you);border-color:var(--you);color:#111}.tag.s{background:var(--ink);color:var(--bg)}.tag.au{border-style:dashed;color:var(--mut);border-color:var(--mut)}
+.rc{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.rc span{font-size:12px;padding:2px 6px;border:1px solid var(--ln);border-radius:3px;white-space:nowrap}
+.rc .n{background:var(--ink);color:var(--bg);border-color:var(--ink)}.rc .p{border-style:dashed}.rc .a{color:var(--mut);border-color:transparent}.rc .hl{outline:2px solid var(--you)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips button{min-height:36px;padding:4px 12px;border:1px solid var(--ln);background:var(--bg);border-radius:18px;cursor:pointer;font-size:14px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.filters .full{grid-column:1/-1}
+.filters label{font-size:13px;color:var(--mut);display:grid;gap:2px}
+.more{margin-top:12px;width:100%}
+.vb{font-size:13px}.vb .y{color:var(--a);font-weight:700}.vb .no{color:var(--b);font-weight:700}
+
+/* sticky bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ink);color:var(--bg);transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}
+.bar .w{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.bar .t{flex:1;font-size:14px;line-height:1.3}
+.bar .t b{font-size:16px}
+.bar button{min-height:42px;padding:6px 12px;border-radius:6px;border:1px solid var(--bg);background:transparent;color:var(--bg);font-weight:700;cursor:pointer;white-space:nowrap}
+.bar button.y{background:var(--you);color:#111;border-color:var(--you)}
+.banner{background:var(--you);color:#111;padding:10px 16px;font-size:14px;text-align:center}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font-size:14px;z-index:7}
+/* progress, result, heatmap */
+.prog{height:8px;background:var(--pl);border-radius:4px;margin-top:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--you)}
+.prog.light{background:rgba(255,255,255,.25);height:5px;margin-top:5px}
+.res .big{font-size:28px;font-weight:800;margin:4px 0;line-height:1.15}.res .big span{color:var(--mut);font-weight:700}
+.hm{border-collapse:collapse;width:100%;table-layout:fixed;font-size:12px;font-variant-numeric:tabular-nums}
+.hm th{font-weight:600;color:var(--mut);padding:3px 0;text-align:center;font-size:11px}.hm th.r{text-align:right;padding-right:6px;width:6.4em;line-height:1.15;overflow-wrap:anywhere}
+.hm td{text-align:center;padding:0;height:30px;border:1px solid var(--bg)}.hm td.me{background:var(--pl)}
+/* go deeper */
+.deep{margin-top:14px;border:1px solid var(--ln);border-radius:8px;padding:0 14px}
+.deep>summary{cursor:pointer;font-weight:700;padding:12px 0;font-size:15px}
+.deep .sub{border-top:1px solid var(--ln);padding:14px 0}
+.prow.sub span:first-child{color:var(--mut);padding-left:8px;font-size:12px}
+footer{border-top:1px solid var(--ln);padding:20px 0 30px;font-size:14px;color:var(--mut)}
+footer ul{padding-left:18px;margin:6px 0}footer li{margin:4px 0}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--you);outline-offset:2px}
+@media(max-width:420px){.sides{gap:10px;font-size:13px}.facts b{font-size:18px}.prow{grid-template-columns:8.3em 1fr}}
+</style>
+</head>
+<body>
+<div class="banner" id="shared" hidden>You're looking at someone's shared answers. Move any slider to make them your own.</div>
+<header class="w">
+<h1>Which Cambridge councillor votes like you?</h1>
+<p class="lead" id="lead">Pick a side on a few local issues. See which councillor's real voting record is closest to yours.</p>
+<p class="src" id="srcline"></p>
+<noscript><p>This page needs JavaScript for the quiz. You can still read each councillor's voting record: see the links at the bottom of the page, or <a href="data/votes.csv">download the data</a>.</p></noscript>
+</header>
+<nav><div class="w tabs" role="tablist">
+<button role="tab" id="t-issues" aria-selected="true" aria-controls="p-issues">Issues</button>
+<button role="tab" id="t-people" aria-selected="false" aria-controls="p-people">Councillors</button>
+<button role="tab" id="t-votes" aria-selected="false" aria-controls="p-votes">Votes</button>
+</div></nav>
+<main class="w">
+<div class="opts"><label>Votes from <select id="per"></select></label><label class="ck"><input type="checkbox" id="former"> Include former councillors</label></div>
+
+<section class="panel" id="p-issues" role="tabpanel" aria-labelledby="t-issues">
+<p class="cap">Slide to where you stand. Skip any issue you don't care about. Councillors stay hidden unless you tap "Show councillors", so they don't sway you.</p>
+<div id="issues"></div>
+<div class="issue res" id="result"></div>
+<div class="issue" id="find">
+<h2>Something else on your mind?</h2>
+<p class="cap">Type any topic. See who has pushed for it and how they voted.</p>
+<input type="search" id="q2" placeholder="e.g. trees, rats, child care" style="width:100%">
+<div class="chips" id="sug"></div>
+<div id="cres"></div>
+</div>
+</section>
+
+<section class="panel" id="p-people" role="tabpanel" aria-labelledby="t-people" hidden>
+<p class="cap" id="pnote"></p>
+<div id="people"></div>
+<div class="issue"><h2>Who votes together</h2><p class="cap">How often each pair voted the same way on split votes. Darker = more often. Blank = fewer than 5 shared votes.</p><div id="heat"></div></div>
+</section>
+
+<section class="panel" id="p-votes" role="tabpanel" aria-labelledby="t-votes" hidden>
+<p class="cap">Every vote where councillors disagreed. Most debated:</p>
+<div class="chips" id="topchips"></div>
+<div class="filters">
+<label>Issue<select id="fc"></select></label>
+<label>Councillor<select id="fp"></select></label>
+<label class="full">Search<input type="search" id="fq" placeholder="Words in the title"></label>
+<label class="ck full" style="color:var(--ink);font-size:14px"><input type="checkbox" id="fx"> Close votes only (decided by one vote)</label>
+</div>
+<p class="cap" id="fn"></p>
+<div id="vl"></div><button class="btn more" id="vm" hidden>Show more</button>
+</section>
+</main>
+<footer class="w">
+<p style="margin:0 0 14px"><b style="color:var(--ink)">About</b><br>An independent, nonpartisan project. Not affiliated with the City of Cambridge, any councillor, or any campaign. Spot a mistake or a label that seems unfair? <a href="https://github.com/EliSilvert/cambridge-council-votes/issues/new?title=Correction%3A+&labels=correction">Report it</a> and it will be reviewed.</p>
+<b style="color:var(--ink)">How this works</b>
+<ul>
+<li>Source: official City Clerk meeting records, Jan 2022 on. Every vote links to its record. Updated weekly.</li>
+<li>Only "split" votes count: votes where at least one councillor voted no or present. Unanimous votes say nothing about differences.</li>
+<li>Each split vote was read and assigned an issue and the side a yes vote supported. Procedural votes are left out. <span class="tag au">Auto</span> marks new votes sorted by an AI model (Claude) and not yet checked by a person.</li>
+<li>A councillor's position on an issue is the share of their votes on each side. Your match is how close your sliders are to those positions, averaged over the issues you set.</li>
+<li>"Go deeper" splits three issues (policing, housing, bike lanes) into two parts each, by grouping their votes by topic. Those groupings are our judgment, based on where councillors' votes diverge.</li>
+<li>"Something else on your mind?" uses policy orders councillors sponsored. The first-listed sponsor counts double.</li>
+<li>Labels: <span class="tag d">Decisive</span> on the winning side of a vote decided by one. <span class="tag s">Dissent</span> one of one or two against a big majority.</li>
+<li>Each councillor's full record: <span id="plinks"></span></li>
+<li>Data: <a href="data/cambridge_council_votes.sqlite">SQLite</a> · <a href="data/votes.csv">votes.csv</a> · <a href="https://github.com/EliSilvert/cambridge-council-votes">code &amp; method</a></li>
+</ul>
+</footer>
+<div class="bar" id="bar"><div class="w"><div class="t" id="bart"></div><button id="bnext">Next issue</button><button id="bsee">All matches</button><button class="y" id="bshare">Share</button></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fd=d=>{const[y,m,x]=d.split('-').map(Number);return new Date(y,m-1,x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})};
+const PER=[['all','All years','2022-01-01','2099-12-31'],['t26','2026–27 term','2026-01-01','2027-12-31'],['t24','2024–25 term','2024-01-01','2025-12-31'],['t22','2022–23 term','2022-01-01','2023-12-31']];
+let P,C,TC,ALL,ORD,CK,V,pos,DEF,SUBS,ALLK;
+const st={per:'all',former:false,you:{},skip:{},shared:false,show:{},shown:20,tab:'issues',topic:''};
+const ini=n=>{const w=n.split(' ');return w[0][0]+w[w.length-1][0]};
+const L=i=>P[i].last;
+const yn=x=>x==='y'||x==='n';
+const pct=x=>Math.round(x*100)+'%';
+const range=()=>PER.find(p=>p[0]===st.per);
+const inPer=d=>{const r=range();return d>=r[2]&&d<=r[3]};
+
+// ---------- state <-> storage / link
+function enc(){return ALLK.map(k=>st.you[k]!==undefined?k+'.'+st.you[k]:st.skip[k]?k+'.s':'').filter(Boolean).join('-')}
+function save(){try{localStorage.setItem('ccv-you3',JSON.stringify({y:st.you,s:st.skip}))}catch(e){}history.replaceState(null,'',enc()?'#a='+enc():location.pathname)}
+const subSet=k=>(SUBS[k]||[]).filter(s=>st.you[s]!==undefined);
+const answered=k=>st.you[k]!==undefined||subSet(k).length>0;
+const nAns=()=>CK.filter(answered).length;
+const nDone=()=>CK.filter(k=>answered(k)||st.skip[k]).length;
+const complete=()=>nAns()>0&&nDone()===CK.length;
+function readHash(){const h=new URLSearchParams(location.hash.slice(1));return{a:h.get('a'),tab:h.get('tab')}}
+function shareURL(){return location.origin+location.pathname+'#a='+enc()}
+
+function people(){const act=new Set();V.forEach(v=>Object.keys(v.v).forEach(k=>act.add(+k)));return P.map((_,i)=>i).filter(i=>act.has(i)&&(st.former||P[i].current))}
+function compute(){
+  V=ALL.filter(v=>inPer(v.date));
+  const seen=new Set();V.forEach(v=>{v.first=!v.group||!seen.has(v.group);if(v.group)seen.add(v.group);v.sc=!!v.cat&&v.first});
+  pos=P.map((_,i)=>{const o={};ALLK.forEach(k=>{const tp=DEF[k].topics;let a=0,b=0;V.forEach(v=>{if(!v.sc||!(tp?tp.includes(v.topic):v.cat===k)||!yn(v.v[i]))return;((v.v[i]==='y')===(v.yes==='A'))?a++:b++});o[k]={n:a+b,a,b,p:a+b?b/(a+b):null}});return o});
+}
+function matches(){
+  const ks=CK.filter(answered);if(!ks.length)return[];
+  // an issue counts once; if "Go deeper" answers exist they replace the main answer for that issue
+  const sim=(i,k)=>{const q=pos[i][k];return q.p===null?null:1-Math.abs(st.you[k]/100-q.p)};
+  return people().map(i=>{let s=0,w=0;ks.forEach(k=>{const sub=subSet(k);let x=null;
+    if(sub.length){const xs=sub.map(t=>sim(i,t)).filter(z=>z!==null);if(xs.length)x=xs.reduce((a,b)=>a+b,0)/xs.length}
+    else x=sim(i,k);
+    if(x!==null){s+=x;w++}});return{i,m:w?s/w:null,w}}).filter(o=>o.m!==null).sort((a,b)=>b.m-a.m);
+}
+const word=(k,x)=>{const c=DEF[k];if(x===undefined)return'';const s=x<50?c.A:c.B,d=Math.abs(x-50);return d<8?'Somewhere in the middle':`${d>32?'Strongly':d>18?'Mostly':'Slightly'}: ${s.charAt(0).toLowerCase()+s.slice(1)}`};
+
+// ---------- header
+function header(){
+  const sc=V.filter(v=>v.sc),ty={};sc.forEach(v=>{const t=v.type.toLowerCase();ty[t]=(ty[t]||0)+1});
+  const T=[['policy order','policy orders'],['ordinance','ordinances'],['application/petition','zoning petitions'],['city manager agenda item','City Manager items'],['resolution','resolutions']].filter(([t])=>ty[t]).map(([,l])=>l);
+  const y0=sc.length?sc[0].date.slice(0,4):'2022';
+  $('#lead').innerHTML=`Pick a side on ${CK.length} local issues. We compare you with how each councillor voted on <b>${sc.length} contested council votes</b> since ${y0}. The votes come from the City Clerk's official meeting records and include ${T.slice(0,-1).join(', ')}${T.length>1?' and ':''}${T[T.length-1]||''}.`;
+  $('#srcline').textContent=DATA.latest?`Includes meetings through ${fd(DATA.latest)}.`:'';
+}
+
+// ---------- issues tab
+function issues(){
+  $('#issues').innerHTML=CK.map(k=>{const c=C[k],n=V.filter(v=>v.sc&&v.cat===k).length,tops=Object.keys(TC).filter(t=>TC[t]===k&&V.some(v=>v.sc&&v.topic===t)).slice(0,4);
+  const u=st.you[k];
+  return `<div class="issue" id="i-${k}"><h2>${esc(c.name)}</h2><div class="n">${n} vote${n===1?'':'s'}${tops.length?' · '+esc(tops.join(', ')):''}</div>
+  ${slider(k)}
+  ${SUBS[k]?`<details class="deep"${subSet(k).length?' open':''}><summary>Go deeper: this is really two debates</summary><p class="cap" style="margin-top:8px">The votes show some councillors take one side on one part and the other side on the other. Set either or both. They replace your answer above for this issue.</p>${SUBS[k].map(t=>`<div class="sub"><h3>${esc(DEF[t].name)}</h3><div class="n">${V.filter(v=>v.sc&&DEF[t].topics.includes(v.topic)).length} votes · ${esc(DEF[t].topics.join(', '))}</div>${slider(t)}</div>`).join('')}</details>`:''}
+  </div>`}).join('');
+  ALLK.forEach(dots);result();
+}
+function slider(k){const c=DEF[k],u=st.you[k],sub=!!c.parent;
+  return `<div class="sides"><div class="sa"><b>Side A</b>${esc(c.A)}</div><div class="sb"><b>Side B</b>${esc(c.B)}</div></div>
+  <div class="scale"><div class="dots" id="d-${k}"></div></div>
+  <input type="range" min="0" max="100" step="1" value="${u??50}" class="${u===undefined?'unset':''}" data-k="${k}" aria-label="Where you stand on ${esc(c.name)}: 0 is side A, 100 is side B">
+  <div class="ends"><span>◀ Side A</span><span>Side B ▶</span></div>
+  <p class="yv" id="y-${k}">${status(k)}</p>
+  <div class="irow"><label class="ck"><input type="checkbox" data-show="${k}" ${st.show[k]?'checked':''}> Show councillors</label>${sub?'':`<button class="lnk" data-votes="${k}">See the votes</button>`}</div>
+  <div class="who" id="w-${k}"></div>`}
+function status(k){const u=st.you[k];
+  if(DEF[k].parent)return u!==undefined?`<b>You:</b> ${esc(word(k,u))} <button class="lnk cap" data-clear="${k}">Clear</button>`:'<span class="cap">Optional. Drag or tap the line.</span>';
+  if(subSet(k).length)return `<span class="cap">Using your detailed answers below.</span>${u!==undefined?` <button class="lnk cap" data-clear="${k}">Clear this one</button>`:''}`;
+  if(u!==undefined)return `<b>You:</b> ${esc(word(k,u))} <button class="lnk cap" data-clear="${k}">Clear</button>`;
+  if(st.skip[k])return `<span class="cap">Skipped.</span> <button class="lnk cap" data-unskip="${k}">Undo</button>`;
+  return `<span class="cap">Drag or tap the line, or</span> <button class="lnk cap" data-skip="${k}">skip this one</button>`}
+function refresh(k){const r=document.querySelector(`input[data-k="${k}"]`);if(st.you[k]===undefined){r.value=50;r.classList.add('unset')}else r.classList.remove('unset');$('#y-'+k).innerHTML=status(k);const pa=DEF[k].parent;if(pa)$('#y-'+pa).innerHTML=status(pa);bar();result()}
+function result(){const el=$('#result');if(!el)return;const left=CK.length-nDone();
+  if(!complete()){el.innerHTML=`<h2>Your results</h2><p class="cap">${left} issue${left===1?'':'s'} to go. Set or skip each one to see which councillor votes most like you.</p><div class="prog"><i style="width:${nDone()/CK.length*100}%"></i></div>`;return}
+  const ms=matches();el.innerHTML=`<h2>Your closest match</h2>${ms.length?`<p class="big">${esc(P[ms[0].i].name)} <span>${pct(ms[0].m)}</span></p>${ms.slice(1,3).map(o=>`<p class="cap" style="margin:2px 0">Then ${esc(P[o.i].name)}, ${pct(o.m)}</p>`).join('')}<p class="cap" style="margin-top:6px">Based on the ${nAns()} issue${nAns()===1?'':'s'} you set.</p><div class="irow"><button class="btn pri" data-tab="people">See all councillors</button><button class="btn" data-share="1">Share my results</button></div>`:'<p class="cap">No councillor voted on the issues you set in this period.</p>'}`}
+function dots(k){
+  const el=$('#d-'+k),w=$('#w-'+k);if(!el)return;
+  if(!st.show[k]){el.innerHTML='';el.style.height='0';w.innerHTML='';return}
+  const W=el.clientWidth||300,ids=people().filter(i=>pos[i][k].p!==null);
+  const it=ids.map(i=>({i,x:pos[i][k].p*W})).sort((a,b)=>a.x-b.x),ln=[];
+  it.forEach(o=>{let l=0;while(ln[l]!==undefined&&o.x-ln[l]<30)l++;ln[l]=o.x;o.l=l});
+  el.style.height=(Math.max(1,ln.length)*30+6)+'px';
+  el.innerHTML=it.map(o=>{const q=pos[o.i][k];return `<button class="dot${q.n<3?' few':''}" style="left:${o.x}px;bottom:${o.l*30}px" data-p="${o.i}" title="${esc(P[o.i].name)}: ${q.a} side A, ${q.b} side B">${esc(ini(P[o.i].name))}</button>`}).join('')||'';
+  w.innerHTML=ids.length?`<ul>${ids.sort((x,y)=>pos[x][k].p-pos[y][k].p).map(i=>{const q=pos[i][k];return `<li><button class="lnk" data-p="${i}">${esc(P[i].name)}</button><span class="vb"><span class="y">${q.a} A</span> · <span class="no">${q.b} B</span></span></li>`}).join('')}</ul><p class="cap" style="margin:6px 0 0">Votes on each side. Dashed circle = fewer than 3 votes.</p>`:'<p class="cap">No votes on this issue in this period.</p>';
+}
+
+// ---------- topic search
+function contact(){
+  const q=$('#q2').value.trim().toLowerCase(),out=$('#cres');
+  if(q.length<3){out.innerHTML='';return}
+  const stem=w=>w.replace(/(ing|ies|es|s|ed)$/,''),stop=new Set(['the','and','for','with','city','that','this','about']);
+  const toks=q.split(/[^a-z0-9]+/).filter(w=>w.length>=3&&!stop.has(w)).map(stem);if(!toks.length){out.innerHTML='';return}
+  const hit=t=>toks.every(k=>t.toLowerCase().split(/[^a-z0-9]+/).some(w=>stem(w).startsWith(k)));
+  const ords=ORD.filter(o=>inPer(o[1])&&hit(o[2]));
+  const vts=V.filter(v=>v.first&&hit(v.title+' '+(v.head||'')+' '+(v.topic||'')));
+  const ids=new Set(people());const sc={};
+  ords.forEach(o=>o[3].forEach((i,x)=>{if(!ids.has(i))return;const s=sc[i]??={i,s:0,n:0,lead:0,ex:[]};s.s+=x?1:2;s.n++;if(!x)s.lead++;if(s.ex.length<2)s.ex.push(o)}));
+  vts.forEach(v=>Object.keys(v.v).forEach(k=>{const i=+k;if(ids.has(i)&&yn(v.v[i]))sc[i]??={i,s:0,n:0,lead:0,ex:[]}}));
+  const rk=Object.values(sc).sort((a,b)=>b.s-a.s||a.i-b.i);
+  if(!ords.length&&!vts.length){out.innerHTML=`<p>Nothing matches “${esc(q)}”. Try a shorter word.</p>`;return}
+  out.innerHTML=`<p class="cap">${ords.length} policy order${ords.length===1?'':'s'} and ${vts.length} split vote${vts.length===1?'':'s'} mention this.</p>`+rk.slice(0,9).map(s=>{
+    const my=vts.filter(v=>yn(v.v[s.i])).slice(0,3);
+    return `<div class="card"><div class="body"><h3><button class="lnk" data-p="${s.i}" style="font-weight:700">${esc(P[s.i].name)}</button></h3>
+    <p class="cap" style="margin:2px 0 6px">${s.n?`Sponsored ${s.n} order${s.n===1?'':'s'} on this${s.lead?` (led ${s.lead})`:''}`:'Sponsored none'}</p>
+    ${s.ex.map(o=>`<p style="margin:4px 0;font-size:14px">“${esc(snip(o[2],toks))}” <span class="cap">${o[1].slice(0,4)}</span></p>`).join('')}
+    ${my.length?`<p style="margin:8px 0 0;font-size:14px"><b>On split votes:</b></p>${my.map(v=>`<p class="vb" style="margin:2px 0"><b>${v.v[s.i]==='y'?'Yes':'No'}</b> on ${esc(v.head||v.title.slice(0,90))} <span class="cap">(${v.passed?'passed':'failed'})</span></p>`).join('')}`:''}
+    </div></div>`}).join('');
+}
+function snip(t,toks){const lw=t.toLowerCase();let ix=-1;for(const k of toks){const m=lw.search(new RegExp('\\b'+k.replace(/[^a-z0-9]/g,'')));if(m>=0&&(ix<0||m<ix))ix=m}if(ix<0||t.length<=110)return t.slice(0,110)+(t.length>110?'…':'');let a=Math.max(0,ix-40);if(a){const sp=t.lastIndexOf(' ',a);a=sp>0&&a-sp<15?sp+1:a;}return(a?'…':'')+t.slice(a,a+110)+(a+110<t.length?'…':'')}
+
+// ---------- councillors tab
+function card(v,hi){
+  const c=v.cat?C[v.cat]:null,lb={y:'Yes',n:'No',p:'Present',a:'Absent'};
+  const ord=Object.keys(v.v).map(Number).sort((a,b)=>'ynpa'.indexOf(v.v[a])-'ynpa'.indexOf(v.v[b]));
+  let tg='';if(hi!==undefined){if(v.decisive.includes(hi))tg+=' <span class="tag d">Decisive</span>';if(v.minority.includes(hi))tg+=' <span class="tag s">Dissent</span>'}
+  if(v.auto)tg+=' <span class="tag au" title="Sorted automatically; not yet checked">Auto</span>';
+  return `<div class="v"><div class="m">${fd(v.date)} · ${esc(v.topic||(c?c.name:'Procedural / other'))}${tg}</div><h3>${esc(v.head||v.title.slice(0,160))}</h3>${c?`<p>A yes vote = <span class="${v.yes==='A'?'sa':'sb'}">${esc(v.yes==='A'?c.A:c.B)}</span></p>`:''}<p><b>${v.passed?'Passed':'Failed'}</b> ${esc((v.result.match(/\[[^\]]+\]/)||[''])[0])} · <a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.item)}</a></p><div class="rc">${ord.map(i=>`<span class="${v.v[i]}${i===hi?' hl':''}">${esc(L(i))} ${lb[v.v[i]]}</span>`).join('')}</div></div>`;
+}
+function peopleTab(){
+  const done=complete(),ms=done?matches():[],mm=Object.fromEntries(ms.map(o=>[o.i,o]));const nA=nAns(),left=CK.length-nDone();
+  $('#pnote').innerHTML=done?`Ranked by how closely their votes match your answers on ${nA} issue${nA>1?'s':''}. Tap a name for details.`:`Finish the <button class="lnk" data-tab="issues">Issues</button> quiz to see your match with each councillor${nDone()?` (${left} to go)`:''}. Tap a name for details.`;
+  heat();
+  const ids=people().sort((a,b)=>(mm[b]?.m??-1)-(mm[a]?.m??-1)||L(a).localeCompare(L(b)));
+  $('#people').innerHTML=ids.map((i,x)=>{const p=P[i],m=mm[i];
+    return `<details class="card${m&&x===0?' top':''}" data-pp="${i}" id="c-${i}"><summary><h3>${esc(p.name)}</h3>${m?`<span class="pc">${pct(m.m)}<small>match</small></span>`:''}<span class="sub">${p.current?'On the council':'Former'} · since ${p.first.slice(0,4)}</span>${m?`<span class="mbar"><i style="width:${pct(m.m)}"></i></span>`:''}</summary><div class="body"></div></details>`}).join('');
+}
+function heat(){
+  const ids=people().sort((a,b)=>L(a).localeCompare(L(b)));
+  const ag=(i,j)=>{let s=0,t=0;V.forEach(v=>{if(v.first&&yn(v.v[i])&&yn(v.v[j])){t++;if(v.v[i]===v.v[j])s++}});return t>=5?s/t:null};
+  const M=ids.map(i=>ids.map(j=>i===j?null:ag(i,j)));
+  const ab=i=>ini(P[i].name);
+  $('#heat').innerHTML=`<table class="hm"><thead><tr><th class="r"></th>${ids.map(i=>`<th title="${esc(P[i].name)}">${esc(ab(i))}</th>`).join('')}</tr></thead><tbody>${ids.map((i,x)=>`<tr><th class="r">${esc(L(i))}</th>${ids.map((j,y)=>{const a=M[x][y];if(i===j)return'<td class="me"></td>';if(a===null)return'<td></td>';const t=Math.max(0,(a-.3)/.7);return `<td style="background:color-mix(in srgb,var(--ink) ${Math.round(t*85)}%,transparent);color:${t>.55?'var(--bg)':'var(--ink)'}" title="${esc(L(i))} & ${esc(L(j))}: ${pct(a)} the same">${Math.round(a*100)}</td>`}).join('')}</tr>`).join('')}</tbody></table>`;
+}
+function profile(el){
+  const i=+el.dataset.pp,body=el.querySelector('.body');
+  const mine=V.filter(v=>yn(v.v[i]));
+  if(!mine.length){body.innerHTML='<p>No split votes in this period.</p>';return}
+  const maj=mine.filter(v=>(v.v[i]==='y')===v.passed).length/mine.length;
+  const sc=v=>(v.decisive.includes(i)?3:0)+(v.minority.includes(i)?2:0)+(v.cat?1:0);
+  const g=new Set();const sig=mine.filter(v=>sc(v)>=3).sort((a,b)=>sc(b)-sc(a)||b.date.localeCompare(a.date)).filter(v=>!v.group||(!g.has(v.group)&&g.add(v.group))).slice(0,5);
+  const nOrd=ORD.filter(o=>inPer(o[1])&&o[3].includes(i)).length;
+  const anyYou=ALLK.some(k=>st.you[k]!==undefined);
+  body.innerHTML=`<div class="facts"><div><b>${pct(maj)}</b><span>votes on the winning side</span></div><div><b>${mine.filter(v=>v.decisive.includes(i)).length}</b><span>decisive votes</span></div><div><b>${nOrd}</b><span>policy orders sponsored</span></div></div>
+  <h3>Where they stand</h3><div class="key"><span><i></i>${esc(L(i))}</span>${anyYou?'<span><u></u>You</span>':''}<span class="sa">◀ side A</span><span class="sb">side B ▶</span></div>
+  <div class="pos">${CK.map(k=>[k,...(SUBS[k]||[])].map(t=>{const q=pos[i][t],u=st.you[t],sb=!!DEF[t].parent;if(sb&&q.p===null)return'';return `<div class="prow${sb?' sub':''}"><span>${sb?'↳ ':''}${esc(sb?DEF[t].short||DEF[t].name:DEF[t].name)}</span><span class="pt">${q.p===null?'':`<i style="left:${q.p*100}%" title="${q.a} A, ${q.b} B"></i>`}${u!==undefined?`<u style="left:${u}%"></u>`:''}</span></div>`}).join('')).join('')}</div>
+  <h3 style="margin-top:14px">Their most contested votes</h3><p class="cap">Votes they decided, or where they stood almost alone.</p>${sig.map(v=>card(v,i)).join('')||'<p class="cap">None in this period.</p>'}
+  <button class="btn" style="margin-top:10px;width:100%" data-allv="${i}">All ${mine.length} of their split votes</button>
+  <p class="cap" style="margin:10px 0 0;text-align:center"><a href="councillors/${P[i].slug}.html">${esc(P[i].name)}'s full record page</a></p>`;
+}
+
+// ---------- votes tab
+function topics(){const m={};V.forEach(v=>{if(!v.topic||!v.first)return;const o=m[v.topic]??={t:v.topic,w:0};const vs=Object.values(v.v),y=vs.filter(x=>x==='y').length,n=vs.filter(x=>x!=='y'&&x!=='a').length;o.w+=Math.max(0,1-(Math.abs(y-n)-1)/7)});return Object.values(m).sort((a,b)=>b.w-a.w).slice(0,8)}
+function votesTab(){
+  $('#topchips').innerHTML=topics().map(o=>`<button data-topic="${esc(o.t)}" aria-pressed="${st.topic===o.t}">${esc(o.t)}</button>`).join('');
+  list();
+}
+function list(){
+  const c=$('#fc').value,p=$('#fp').value,q=$('#fq').value.trim().toLowerCase(),x=$('#fx').checked,t=st.topic;
+  const r=V.filter(v=>(!c||(c==='zz'?!v.cat:v.cat===c))&&(!t||v.topic===t)&&(p===''||v.v[+p]!==undefined)&&(!x||v.decisive.length)&&(!q||(v.title+' '+(v.head||'')+' '+v.item+' '+(v.topic||'')).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));
+  $('#fn').innerHTML=`${r.length} vote${r.length===1?'':'s'}, newest first.${t?` Showing “${esc(t)}”. <button class="lnk" data-topic="">Clear</button>`:''}`;
+  $('#vl').innerHTML=r.slice(0,st.shown).map(v=>card(v,p===''?undefined:+p)).join('')||'<p>No matching votes.</p>';
+  $('#vm').hidden=r.length<=st.shown;
+}
+
+// ---------- bar + share
+function bar(){
+  const ms=matches(),d=nDone(),done=complete();
+  $('#bar').classList.toggle('on',d>0);$('#bsee').hidden=$('#bshare').hidden=!done;$('#bnext').hidden=done;
+  if(!d)return;
+  $('#bart').innerHTML=done?(ms.length?`Closest: <b>${esc(P[ms[0].i].name)}</b> ${pct(ms[0].m)}`:'Done'):`<b>${Math.round(d/CK.length*100)}% done</b> · ${d} of ${CK.length} issues<div class="prog light"><i style="width:${d/CK.length*100}%"></i></div>`;
+}
+function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.append(d);setTimeout(()=>d.remove(),2200)}
+async function share(){window.track&&track('share',{complete:complete()});
+  const ms=matches(),url=shareURL();
+  const text=complete()&&ms.length?`My closest match on the Cambridge City Council is ${P[ms[0].i].name} (${pct(ms[0].m)}). Who's yours?`:'Which Cambridge councillor votes like you?';
+  if(navigator.share){try{await navigator.share({title:document.title,text,url});return}catch(e){if(e.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(text+' '+url);toast('Link copied. Paste it anywhere.')}catch(e){prompt('Copy this link:',url)}
+}
+
+// ---------- tabs
+function tab(t,scroll){if(t!==st.tab&&window.track)track('tab_view',{tab:t});
+  st.tab=t;['issues','people','votes'].forEach(x=>{$('#t-'+x).setAttribute('aria-selected',x===t);$('#p-'+x).hidden=x!==t});
+  if(t==='people')peopleTab();if(t==='votes')votesTab();if(t==='issues')ALLK.forEach(dots);
+  if(scroll!==false)window.scrollTo({top:$('nav').offsetTop,behavior:'instant'});
+}
+function all(){compute();header();issues();if(st.tab==='people')peopleTab();if(st.tab==='votes')votesTab();contact();bar()}
+
+function setYou(k,x){
+  const was=complete();st.you[k]=x;delete st.skip[DEF[k].parent||k];if(st.shared){st.shared=false;$('#shared').hidden=true}save();refresh(k);
+  if(!was&&complete())(toast('Done! Your closest match is below.'),window.track&&track('quiz_complete',{issues_set:nAns()}));
+}
+function bind(){
+  document.addEventListener('input',e=>{const r=e.target;if(r.matches('input[type=range][data-k]'))setYou(r.dataset.k,+r.value)});
+  // a tap on an unset slider at its current spot fires no input event; treat pointerup as setting it
+  document.addEventListener('pointerup',e=>{const r=e.target;if(r.matches&&r.matches('input[type=range].unset'))setYou(r.dataset.k,+r.value)});
+  document.addEventListener('change',e=>{const t=e.target;
+    if(t.dataset.show){st.show[t.dataset.show]=t.checked;dots(t.dataset.show)}});
+  document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.clear!==undefined){const k=b.dataset.clear;delete st.you[k];save();refresh(k)}
+    else if(b.dataset.skip!==undefined){const k=b.dataset.skip,was=complete();st.skip[k]=1;save();refresh(k);if(!was&&complete())(toast('Done! Your closest match is below.'),window.track&&track('quiz_complete',{issues_set:nAns()}))}
+    else if(b.dataset.unskip!==undefined){const k=b.dataset.unskip;delete st.skip[k];save();refresh(k)}
+    else if(b.dataset.share){share()}
+    else if(b.dataset.votes){$('#fc').value=b.dataset.votes;st.topic='';$('#fp').value='';st.shown=20;tab('votes')}
+    else if(b.dataset.p!==undefined){const i=+b.dataset.p;if(!st.former&&!P[i].current){st.former=true;$('#former').checked=true}tab('people');const el=$('#c-'+i);if(el){el.open=true;el.scrollIntoView({block:'start'})}}
+    else if(b.dataset.allv!==undefined){$('#fp').value=b.dataset.allv;$('#fc').value='';st.topic='';st.shown=20;tab('votes')}
+    else if(b.dataset.topic!==undefined){st.topic=st.topic===b.dataset.topic?'':b.dataset.topic;if(st.topic)$('#fc').value='';st.shown=20;votesTab()}
+    else if(b.dataset.s){$('#q2').value=b.dataset.s;contact()}
+    else if(b.dataset.tab){tab(b.dataset.tab)}
+  });
+  document.addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.pp!==undefined&&d.open)profile(d)},true);
+  ['issues','people','votes'].forEach(t=>$('#t-'+t).onclick=()=>tab(t));
+  $('#per').onchange=e=>{st.per=e.target.value;st.shown=20;all()};
+  $('#former').onchange=e=>{st.former=e.target.checked;all()};
+  ['#fc','#fp','#fx'].forEach(s=>$(s).addEventListener('change',()=>{st.shown=20;if(s==='#fc')st.topic='';list()}));
+  $('#fq').addEventListener('input',()=>{st.shown=20;list()});
+  $('#q2').addEventListener('input',contact);
+  $('#vm').onclick=()=>{st.shown+=20;list()};
+  $('#bshare').onclick=share;
+  $('#bnext').onclick=()=>{tab('issues',false);const k=CK.find(k=>st.you[k]===undefined&&!st.skip[k]);if(k)$('#i-'+k).scrollIntoView({behavior:'smooth',block:'start'})};$('#bsee').onclick=()=>tab('people');
+  let w=0;new ResizeObserver(()=>{const n=$('main').clientWidth;if(n!==w){w=n;ALLK.forEach(dots)}}).observe($('main'));
+}
+
+let DATA;
+Promise.all([fetch('data.json',{cache:'no-cache'}).then(r=>r.json()),fetch('orders.json',{cache:'no-cache'}).then(r=>r.json())]).then(([d,o])=>{
+  DATA=d;P=d.people;C=d.cats;TC=d.topics;CK=Object.keys(C);ORD=o;
+  DEF={};SUBS={};CK.forEach(k=>DEF[k]=C[k]);Object.entries(d.subs||{}).forEach(([k,ds])=>{SUBS[k]=ds.map(x=>x.key);ds.forEach(x=>DEF[x.key]={...x,parent:k})});
+  ALLK=CK.flatMap(k=>[k,...(SUBS[k]||[])]);
+  ALL=d.votes.map(v=>({...v,v:Object.fromEntries(Object.entries(v.v).map(([k,x])=>[+k,x]))}));
+  const h=readHash();
+  let mine={y:{},s:{}};try{mine=JSON.parse(localStorage.getItem('ccv-you3')||'null')||{y:JSON.parse(localStorage.getItem('ccv-you2')||'{}'),s:{}}}catch(e){}
+  if(h.a){h.a.split('-').forEach(p=>{const[k,x]=p.split('.');if(!DEF[k])return;if(x==='s'&&DEF[k].parent)return;if(x==='s')st.skip[k]=1;else if(x!==''&&!isNaN(+x))st.you[k]=Math.max(0,Math.min(100,+x))});
+    st.shared=JSON.stringify(mine.y)!==JSON.stringify(st.you)&&Object.keys(st.you).length>0;$('#shared').hidden=!st.shared}
+  else{st.you=mine.y||{};st.skip=mine.s||{}}
+  $('#per').innerHTML=PER.map(p=>`<option value="${p[0]}">${p[1]}</option>`).join('');
+  $('#fc').innerHTML='<option value="">All issues</option>'+CK.map(k=>`<option value="${k}">${esc(C[k].name)}</option>`).join('')+'<option value="zz">Procedural / other</option>';
+  $('#fp').innerHTML='<option value="">Anyone</option>'+P.map((p,i)=>`<option value="${i}">${esc(p.name)}</option>`).join('');
+  $('#sug').innerHTML=['bike lanes','affordable housing','trees','rats','child care','small business'].map(s=>`<button data-s="${s}">${s}</button>`).join('');
+  $('#plinks').innerHTML=P.filter(p=>p.slug).map(p=>`<a href="councillors/${p.slug}.html">${esc(p.name)}</a>`).join(' · ');
+  bind();all();
+  if(h.tab&&['people','votes'].includes(h.tab))tab(h.tab,false);
+}).catch(e=>{document.querySelector('main').insertAdjacentHTML('afterbegin',`<p>Could not load data: ${esc(e.message)}</p>`)});
+}
+</script>
+</body>
+</html>
