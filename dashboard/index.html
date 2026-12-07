@@ -3,10 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Which Cambridge city councillor votes like you? | Quiz</title>
+<title>Which Cambridge city councillor votes like you? | Cambridge, MA City Council voting records</title>
 <meta name="description" content="Answer a few gut-reaction questions drawn from real Cambridge, MA City Council votes and see which councillor's record matches yours.">
+<link rel="canonical" href="https://elisilvert.github.io/cambridge-council-votes/">
+<meta name="google-site-verification" content="0MaIdUS0ljAp-FZd8VibON3MRz1AKLbdUZWvgJk0XwA">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cambridge City Council votes">
+<meta property="og:url" content="https://elisilvert.github.io/cambridge-council-votes/">
+<meta property="og:title" content="Which Cambridge councillor votes like you?">
+<meta property="og:description" content="Answer a few gut-reaction questions drawn from real City Council votes since 2022. See who matches.">
+<meta property="og:image" content="https://elisilvert.github.io/cambridge-council-votes/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' transform='rotate(45 16 16)' fill='%23ffd400' stroke='%23111' stroke-width='2.5'/%3E%3C/svg%3E">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Which Cambridge councillor votes like you?", "url": "https://elisilvert.github.io/cambridge-council-votes/", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "A quiz and voting-record explorer for the Cambridge, Massachusetts City Council, built from official City Clerk records since 2022."}, {"@context": "https://schema.org", "@type": "Dataset", "name": "Cambridge, MA City Council roll-call votes, 2022 to present", "description": "Every recorded City Council vote on policy orders, ordinances, City Manager items and resolutions in Cambridge, Massachusetts since January 2022, with each councillor's vote. Compiled from City Clerk meeting records and updated weekly.", "url": "https://elisilvert.github.io/cambridge-council-votes/", "license": "https://creativecommons.org/publicdomain/zero/1.0/", "isAccessibleForFree": true, "spatialCoverage": "Cambridge, Massachusetts", "temporalCoverage": "2022-01-01/..", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://elisilvert.github.io/cambridge-council-votes/data/votes.csv"}, {"@type": "DataDownload", "encodingFormat": "application/vnd.sqlite3", "contentUrl": "https://elisilvert.github.io/cambridge-council-votes/data/cambridge_council_votes.sqlite"}]}]</script>
 <script src="analytics.js" defer></script>
+<script>if(/^#(a|tab)=/.test(location.hash))location.replace('explore.html'+location.hash)</script>
 <script src="quiz-data.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -109,7 +120,7 @@ footer{border-top:1px solid var(--ln);margin-top:30px;padding:18px 0 34px;font-s
 <ul>
 <li>You never see how councillors voted until you finish, so your answers are your own.</li>
 <li>Neither statement will be exactly right. Go with your gut.</li>
-<li>Your match is the share of votes a councillor cast on your side, averaged across themes.</li>
+<li>Your match is the share of votes a councillor cast on your side, averaged across themes. Councillors with too few votes on your questions are listed but not ranked.</li>
 <li>Questions are our plain-language reading of each vote. Every result links to the official City Clerk record so you can judge for yourself.</li>
 <li>An independent, nonpartisan project. Not affiliated with the City of Cambridge, any councillor, or any campaign. <a href="https://github.com/EliSilvert/cambridge-council-votes/issues/new?title=Correction%3A+&labels=correction">Report a mistake or unfair wording</a>.</li>
 </ul></div>
@@ -181,7 +192,8 @@ function score(i){const ts=TH.map(t=>t.id).filter(themeAnswered); const per={}; 
   return{i,per,k,n,need:Math.max(1,Math.ceil(ts.length/2)),v:k?sum/k:null}}
 function ranking(){const act=new Set(); Object.values(BY).flat().forEach(v=>Object.keys(v.v).forEach(k=>act.add(+k)));
   const all=P.map((_,i)=>i).filter(i=>act.has(i)&&(st.former||P[i].current)).map(score);
-  return{ok:all.filter(r=>r.v!==null&&r.k>=r.need).sort((a,b)=>b.v-a.v),thin:all.filter(r=>r.v===null||r.k<r.need)}}
+  const top=Math.max(0,...all.map(r=>r.n)), fit=r=>r.v!==null&&r.k>=r.need&&r.n>=top*.4; // a newcomer with a handful of votes is not ranked against a full record
+  return{ok:all.filter(fit).sort((a,b)=>b.v-a.v),thin:all.filter(r=>!fit(r))}}
 
 // ---------- state
 const list=()=>st.mode==='short'?TH:QS;
@@ -233,19 +245,19 @@ function results(fresh){st.i=list().length; save(); show('res');
     <p class="cap" style="margin:8px 0 0">Share of ${esc(P[r.i].last)}'s votes on your side, by theme. <a href="councillors/${P[r.i].slug}.html">Full record</a></p></div></details>`).join('');
   $('#few').textContent=thin.length?`Not ranked, too few votes on these questions to compare fairly: ${thin.map(r=>P[r.i].name).join(', ')}.`:'';
   review()}
-function names(us,pick,want){const m=new Map(); for(const u of us)P.forEach((p,i)=>{if(!st.former&&!p.current)return; const d=side(u,i); if(d)m.set(i,(m.get(i)||[0,0]).map((x,j)=>x+(j===0?1:(d===pick?1:0))))});
-  return [...m].filter(([i,[n,s]])=>want==='with'?s/n>.5:want==='against'?s/n<.5:s/n===.5).map(([i])=>P[i].last).join(', ')||'none'}
+function names(us,pick,want,min=1){const m=new Map(); for(const u of us)P.forEach((p,i)=>{if(!st.former&&!p.current)return; const d=side(u,i); if(d)m.set(i,(m.get(i)||[0,0]).map((x,j)=>x+(j===0?1:(d===pick?1:0))))});
+  return [...m].filter(([i,[n]])=>n>=min).filter(([i,[n,s]])=>want==='with'?s/n>.5:want==='against'?s/n<.5:s/n===.5).map(([i])=>P[i].last).join(', ')||'none'}
 function voteBox(u,pick){const v=u.votes[0], n=u.votes.length;
   return`<div class="vote"><div class="h">${esc(v.head)}${n>1?` <span class="m">(${n} votes taken together)</span>`:''}</div><div class="m">${fd(v.date)} · ${esc(v.result)} · <a href="${esc(v.url)}" target="_blank" rel="noopener">official record</a></div>
   <p><b>With you:</b> ${names([u],pick,'with')}</p><p><b>Against:</b> ${names([u],pick,'against')}</p></div>`}
 function review(){const rows=[];
   for(const t of TH){const qs=TQ[t.id].filter(q=>real(st.ans[q.id]));
     if(real(st.ans[t.id])&&!qs.length){const us=themeUnits(t.id),p=st.ans[t.id];
-      rows.push(`<div class="item"><span class="cap">${esc(t.name)}</span><h3>${esc(shortTitle(t))}</h3><p class="pick">You picked: <b>${esc(t[p])}</b></p>
-      <p style="font-size:14px;margin:0 0 4px"><b>Mostly with you:</b> ${names(us,p,'with')}<br><b>Mostly against:</b> ${names(us,p,'against')}</p>
+      rows.push(`<div class="item"><span class="cap">${esc(t.name)}</span><h3>${esc(shortTitle(t))}</h3><p class="pick">Picked: <b>${esc(t[p])}</b></p>
+      <p style="font-size:14px;margin:0 0 4px"><b>Mostly with you:</b> ${names(us,p,'with',3)}<br><b>Mostly against:</b> ${names(us,p,'against',3)}</p>
       <details><summary>${us.length} votes behind this question</summary>${us.map(u=>voteBox(u,p)).join('')}</details></div>`)}
     for(const q of qs){const p=st.ans[q.id];
-      rows.push(`<div class="item"><span class="cap">${esc(t.name)}</span><h3>${esc(q.title)}</h3><p class="pick">You picked: <b>${esc(q[p])}</b></p>
+      rows.push(`<div class="item"><span class="cap">${esc(t.name)}</span><h3>${esc(q.title)}</h3><p class="pick">Picked: <b>${esc(q[p])}</b></p>
       ${q.u.length===1?voteBox(q.u[0],p):`<p style="font-size:14px;margin:0 0 4px"><b>Mostly with you:</b> ${names(q.u,p,'with')}<br><b>Mostly against:</b> ${names(q.u,p,'against')}</p><details><summary>${q.u.length} votes behind this question</summary>${q.u.map(u=>voteBox(u,p)).join('')}</details>`}</div>`)}}
   $('#review').innerHTML=rows.join('')||'<p class="cap">Nothing answered yet.</p>'}
 function toast(m){const t=document.createElement('div'); t.className='toast'; t.textContent=m; document.body.append(t); setTimeout(()=>t.remove(),2200)}

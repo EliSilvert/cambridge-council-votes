@@ -30,7 +30,7 @@ def vote_html(v, i):
             f'<p class="cap">{"Passed" if v["passed"] else "Failed"} · <a href="{e(v["url"])}" rel="noopener">{e(v["item"])}, clerk record</a></p></div>')
 
 os.makedirs(f'{D}/councillors', exist_ok=True)
-urls = [SITE]
+urls = [SITE, SITE + 'explore.html']
 for i, p in enumerate(P):
     mine = [v for v in VOTES if v['v'].get(str(i)) in ('y', 'n')]
     if not mine: continue
