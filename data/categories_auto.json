@@ -1,0 +1,12 @@
+{
+ "CMA 2026-335|2026-12-07": {
+  "cat": null,
+  "model": "claude-opus-5-5",
+  "reason": "This is a procedural motion to hold a working meeting, and the zoning recommendations' direction is unclear from the title, so a yes vote shows no clear side in the housing debate."
+ },
+ "CMA 2026-336|2026-12-07": {
+  "cat": null,
+  "model": "claude-opus-5-5",
+  "reason": "A liquor license home rule petition for a single business does not fit any of the listed policy debates."
+ }
+}
