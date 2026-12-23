@@ -8,5 +8,14 @@
   "cat": null,
   "model": "claude-opus-5-5",
   "reason": "A liquor license home rule petition for a single business does not fit any of the listed policy debates."
+ },
+ "POR 2026-239|2026-12-21": {
+  "cat": "streets",
+  "confidence": "low",
+  "head": "Request bike and pedestrian design changes in the Broad Canal bridges project",
+  "model": "claude-opus-5-5",
+  "reason": "The title gives no policy direction; the sponsors and the two no votes match the usual split on street-space changes, suggesting the order seeks safer bike and pedestrian design on the Memorial Drive bridge replacement.",
+  "topic": "Memorial Drive & Riverbend Park",
+  "yes": "A"
  }
 }
